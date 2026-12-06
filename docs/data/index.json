@@ -1,0 +1,59 @@
+{
+  "updated_at": "2026-12-06 18:36 UTC",
+  "reports": [
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "current_price": 126.0,
+      "market_cap_usd_b": 1684.2,
+      "generated_at": "2026-12-06 18:36 UTC",
+      "scorecard": {
+        "pass": 1,
+        "warn": 3,
+        "fail": 3,
+        "neutral": 2,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": 252.59,
+      "peg": null,
+      "roe_pct": 1845.9,
+      "roic_pct": -26.56,
+      "target_price": 131.09,
+      "target_upside_pct": 4.04,
+      "graham_price": null,
+      "one_liner": "Claude 생태계와 엔터프라이즈 AI 시장을 선도하며 2026년 11월 역대급 규모로 나스닥에 상장한 프론티어 AI 리더",
+      "notion_published": true,
+      "notion_url": null
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "current_price": 317.18,
+      "market_cap_usd_b": 1514.1,
+      "generated_at": "2026-12-06 18:35 UTC",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 40.49,
+      "forward_pe": 16.46,
+      "peg": 0.26,
+      "roe_pct": 44.25,
+      "roic_pct": 31.4,
+      "target_price": 519.17,
+      "target_upside_pct": 63.68,
+      "graham_price": 1077.89,
+      "one_liner": "맞춤형 AI 반도체(ASIC/XPU)와 초고속 네트워크 칩, 고마진 VMware 소프트웨어를 결합한 AI 인프라 핵심 수혜주",
+      "notion_published": true,
+      "notion_url": null
+    }
+  ]
+}

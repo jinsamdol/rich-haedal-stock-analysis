@@ -1,0 +1,464 @@
+{
+  "ticker": "ANT",
+  "generated_at": "2026-12-06 18:36 UTC",
+  "profile": {
+    "short_name": "Anthropic, PBC",
+    "long_name": "Anthropic, PBC",
+    "exchange": "NMS",
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "website": "https://www.anthropic.com",
+    "currency": "USD",
+    "current_price": 126.0,
+    "market_cap_usd_b": 1684.2,
+    "week52_high": 128.27,
+    "week52_low": 73.85,
+    "beta": null,
+    "summary_en": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end business tasks; Claude.ai, a conversational product for enterprises, teams, and individuals; Claude Security, a defensive cybersecurity product; Claude Duet, a proactive agent that monitors connected applications, provide daily briefings, perform tasks, and builds web applications while operating on a cloud-based virtual machine; Claude Tag, a collaborative agent that works alongside teams in productivity tools; Claude Design, which enables users to create polished designs, prototypes, presentations, and other visual work through natural language conversation and direct editing; and Claude Science, an AI workbench for scientific research that brings literature analysis, data processing, and manuscript preparation into a single desktop environment. The company serves financial services, healthcare, life sciences, law, and education industries. Anthropic, PBC was incorporated in 2021 and is based in San Francisco, California."
+  },
+  "scorecard": {
+    "pass": 1,
+    "warn": 3,
+    "fail": 3,
+    "neutral": 2,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 957.49%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 957.49,
+      "history": [
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 41.0,
+          "revenue_growth_pct": null,
+          "net_income_usd_m": -1531.0,
+          "eps": -1.42
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 386.0,
+          "revenue_growth_pct": 841.46,
+          "net_income_usd_m": -8309.0,
+          "eps": -5.43
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 4585.0,
+          "revenue_growth_pct": 1087.82,
+          "net_income_usd_m": -41965.0,
+          "eps": -23.04
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 35282.0,
+          "revenue_growth_pct": 9040.42,
+          "net_income_usd_m": -120897.0,
+          "eps": -59.74
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 77.8%로 압도적이며, 매도 의견 비중(5.6%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 77.8,
+      "latest_sell_share_pct": 5.6,
+      "monthly": [
+        {
+          "month": "Nov '26",
+          "strong_buy": 11,
+          "buy": 3,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 17
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 11,
+          "buy": 3,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 18
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Wedbush",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$120",
+          "upside": "-4.76%",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "firm": "CLSA",
+          "rating": "Hold",
+          "action": "Initiates",
+          "price_target": "$105",
+          "upside": "-16.67%",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "firm": "Yorkville Ives & Co",
+          "rating": "Buy",
+          "action": "Initiates",
+          "price_target": "$120",
+          "upside": "-4.76%",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "firm": "Robert W. Baird",
+          "rating": "Buy",
+          "action": "Initiates",
+          "price_target": "$125",
+          "upside": "-0.79%",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "firm": "Canaccord Genuity",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$135",
+          "upside": "+7.14%",
+          "date": "Dec 1, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "fail",
+      "summary": "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다.",
+      "eps_spread_pct": 530.0,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 50000.0,
+          "avg_usd_m": 54712.72,
+          "high_usd_m": 57531.0,
+          "growth_pct": null,
+          "num_analysts": 22
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 100000.0,
+          "avg_usd_m": 130990.18,
+          "high_usd_m": 154600.0,
+          "growth_pct": 139.41,
+          "num_analysts": 23
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 0.22,
+          "avg": 0.62,
+          "high": 1.27,
+          "growth_pct": null,
+          "num_analysts": 10
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": -1.0,
+          "avg": 0.5,
+          "high": 1.65,
+          "growth_pct": -18.99,
+          "num_analysts": 15
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "fail",
+      "summary": "후행 순이익 기준 PER은 아직 산출되지 않으며(적자/신규상장), Forward PER은 252.59배로 높은 프리미엄이 형성되어 있습니다.",
+      "current_pe": null,
+      "forward_pe": 252.59,
+      "historical_avg_pe": null,
+      "history": []
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "neutral",
+      "summary": "신규 상장 또는 적자 구간으로 PEG가 산출되지 않아 매출 성장률·Forward 멀티플 중심으로 보조 판단해야 합니다.",
+      "current_peg": null,
+      "dividend_yield_pct": 0.0,
+      "dividend_ttm_raw": "-",
+      "history": []
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "warn",
+      "summary": "월가 평균 목표주가 $131.09 (현재가 대비 +4.0%)로 적정가 부근에서 거래 중입니다.",
+      "analyst_target": {
+        "low": 90.0,
+        "average": 131.09,
+        "median": 125.0,
+        "high": 300.0,
+        "upside_pct": 4.04,
+        "num_analysts": 17
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "주의",
+        "debt_to_equity": 17.68,
+        "current_ratio": 12.08,
+        "fcf_margin_pct": null
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "neutral",
+      "summary": "양수 PER 또는 향후 EPS 성장률 추정치가 부족해 그레이엄 공식을 직접 적용하기 어렵습니다.",
+      "pe_basis_label": "Forward PER",
+      "pe_used": 252.59,
+      "current_price": 126.0,
+      "method1_geom_avg": {
+        "available": false,
+        "growth_pct": -18.99,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "inputs": [
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": -18.99
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "표면 ROE(1845.9%)가 자본총계 변동 또는 높은 부채비율(D/E 17.68)로 왜곡되어 있어 ROIC·현금흐름과 함께 판단해야 합니다.",
+      "current_roe_pct": 1845.9,
+      "avg_roe_pct": 1074.65,
+      "std_roe_pct": 771.25,
+      "debt_to_equity": 17.68,
+      "distorted": true,
+      "history": [
+        {
+          "period": "FY 2025",
+          "roe": 303.4,
+          "debt_to_equity": -2.02
+        },
+        {
+          "period": "Current",
+          "roe": 1845.9,
+          "debt_to_equity": 17.46
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "fail",
+      "summary": "현재 ROIC -26.56% (기간 평균 -40.71%) → [매우 비효율적 (<5%)]",
+      "current_roic_pct": -26.56,
+      "avg_roic_pct": -40.71,
+      "grade": "매우 비효율적 (<5%)",
+      "history": [
+        {
+          "period": "FY 2024",
+          "roic": -40.39
+        },
+        {
+          "period": "FY 2025",
+          "roic": -55.19
+        },
+        {
+          "period": "Current",
+          "roic": -26.56
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/ant/",
+      "financials": "https://stockanalysis.com/stocks/ant/financials/",
+      "ratios": "https://stockanalysis.com/stocks/ant/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/ant/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=ANT",
+    "yahoo_finance": "https://finance.yahoo.com/quote/ANT/"
+  },
+  "qualitative": {
+    "generated_by": "SEC S-1 공시 · IPO IR 자료 · 월가 증권사 초기 커버리지 종합",
+    "one_liner": "Claude 생태계와 엔터프라이즈 AI 시장을 선도하며 2026년 11월 역대급 규모로 나스닥에 상장한 프론티어 AI 리더",
+    "business_overview": "앤스로픽(Anthropic, PBC)은 안전성 중심의 최첨단 거대언어모델(LLM) 'Claude' 시리즈와 개발자 에이전트 도구(Claude Code), 기업용 API 플랫폼, 구독 서비스(Claude Pro/Max)를 제공하는 프론티어 AI 기업입니다. 2026년 11월 19일 공모가 $83로 나스닥(티커: ANT)에 상장하며 동시 사모투자 포함 1,070억 달러 이상을 조달했고, AWS·구글 클라우드·MS 등 주요 클라우드와 전략적 파트너십을 맺고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "역대 최대 규모 나스닥 IPO 완료 (2026년 11월 19일)",
+        "detail": "공모가 $83로 출발해 상장 직후 $120대까지 급등하며 시장의 폭발적 관심을 확인했습니다. 상장 초기인 만큼 과거 5~10년 재무 시계열이 짧아 전통적 가치 지표(후행 PER·ROIC) 적용에 주의가 필요합니다."
+      },
+      {
+        "title": "폭발적 매출 성장 vs 회계상 대규모 GAAP 순손실의 괴리",
+        "detail": "S-1 공시 기준 2026년 상반기 매출이 163억 달러(전년 동기 대비 약 14배), 3분기 매출이 약 170억 달러로 급증했습니다. 표면상 GAAP 순손실이 1,000억 달러를 넘지만, 대부분은 기업가치 상승에 따른 전환사채 공정가치 평가손실(비현금)이며 실제 영업현금흐름은 2026년 9개월 누적 +66억 달러 흑자로 전환했습니다."
+      },
+      {
+        "title": "8,954억 달러 규모의 초대형 컴퓨팅·클라우드 약정(Commitment)",
+        "detail": "S-1에 공개된 약 8,954억 달러 규모의 취소 불가능한 클라우드·데이터센터 장기 약정이 월가의 핵심 논쟁거리입니다. 막대한 연산 인프라를 선점한 강점이자 동시에 고정비 부담 요인으로 평가됩니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "천문학적 고정 컴퓨팅 약정 부담 ($895.4B)",
+        "detail": "매출 성장이 예상보다 둔화될 경우에도 취소 불가능한 클라우드·인프라 지출 의무가 그대로 남아 현금흐름과 수익성을 강하게 압박할 수 있습니다."
+      },
+      {
+        "title": "OpenAI·구글 등 프론티어 AI 초경쟁 구도",
+        "detail": "최상위 모델 성능 우위를 유지하기 위해 매년 천문학적인 R&D 및 학습 비용이 지속적으로 투입되어야 하며, 모델 가격 인하 경쟁이 마진을 압박할 위험이 있습니다."
+      },
+      {
+        "title": "높은 상장 초기 밸류에이션과 재무지표 왜곡",
+        "detail": "Forward PER이 250배를 상회하고 ROIC는 아직 마이너스(-26.6%) 구간입니다. 상장 전 자본구조 영향으로 표면 ROE·부채비율이 극단적으로 왜곡되어 있어 전통적 가치투자(그레이엄/버핏) 기준으로는 아직 검증이 부족합니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "엔터프라이즈 B2B 락인 및 고액 고객 급증",
+        "detail": "2026년 말 기준 연 10만 달러 이상을 지출하는 기업 고객이 11,900곳을 돌파했습니다. 기업 내부 워크플로우·보안·규제 준수 영역에서 Claude의 신뢰도가 강력한 해자로 작동하고 있습니다."
+      },
+      {
+        "title": "Claude Code 및 에이전트(Agentic) 개발자 생태계",
+        "detail": "단순 챗봇을 넘어 소프트웨어 개발·자동화 업무를 직접 수행하는 에이전트 도구(Claude Code 등)의 사용량 기반(Usage-based) API 수익이 폭발적으로 확대되고 있습니다."
+      },
+      {
+        "title": "빅테크 하이퍼스케일러 연합 생태계",
+        "detail": "아마존(AWS), 구글(GCP), 마이크로소프트, 엔비디아, 브로드컴 등 글로벌 빅테크가 전략적 투자자이자 유통·인프라 파트너로 결합해 글로벌 기업 유통망을 빠르게 넓히고 있습니다."
+      }
+    ],
+    "investment_thesis": {
+      "short_term": "IPO 직후 주가가 공모가 대비 크게 오른 상태이며 월가 평균 목표주가($131)와 현재가($126) 간 괴리가 크지 않습니다. 상장 후 첫 정규 실적 발표와 락업 해제 일정을 주시해야 합니다.",
+      "long_term": "영업현금흐름 흑자 전환과 1만 곳 이상의 대형 엔터프라이즈 고객 확보는 프론티어 AI 비즈니스의 상업화 성공을 입증합니다. 다만 해달 9단계 기준(PER·PEG·ROIC) 충족까지는 2~3년의 이익 정상화가 필요합니다.",
+      "strategy": "고성장·고변동성 신규 상장주 성격이 강하므로 공격적 추격 매수보다는 소액 분할 관찰이 적합합니다. 향후 분기별 매출 성장 유지 여부, 컴퓨팅 비용 대비 매출총이익률 개선, FCF 흑자 정착을 핵심 체크포인트로 삼으세요."
+    },
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-25",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
+      },
+      {
+        "form": "S-1/A",
+        "date": "2026-11-17",
+        "description": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+      },
+      {
+        "form": "S-1/A",
+        "date": "2026-11-10",
+        "description": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+      },
+      {
+        "form": "S-1/A",
+        "date": "2026-11-02",
+        "description": "S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+      },
+      {
+        "form": "S-1",
+        "date": "2026-10-26",
+        "description": "S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Anthropic PBC (NasdaqGS:ANT) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hdU9MdUJRSFNaUHM2T1VoT2NYcEREMnRfd1UxaERFbmxQYXdlbGp2cXRBQjF0aC1RSXRISDFPZkI1bXBYTEp0YjRMdWJrOVc4OF9hdUlCU3lOR1pFVmIyeEtTeHNOOVdHcy16WDJuOGJ5WHpmV0szaUoyVm4?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "title": "Baird Initiates Coverage of Anthropic, PBC at Outperform - Nasdaq",
+        "publisher": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXN4LVdCN1Bubi1BTEdzazZHYnpWSHRuUWhhZUJoRktTeGRwQmFVYWVWTDlVYUxkUXk5TG8xZ2txVm1BM2htLTlCUHFDalZPOF9HODZOZVRtX3ptYmJDRFhSNGpXYzc5Y0xqd2syamp3aU1ZcE4xYVczMmwyallPMkl2SjBBWUxy?oc=5",
+        "date": "Wed, 02 Dec 2026"
+      },
+      {
+        "title": "Anthropic PBC (ANT) Wins New Enterprise And Compliance Clients For Claude AI - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXRqaW9jeV9sM2tackRmb0M1OWpPUjlQczBROS1Gdm92dkUzOWtKU21mU1RYLU5OS09qU2M2THZ1TE84RWpuRVpyTWR2cFhnSXVsSzFxMndfeDBjYU1vY21PSklwZWFDYzJMYmRBdnhPbTJDR2xBLWZWUjFNWEtNUFUxLWdIWERXN2sxYUtsZktoTXhkTF9reGVWUG1UQQ?oc=5",
+        "date": "Tue, 01 Dec 2026"
+      },
+      {
+        "title": "Anthropic Stock Has More Post-IPO Upside: Ives Says Runway 'Still in Early Days' - Benzinga",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM3loYkRDT0JwNVlYYndJbFRyc1BRczBnN2xTR2JudjlhWm8zcTFBUmlQNXMwYUo0REpUZTRMZnd3b0liNm9XdkZ2TnA4Qnh3SHBnb1JSeERsOXJ0YW1GWndPMEZDNWFtV21PdFhSWlhKckpRMzRxZ3BBMW5TVWJuQ2ktRUNtdEluR3NnNVlLRGhTMG5UeU9rQlVNSjY5bHA5YWZtaDlITU0wZkJyZUg0eVl2cWl1V0lPcHBPazd5ZnZEVnl5S1BoTzBRbnU0NGJETzdYX2s4TlNaN3M1cFRiX2RXY0gtVWtO?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "title": "Anthropic's slide tests Wall Street's lofty bets on future AI profits - Reuters",
+        "publisher": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE1sRHlKd3Y1aUpqaUVpeFQ3QjFmX191blVmM1gyS0hidW81RjFjSXJjQndnODAwQU9qb3VkYkJfZ3ppYzdBQ1J5cTRUaDMzamxvZVNsYzB6RUpiVzd2RlhxV2hKaDRjTFdhamRKZ3g3MXZDY1c5c3NMalpmc09aQ3JnNGEyQTR5NG85OW9VTEE1NW9md1VKdFYxeTlnbWNjd25UcjVwamhDX1pIaXc?oc=5",
+        "date": "Wed, 25 Nov 2026"
+      },
+      {
+        "title": "Anthropic Stock Has More Post-IPO Upside: Ives Says Runway 'Still in Early Days' - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMERwbXUwOTUwZTd0Mjl6a2dBVGlsT1E4Sld3TU5HYTM4OHo1X0thNEg5ei1lb0VmSDYxZWlPVjdWSWVLZ2s0b0FHd1ROTXNmYnkzQkxMRFNzTkpfUHlxcVFYR1JWUS03ZjNmaHMyVVh2WC15bXFLME8xQmw1X0VsSktSR3IzdmVjRHZGN1Fic2R0bno5VzZXakRuMUZ4aDQyNHdhWktLa0M2UG9maUlQdkQ2YmZ6M1V5TWozRUVTVzRRUldVT2FZZW1UaFRmRkJCUXc?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "Anthropic, PBC 선물 가격 | ANT 무기한 선물 가격·미결제약정·펀딩비 - CoinGlass",
+        "publisher": "CoinGlass",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83T091anRnSV83MHB2U3MySUwybTJKUUFQZHlIOEwzcEYwSXV4NExYMDlXV0t5WTR4bVh6Ym05T3JCRnMwazAzSDhWMWxKREJqMnUtZm1R?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "title": "매출 전망이 개선되면서 앤트로픽(ANT) 주가가 50% 저평가되었을 가능성 - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2NnMS1EWlRsTVUtR3lrdG5NLU9QNHcxVW9LM2ZhTkhtTVk0OVg4UDU4MWZ4QjNRMWVuV2U1OHJncHAtS1V6UmNKakVCQWVrSDF6cWdiOVVkOU1HQnJ3UWFTcU1ncUVjbnAxMmJGcE0yRFJPdWhVVl9zenpXcnE2ekVNUGJMczltZENNcFVJMF9RakNY0gGaAUFVX3lxTFBCakZlUW1FWk9wTElZN1NEUnowQkpGMlV3UTlWNXY5VC1LUmFOaVBtTVRuc3NSa0hvRVdrbThsazZvOFZvY3Zqc1VMeFM1SmJBWUh5aldWbUF4VG9oV2E4SzN1b0hFdlIzeFM5M2tNci0tbXdlNnlrcGM0U0RhSTdIWXdEWE1HM1JubV8yclVVNzNLRVVwRjloUVE?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "앤트로픽, 나스닥100 직행…127억달러 매수 전망 - OBC 뉴스",
+        "publisher": "OBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBILU5ZcWJKMl9OZk11Y3NHT0FtZVo4UVZiR0FTcWVsNVpOQTFFMmJYRmhyLUVZTmZoSzE0bkwzNkt3ak80ZzZuOUdEVWR6RzhIemNWV0ZBV1ZHQ3c1WDluWGswQm1QZzVFMXc?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "title": "Anthropic Soars 5% as Dan Ives Calls It the “First Pure Play on the Price of Intelligence” - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUtQTTFsWmt4ZXlZM0ExUUl5Vm5qeVZ3UEh5LUVtNnlZSTZOQlQ0MDY2dXhGZHlSb1BJMEMzVS1fLWZGQ3N3dzBodlQ4MUxNLUI0c3FIQU9LaHRvdHJxZGZ3UkE0b09ZM0U0M1h2MlhwUFhyUVR3NHBNZ0ExQlM0dUZfQTloODJab3pTWTFHa0lTYzFXajEtWWpSbGt3N19HaGZvb2RjYmVvNHlqLW9XVUk0aDNJRnc?oc=5",
+        "date": "Wed, 02 Dec 2026"
+      },
+      {
+        "title": "앤디 재시, 아마존의 오픈 에르고 모델이 \"선도적인 폐쇄형 모델과 동등한 수준\"이라고 평가. 이는 Anthropic에 문제가 된다 - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUZfeWQ0UHVFT2g3czA0eThlY003UERyOERYbk50V1hWZjFhZVJuaEpqVXc3UDV2NUIwdVY0OGJybjZ0a2FHWkR0U2l3TlhTM0U1anhENHdqb0hfZjdwSEVvWktDU2NqLVJqT2hIbmltT0tmR1hnQVNmM2hZWXJ0VWhiVHJRc1FtZE5NbVNmUUlzQ0NSSDNlNEZ6Smx2UG85aFllN3FPRGkyT2lkRnlibXBHOHVUdkZUbVJrd1MyVEFVRkZwRWZSZVEwSWplX1Q4SjFBTUtmZmo?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "앤트로픽, 사상 최대 규모 IPO… 강세 전망은 바뀌었나? - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcFpXNGZueXN1bG4wRXY1N0NNYlZLTmh4QVdaZmZsQXV4QXJhMDBoQW1YbjE4RW15OV90NzE5SnA4MlIwX20zdnJQSHU3VzliRUZMMEZoX1plMnZYdUJPMGZkam5FX3ZrQlNLR3o1RGh4ajVlN2VCcWZ1dUxCcE95eHcya2RJdDFyQ19wQ0xRTndVSHAt0gGaAUFVX3lxTE9Ed1hSeGhqdXpSaHRaeWpESk1XTm1ZVWJ2cjFtVWVCQ1hZdER5cE9QNXVlUThLZHVJQUV5SXdlU0N3LUNJNkZoVUZ3MEZpY2J4dEhRQ0hXSm1Iek84Zl9tRElKQXQxeTh6TUFhWFhSOER1ZUJEQzFHMTR1Q1A3VTd1YjVqZWNYVFRnRVFBbE5lbjJYMWpoR2Foa0E?oc=5",
+        "date": "Fri, 20 Nov 2026"
+      }
+    ]
+  },
+  "notion_published": true,
+  "notion_url": null
+}

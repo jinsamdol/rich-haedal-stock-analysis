@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>해달 정기주주총회 · 9단계 주식 분석 리포트</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#/" class="brand" id="brandLink">
+        <span class="brand-logo">🦦</span>
+        <div>
+          <div class="brand-title">해달 정기주주총회</div>
+          <div class="brand-sub">9단계 펀더멘털 · IR · 증권사 리포트 분석 시스템</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <button class="btn btn-ghost" id="btnHome" type="button">리포트 관리</button>
+        <button class="btn btn-outline" id="btnSettings" type="button">⚙️ GitHub 연동 설정</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- DASHBOARD VIEW -->
+    <section id="dashboardView">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <h1>원하는 종목을 검색하고 9단계 리포트를 자동 생성하세요</h1>
+          <p>StockAnalysis · Finviz · Yahoo Finance · SEC EDGAR(IR) · 증권사 리포트 데이터를 종합해 정량 9단계 검증과 정성 분석을 정리합니다.</p>
+        </div>
+        <form id="analyzeForm" class="search-bar">
+          <input
+            type="text"
+            id="tickerInput"
+            placeholder="티커 또는 종목명 입력 (예: AVGO, ANT, NVDA, 앤스로픽, 브로드컴)"
+            autocomplete="off"
+            required
+          />
+          <label class="checkbox-inline" title="GitHub Secrets에 NOTION_TOKEN이 설정된 경우 Notion 페이지도 함께 생성합니다">
+            <input type="checkbox" id="publishNotionCheck" checked />
+            <span>Notion 동시 발행</span>
+          </label>
+          <button type="submit" class="btn btn-primary" id="btnTriggerAnalyze">🚀 리포트 조사 시작</button>
+        </form>
+        <div id="triggerStatus" class="status-banner hidden"></div>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2>리포트 관리 대시보드</h2>
+          <p class="muted" id="reportCountText">저장된 리포트를 불러오는 중...</p>
+        </div>
+        <div class="filter-controls">
+          <input type="search" id="filterSearch" class="input-sm" placeholder="기존 리포트 필터 (티커·종목명·섹터)" />
+          <select id="sortSelect" class="input-sm">
+            <option value="latest">최신순</option>
+            <option value="score">9단계 통과 점수순</option>
+            <option value="upside">목표가 상승여력순</option>
+            <option value="roic">ROIC 높은순</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="reportCardsGrid" class="cards-grid"></div>
+
+      <div class="card table-card">
+        <div class="card-head">
+          <h3>한눈에 비교하기 (핵심 지표 요약)</h3>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="summaryTable">
+            <thead>
+              <tr>
+                <th>종목</th>
+                <th>현재가</th>
+                <th>9단계 통과</th>
+                <th>PER / Fwd</th>
+                <th>PEG</th>
+                <th>목표주가 (괴리율)</th>
+                <th>그레이엄 적정가</th>
+                <th>ROE</th>
+                <th>ROIC</th>
+                <th>관리</th>
+              </tr>
+            </thead>
+            <tbody id="summaryTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORT DETAIL VIEW -->
+    <section id="detailView" class="hidden"></section>
+  </main>
+
+  <!-- GITHUB ACTIONS SETTINGS MODAL -->
+  <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>⚙️ GitHub Actions 연동 설정</h3>
+        <button class="btn-icon" id="btnCloseModal" type="button">✕</button>
+      </div>
+      <p class="muted small">
+        웹 화면에서 <strong>"리포트 조사 시작"</strong> 버튼을 눌렀을 때 GitHub Actions 워크플로우를 실행하기 위한 설정입니다.
+        토큰은 외부 서버로 전송되지 않으며, 보안을 위해 <strong>이 저장소 전용 Fine-grained PAT (Actions: Read and write)</strong>만 사용하고 기본값인 <strong>현재 탭에서만 유지(sessionStorage)</strong>를 권장합니다.
+      </p>
+      <form id="settingsForm" class="settings-form">
+        <label>
+          <span>GitHub 저장소 (owner/repo)</span>
+          <input type="text" id="cfgRepo" placeholder="예: username/rich-haedal-stock-analysis" />
+        </label>
+        <label>
+          <span>브랜치 이름</span>
+          <input type="text" id="cfgBranch" value="main" placeholder="main" />
+        </label>
+        <label>
+          <span>GitHub Fine-grained PAT (권한: Actions Read &amp; Write)</span>
+          <input type="password" id="cfgToken" placeholder="github_pat_..." autocomplete="off" />
+        </label>
+        <label style="flex-direction:row;align-items:center;gap:8px;font-weight:500;">
+          <input type="checkbox" id="cfgPersistToken" />
+          <span class="small">토큰을 브라우저에 계속 저장 (공용 PC에서는 체크 해제 권장)</span>
+        </label>
+        <div id="settingsError" class="form-error hidden" role="alert"></div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="btnClearSettings">초기화</button>
+          <button type="submit" class="btn btn-primary">저장</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <span>해달 정기주주총회 · 9단계 종목 분석 대시보드</span>
+      <span class="muted">본 리포트는 투자 참고용 자료이며 최종 투자 판단의 책임은 투자자 본인에게 있습니다.</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

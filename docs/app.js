@@ -1,0 +1,1032 @@
+const STATE = {
+  index: [],
+  charts: [],
+  routeSeq: 0,
+  dispatching: false,
+};
+
+const STATUS_META = {
+  pass: { label: "충족", icon: "✅", cls: "badge-pass", callout: "callout-pass" },
+  warn: { label: "유의", icon: "⚠️", cls: "badge-warn", callout: "callout-warn" },
+  fail: { label: "불충족", icon: "❌", cls: "badge-fail", callout: "callout-fail" },
+  neutral: { label: "참고", icon: "➖", cls: "badge-neutral", callout: "callout-neutral" },
+};
+
+const ESC_MAP = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#39;",
+};
+
+function escHtml(v) {
+  if (v === null || v === undefined) return "";
+  return String(v).replace(/[&<>"']/g, (ch) => ESC_MAP[ch]);
+}
+
+function safeUrl(u) {
+  if (!u || typeof u !== "string") return "";
+  const trimmed = u.trim();
+  try {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+      return parsed.href;
+    }
+  } catch {
+    return "";
+  }
+  return "";
+}
+
+function isFiniteNum(v) {
+  return v !== null && v !== undefined && v !== "" && Number.isFinite(Number(v));
+}
+
+function fmtNum(v, suffix = "", digits = 2) {
+  if (!isFiniteNum(v)) return "N/A";
+  return `${Number(v).toLocaleString("en-US", { maximumFractionDigits: digits })}${suffix}`;
+}
+
+function fmtPrice(v) {
+  if (!isFiniteNum(v)) return "N/A";
+  const n = Number(v);
+  const abs = Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return n < 0 ? `-$${abs}` : `$${abs}`;
+}
+
+function fmtBillions(usdMillions, digits = 1) {
+  if (!isFiniteNum(usdMillions)) return "N/A";
+  const n = Number(usdMillions) / 1000;
+  const abs = Math.abs(n).toLocaleString("en-US", { maximumFractionDigits: digits });
+  return n < 0 ? `-$${abs}B` : `$${abs}B`;
+}
+
+function fmtYyMm(dateStr) {
+  const m = String(dateStr || "").match(/^(\d{4})-(\d{2})/);
+  return m ? `${m[1].slice(2)}.${m[2]}` : "";
+}
+
+function fmtSigned(v, suffix = "%") {
+  if (!isFiniteNum(v)) return "N/A";
+  const n = Number(v);
+  return `${n >= 0 ? "+" : ""}${n.toFixed(1)}${suffix}`;
+}
+
+function statusMeta(status) {
+  return STATUS_META[status] || STATUS_META.neutral;
+}
+
+function badgeHtml(status) {
+  const m = statusMeta(status);
+  return `<span class="badge ${m.cls}">${m.icon} ${m.label}</span>`;
+}
+
+function normalizeScorecard(sc) {
+  return {
+    pass: Number(sc?.pass) || 0,
+    warn: Number(sc?.warn) || 0,
+    fail: Number(sc?.fail) || 0,
+    neutral: Number(sc?.neutral) || 0,
+    total: Number(sc?.total) || 9,
+  };
+}
+
+function normalizeRepoInput(raw) {
+  let v = (raw || "").trim();
+  v = v.replace(/^https?:\/\/github\.com\//i, "").replace(/\.git$/i, "").replace(/^\/+|\/+$/g, "");
+  return v;
+}
+
+function clearCharts() {
+  STATE.charts.forEach((c) => {
+    try {
+      c.destroy();
+    } catch {
+      // Ignore Chart.js teardown errors on detached canvases
+    }
+  });
+  STATE.charts = [];
+}
+
+function safeNotionUrl(url) {
+  const safe = safeUrl(url);
+  if (!safe) return "";
+  try {
+    const u = new URL(safe);
+    const h = u.hostname.toLowerCase();
+    const allowed =
+      u.protocol === "https:" &&
+      (h === "notion.so" || h === "www.notion.so" || h === "app.notion.com" || h.endsWith(".notion.site"));
+    return allowed ? `${u.origin}${u.pathname}` : "";
+  } catch {
+    return "";
+  }
+}
+
+function getGhConfig() {
+  const sessionToken = sessionStorage.getItem("haedal_gh_token") || "";
+  const localToken = localStorage.getItem("haedal_gh_token") || "";
+  return {
+    repo: localStorage.getItem("haedal_gh_repo") || "",
+    branch: localStorage.getItem("haedal_gh_branch") || "main",
+    token: sessionToken || localToken,
+    persistToken: Boolean(localToken),
+  };
+}
+
+function getActiveStatusBanner() {
+  const detail = document.getElementById("detailView");
+  if (detail && !detail.classList.contains("hidden")) {
+    const detailBanner = document.getElementById("detailTriggerStatus");
+    if (detailBanner) return detailBanner;
+  }
+  return document.getElementById("triggerStatus");
+}
+
+async function loadIndex() {
+  try {
+    const res = await fetch(`./data/index.json?t=${Date.now()}`);
+    if (!res.ok) throw new Error("index not found");
+    const json = await res.json();
+    STATE.index = Array.isArray(json?.reports) ? json.reports : [];
+  } catch {
+    STATE.index = [];
+  }
+  renderDashboard();
+}
+
+function renderDashboard() {
+  const q = (document.getElementById("filterSearch")?.value || "").trim().toLowerCase();
+  const sortBy = document.getElementById("sortSelect")?.value || "latest";
+
+  const list = STATE.index.filter((r) => {
+    if (!r || typeof r !== "object") return false;
+    if (!q) return true;
+    return (
+      String(r.ticker || "").toLowerCase().includes(q) ||
+      String(r.name || "").toLowerCase().includes(q) ||
+      String(r.sector || "").toLowerCase().includes(q)
+    );
+  });
+
+  if (sortBy === "score") {
+    list.sort((a, b) => normalizeScorecard(b.scorecard).pass - normalizeScorecard(a.scorecard).pass);
+  } else if (sortBy === "upside") {
+    list.sort((a, b) => (isFiniteNum(b.target_upside_pct) ? Number(b.target_upside_pct) : -Infinity) - (isFiniteNum(a.target_upside_pct) ? Number(a.target_upside_pct) : -Infinity));
+  } else if (sortBy === "roic") {
+    list.sort((a, b) => (isFiniteNum(b.roic_pct) ? Number(b.roic_pct) : -Infinity) - (isFiniteNum(a.roic_pct) ? Number(a.roic_pct) : -Infinity));
+  } else {
+    list.sort((a, b) => String(b.generated_at || "").localeCompare(String(a.generated_at || "")));
+  }
+
+  document.getElementById("reportCountText").textContent = `총 ${list.length}개 종목 리포트 관리 중`;
+
+  const grid = document.getElementById("reportCardsGrid");
+  const tbody = document.getElementById("summaryTableBody");
+
+  if (!list.length) {
+    const emptyMsg = STATE.index.length
+      ? `검색 조건("${escHtml(q)}")에 일치하는 리포트가 없습니다.`
+      : "표시할 리포트가 없습니다. 상단 검색창에서 종목을 입력해 첫 리포트를 생성해 보세요.";
+    grid.innerHTML = `<div class="card"><p class="muted">${emptyMsg}</p></div>`;
+    tbody.innerHTML = `<tr><td colspan="10" class="muted">데이터 없음</td></tr>`;
+    return;
+  }
+
+  grid.innerHTML = list
+    .map((r) => {
+      const sc = normalizeScorecard(r.scorecard);
+      const scoreBadgeCls = sc.pass >= 6 ? "badge-pass" : sc.pass >= 4 ? "badge-warn" : "badge-fail";
+      const tk = String(r.ticker || "");
+      const tkEsc = escHtml(tk);
+      const tkHash = encodeURIComponent(tk);
+      const ym = fmtYyMm(r.generated_at);
+      const ymPrefix = ym ? `[${escHtml(ym)}] ` : "";
+      const notionHref = safeNotionUrl(r.notion_url);
+      const notionBadge = notionHref
+        ? `<a class="btn btn-outline btn-sm" href="${escHtml(notionHref)}" target="_blank" rel="noopener noreferrer">Notion</a>`
+        : r.notion_published
+        ? `<span class="badge badge-neutral" title="비공개 Notion 워크스페이스에 발행 완료">📝 Notion 발행됨</span>`
+        : "";
+      return `
+      <article class="report-card">
+        <div class="rc-top">
+          <div>
+            <div class="rc-ticker">${ymPrefix}${tkEsc} <span class="badge ${scoreBadgeCls}">${sc.pass}/${sc.total} 충족</span></div>
+            <div class="rc-name">${escHtml(r.name || tk)} · ${escHtml(r.sector || "-")}</div>
+          </div>
+          <div class="rc-price">
+            <strong>${fmtPrice(r.current_price)}</strong>
+            <span class="muted small">시총 ${isFiniteNum(r.market_cap_usd_b) ? `$${fmtNum(r.market_cap_usd_b, "B", 1)}` : "N/A"}</span>
+          </div>
+        </div>
+        <div class="rc-oneliner">${escHtml(r.one_liner || "9단계 펀더멘털 분석 리포트")}</div>
+        <div class="rc-metrics">
+          <div class="metric-pill"><span>PER / Fwd</span><strong>${fmtNum(r.pe, "x", 1)} / ${fmtNum(r.forward_pe, "x", 1)}</strong></div>
+          <div class="metric-pill"><span>목표가 괴리</span><strong>${fmtSigned(r.target_upside_pct)}</strong></div>
+          <div class="metric-pill"><span>ROIC</span><strong>${fmtNum(r.roic_pct, "%", 1)}</strong></div>
+        </div>
+        <div class="rc-footer">
+          <span class="muted small">${escHtml(r.generated_at || "")}</span>
+          <div style="display:flex;gap:6px;">
+            ${notionBadge}
+            <a class="btn btn-primary btn-sm" href="#/report/${tkHash}">상세 리포트 →</a>
+          </div>
+        </div>
+      </article>`;
+    })
+    .join("");
+
+  tbody.innerHTML = list
+    .map((r) => {
+      const sc = normalizeScorecard(r.scorecard);
+      const scoreBadgeCls = sc.pass >= 6 ? "badge-pass" : sc.pass >= 4 ? "badge-warn" : "badge-fail";
+      const tk = String(r.ticker || "");
+      const tkEsc = escHtml(tk);
+      const tkHash = encodeURIComponent(tk);
+      const neutralPart = sc.neutral > 0 ? ` / ${sc.neutral}참고` : "";
+      return `
+      <tr>
+        <td><a href="#/report/${tkHash}"><strong>${tkEsc}</strong></a> <span class="muted small">${escHtml(r.name || "")}</span></td>
+        <td><strong>${fmtPrice(r.current_price)}</strong></td>
+        <td><span class="badge ${scoreBadgeCls}">${sc.pass}충족 / ${sc.warn}유의 / ${sc.fail}불충족${neutralPart}</span></td>
+        <td>${fmtNum(r.pe, "x", 1)} / ${fmtNum(r.forward_pe, "x", 1)}</td>
+        <td>${fmtNum(r.peg, "", 2)}</td>
+        <td>${fmtPrice(r.target_price)} <span class="muted">(${fmtSigned(r.target_upside_pct)})</span></td>
+        <td>${fmtPrice(r.graham_price)}</td>
+        <td>${fmtNum(r.roe_pct, "%", 1)}</td>
+        <td>${fmtNum(r.roic_pct, "%", 1)}</td>
+        <td>
+          <a class="btn btn-outline btn-sm" href="#/report/${tkHash}">보기</a>
+          <button type="button" class="btn btn-ghost btn-sm" data-action="reanalyze" data-ticker="${tkEsc}">재조사</button>
+        </td>
+      </tr>`;
+    })
+    .join("");
+}
+
+async function openReport(rawTicker, seq) {
+  const ticker = String(rawTicker || "").trim().toUpperCase();
+  const dash = document.getElementById("dashboardView");
+  const detail = document.getElementById("detailView");
+  dash.classList.add("hidden");
+  detail.classList.remove("hidden");
+  detail.innerHTML = `<div class="card"><p class="muted">${escHtml(ticker)} 리포트를 불러오는 중...</p></div>`;
+  clearCharts();
+  window.scrollTo(0, 0);
+
+  try {
+    const res = await fetch(`./data/reports/${encodeURIComponent(ticker)}.json?t=${Date.now()}`);
+    if (!res.ok) throw new Error("리포트를 찾을 수 없습니다.");
+    const r = await res.json();
+    if (seq !== STATE.routeSeq) return;
+    renderReportDetail(r);
+  } catch (err) {
+    if (seq !== STATE.routeSeq) return;
+    detail.innerHTML = `<div class="card"><h3>리포트를 불러올 수 없습니다</h3><p class="muted">${escHtml(err?.message || "알 수 없는 오류")}</p><a href="#/" class="btn btn-outline">← 대시보드로 돌아가기</a></div>`;
+  }
+}
+
+function renderQualList(items) {
+  if (!Array.isArray(items) || !items.length) {
+    return `<li class="muted">등록된 항목이 없습니다.</li>`;
+  }
+  return items
+    .map((i) => `<li><strong>${escHtml(i?.title || "")}</strong>${escHtml(i?.detail || "")}</li>`)
+    .join("");
+}
+
+function renderReportDetail(r) {
+  const detail = document.getElementById("detailView");
+  const p = r.profile || {};
+  const sc = normalizeScorecard(r.scorecard);
+  const st = r.steps || {};
+  const q = r.qualitative || {};
+  const src = r.sources || {};
+
+  const s1 = st.step1_revenue || {};
+  const s2 = st.step2_analyst_ratings || {};
+  const s3 = st.step3_analyst_estimates || {};
+  const s4 = st.step4_per || {};
+  const s5 = st.step5_peg_dividend || {};
+  const s6 = st.step6_fair_value || {};
+  const s7 = st.step7_graham || {};
+  const s8 = st.step8_roe || {};
+  const s9 = st.step9_roic || {};
+
+  const pt = s6.analyst_target || {};
+  const dcf = s6.dcf || {};
+  const fh = s6.financial_health || {};
+  const m1 = s7.method1_geom_avg || {};
+  const m2 = s7.method2_finviz_5y || {};
+
+  const criteriaRows = [
+    ["1. 매출안정성", "투자 난이도 낮고 해자 보유 기업 판별", s1],
+    ["2. 애널리스트 의견", "해당 기업의 리스크 파악", s2],
+    ["3. 애널리스트 예상 실적", "향후 실적 리스크 파악", s3],
+    ["4. PER 수준", "현재 실적 대비 주가 수준 확인", s4],
+    ["5. PEG / 배당수익률", "성장성 대비 저평가 여부", s5],
+    ["6. 적정 주가 자료", "시장 컨센서스 대비 주가 위치", s6],
+    ["7. 벤저민 그레이엄 공식", "보수적 가치투자 기준 적정 주가", s7],
+    ["8. ROE (자기자본이익률)", "이익 창출 능력(경제적 해자) 판별", s8],
+    ["9. ROIC (투하자본이익률)", "투하 자본 대비 해자 판별", s9],
+  ];
+
+  const roicVal = isFiniteNum(s9.current_roic_pct) ? Number(s9.current_roic_pct) : null;
+  const roicTiers = [
+    ["< 5%", "매우 비효율적", roicVal !== null && roicVal < 5],
+    ["5 ~ 10%", "평균 또는 약간 미달", roicVal !== null && roicVal >= 5 && roicVal < 10],
+    ["10 ~ 15%", "경쟁력 있는 기업", roicVal !== null && roicVal >= 10 && roicVal < 15],
+    ["15 ~ 20%", "경제적 해자 가능성 있는 우량 기업", roicVal !== null && roicVal >= 15 && roicVal <= 20],
+    ["> 20%", "경제적 해자 가능성이 높은 초우량 기업", roicVal !== null && roicVal > 20],
+  ];
+
+  const tkEsc = escHtml(r.ticker || "");
+  const ym = fmtYyMm(r.generated_at);
+  const ymPrefix = ym ? `[${escHtml(ym)}] ` : "";
+  document.title = `${ym ? `[${ym}] ` : ""}${r.ticker || ""} · 해달 정기주주총회`;
+  const notionHref = safeNotionUrl(r.notion_url);
+  const notionDetailBadge = notionHref
+    ? `<a href="${escHtml(notionHref)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📝 Notion에서 보기</a>`
+    : r.notion_published
+    ? `<span class="badge badge-neutral" title="비공개 Notion 워크스페이스에 발행 완료 (보안을 위해 공개 페이지에는 URL 비노출)">📝 Notion 발행됨 (비공개)</span>`
+    : "";
+  const subtitleParts = [
+    p.exchange,
+    p.sector,
+    p.industry,
+    r.generated_at ? `업데이트: ${r.generated_at}` : "",
+  ]
+    .filter(Boolean)
+    .map(escHtml)
+    .join(" · ");
+
+  const revEst = Array.isArray(s3.revenue_estimates) ? s3.revenue_estimates : [];
+  const epsEst = Array.isArray(s3.eps_estimates) ? s3.eps_estimates : [];
+  const hasEstRows = revEst.length > 0 || epsEst.length > 0;
+
+  const sourceChips = [
+    ["StockAnalysis", src.stockanalysis?.overview],
+    ["StockAnalysis Forecast", src.stockanalysis?.forecast],
+    ["Finviz", src.finviz],
+    ["Yahoo Finance", src.yahoo_finance],
+    ["공식 홈페이지 / IR", p.website],
+  ]
+    .map(([label, url]) => {
+      const href = safeUrl(url);
+      return href ? `<a class="chip" href="${escHtml(href)}" target="_blank" rel="noopener">${escHtml(label)}</a>` : "";
+    })
+    .filter(Boolean)
+    .join("");
+
+  const secChips = (Array.isArray(q.sec_filings) ? q.sec_filings : [])
+    .slice(0, 5)
+    .map((f) => {
+      const href = safeUrl(f?.url);
+      return href ? `<a class="chip" href="${escHtml(href)}" target="_blank" rel="noopener">SEC ${escHtml(f.form || "")} (${escHtml(f.date || "")})</a>` : "";
+    })
+    .filter(Boolean)
+    .join("");
+
+  const combinedNews = [
+    ...(Array.isArray(q.news_ko) ? q.news_ko.slice(0, 3) : []),
+    ...(Array.isArray(q.news_en) ? q.news_en.slice(0, 4) : []),
+  ];
+
+  detail.innerHTML = `
+    <div class="detail-nav">
+      <a href="#/" class="btn btn-outline">← 리포트 관리로 돌아가기</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        ${notionDetailBadge}
+        <button type="button" class="btn btn-primary" data-action="reanalyze" data-ticker="${tkEsc}">🔄 최신 데이터 재조사</button>
+      </div>
+    </div>
+    <div id="detailTriggerStatus" class="status-banner status-banner-light hidden"></div>
+
+    <div class="detail-hero">
+      <div class="detail-hero-top">
+        <div>
+          <h1>${ymPrefix}${tkEsc} · ${escHtml(p.long_name || p.short_name || r.ticker || "")}</h1>
+          <div class="muted">${subtitleParts}</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:1.8rem;font-weight:800;">${fmtPrice(p.current_price)}</div>
+          <div>
+            <span class="badge badge-pass">충족 ${sc.pass}</span>
+            <span class="badge badge-warn">유의 ${sc.warn}</span>
+            <span class="badge badge-fail">불충족 ${sc.fail}</span>
+            ${sc.neutral > 0 ? `<span class="badge badge-neutral">참고 ${sc.neutral}</span>` : ""}
+          </div>
+        </div>
+      </div>
+      ${q.one_liner ? `<div class="rc-oneliner" style="margin-top:16px;font-weight:600;">💡 ${escHtml(q.one_liner)}</div>` : ""}
+      <div class="hero-kpis">
+        <div class="kpi-box"><span>시가총액</span><strong>${isFiniteNum(p.market_cap_usd_b) ? `$${fmtNum(p.market_cap_usd_b, "B", 1)}` : "N/A"}</strong></div>
+        <div class="kpi-box"><span>현재 PER / Forward</span><strong>${fmtNum(s4.current_pe, "x", 1)} / ${fmtNum(s4.forward_pe, "x", 1)}</strong></div>
+        <div class="kpi-box"><span>PEG Ratio</span><strong>${fmtNum(s5.current_peg, "", 2)}</strong></div>
+        <div class="kpi-box"><span>월가 평균 목표주가</span><strong>${fmtPrice(pt.average)} (${fmtSigned(pt.upside_pct)})</strong></div>
+        <div class="kpi-box"><span>ROE / ROIC</span><strong>${fmtNum(s8.current_roe_pct, "%", 1)} / ${fmtNum(s9.current_roic_pct, "%", 1)}</strong></div>
+        <div class="kpi-box"><span>52주 최저 ~ 최고</span><strong>${fmtPrice(p.week52_low)} ~ ${fmtPrice(p.week52_high)}</strong></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>9가지 기술적 분석 기준 종합표</h3></div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>기준</th><th>판정</th><th>핵심 요약</th><th>목적</th></tr></thead>
+          <tbody>
+            ${criteriaRows
+              .map(
+                ([name, purpose, obj]) => `
+              <tr>
+                <td><strong>${escHtml(name)}</strong></td>
+                <td>${badgeHtml(obj.status)}</td>
+                <td style="white-space:normal;min-width:260px;">${escHtml(obj.summary || "-")}</td>
+                <td class="muted">${escHtml(purpose)}</td>
+              </tr>`
+              )
+              .join("")}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="step-grid">
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s1.title || "1. 매출 성장·안정성")}</h3>${badgeHtml(s1.status)}</div>
+        <div class="summary-callout ${statusMeta(s1.status).callout}">${escHtml(s1.summary || "-")}</div>
+        <div class="chart-box"><canvas id="chartStep1"></canvas></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s2.title || "2. 애널리스트 매수/매도 의견 추이")}</h3>${badgeHtml(s2.status)}</div>
+        <div class="summary-callout ${statusMeta(s2.status).callout}">${escHtml(s2.summary || "-")}</div>
+        <div class="chart-box"><canvas id="chartStep2"></canvas></div>
+        ${
+          Array.isArray(s2.recent_actions) && s2.recent_actions.length
+            ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>증권사</th><th>의견</th><th>목표가</th><th>일자</th></tr></thead><tbody>
+                ${s2.recent_actions
+                  .slice(0, 5)
+                  .map((a) => `<tr><td>${escHtml(a?.firm || "-")}</td><td><strong>${escHtml(a?.rating || "-")}</strong></td><td>${escHtml(a?.price_target || "-")}</td><td class="muted">${escHtml(a?.date || "-")}</td></tr>`)
+                  .join("")}
+               </tbody></table></div>`
+            : ""
+        }
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s3.title || "3. 애널리스트 예상 실적")}</h3>${badgeHtml(s3.status)}</div>
+        <div class="summary-callout ${statusMeta(s3.status).callout}">${escHtml(s3.summary || "-")}</div>
+        <div class="chart-box"><canvas id="chartStep3"></canvas></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>구분</th><th>Low</th><th>Avg</th><th>High</th><th>YoY 성장률</th></tr></thead>
+            <tbody>
+              ${
+                hasEstRows
+                  ? `${revEst
+                      .map((e) => `<tr><td>매출 ${escHtml(e?.period || "")}</td><td>${fmtBillions(e?.low_usd_m)}</td><td><strong>${fmtBillions(e?.avg_usd_m)}</strong></td><td>${fmtBillions(e?.high_usd_m)}</td><td>${fmtSigned(e?.growth_pct)}</td></tr>`)
+                      .join("")}
+                     ${epsEst
+                      .map((e) => `<tr><td>EPS ${escHtml(e?.period || "")}</td><td>${fmtPrice(e?.low)}</td><td><strong>${fmtPrice(e?.avg)}</strong></td><td>${fmtPrice(e?.high)}</td><td>${fmtSigned(e?.growth_pct)}</td></tr>`)
+                      .join("")}`
+                  : `<tr><td colspan="5" class="muted">애널리스트 추정 실적 데이터가 없습니다.</td></tr>`
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s4.title || "4. PER 수준 확인")}</h3>${badgeHtml(s4.status)}</div>
+        <div class="summary-callout ${statusMeta(s4.status).callout}">${escHtml(s4.summary || "-")}</div>
+        <div class="chart-box"><canvas id="chartStep4"></canvas></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s5.title || "5. PEG (성장주) / 배당수익률 확인")}</h3>${badgeHtml(s5.status)}</div>
+        <div class="summary-callout ${statusMeta(s5.status).callout}">${escHtml(s5.summary || "-")}</div>
+        <div class="formula-box">
+          피터 린치 기준: <code>PEG &lt; 0.5</code> 매수 / <code>PEG &gt; 2.0</code> 매도 · 현대 성장주 적용 기준: <code>PEG ≤ 1.0</code> 합리적<br/>
+          현재 배당수익률: <strong>${fmtNum(s5.dividend_yield_pct, "%", 2)}</strong> (${escHtml(s5.dividend_ttm_raw || "-")})
+        </div>
+        <div class="chart-box"><canvas id="chartStep5"></canvas></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s6.title || "6. 적정 주가 자료 확인")}</h3>${badgeHtml(s6.status)}</div>
+        <div class="summary-callout ${statusMeta(s6.status).callout}">${escHtml(s6.summary || "-")}</div>
+        <div class="chart-box"><canvas id="chartStep6"></canvas></div>
+        <div class="formula-box">
+          <strong>자체 DCF 모델:</strong> ${dcf.available && isFiniteNum(dcf.fair_value) ? `적정주가 <code>${fmtPrice(dcf.fair_value)}</code> (${fmtSigned(dcf.upside_pct)})` : "산출 불가"}<br/>
+          <span class="muted small">${escHtml(dcf.note || "")}</span><br/>
+          <strong>재무안정성 등급:</strong> <code>${escHtml(fh.grade || "N/A")}</code> (부채비율 D/E ${fmtNum(fh.debt_to_equity)} · 유동비율 ${fmtNum(fh.current_ratio)} · FCF 마진 ${fmtNum(fh.fcf_margin_pct, "%", 1)})
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s7.title || "7. 벤저민 그레이엄 적정 주가 공식")}</h3>${badgeHtml(s7.status)}</div>
+        <div class="summary-callout ${statusMeta(s7.status).callout}">${escHtml(s7.summary || "-")}</div>
+        <div class="formula-box">
+          <strong>적정 PER = 8.5 + 2 × 기대성장률(%)</strong> &nbsp;|&nbsp; <strong>적정 주가 = (적정 PER / ${escHtml(s7.pe_basis_label || "PER")}) × 현재 주가</strong>
+        </div>
+        <div class="formula-box">
+          <strong>방법① 애널리스트 향후 EPS 성장률 기하평균</strong><br/>
+          ${
+            m1.available && isFiniteNum(m1.fair_price)
+              ? `기대성장률 <code>${fmtNum(m1.growth_pct, "%", 2)}</code> → 적정 PER = 8.5 + 2 × ${fmtNum(m1.growth_pct, "", 2)} = <strong>${fmtNum(m1.fair_per, "배", 2)}</strong><br/>
+                 적정 주가 = (${fmtNum(m1.fair_per, "", 2)} / ${fmtNum(s7.pe_used, "", 2)}) × ${fmtPrice(s7.current_price)} = <code>${fmtPrice(m1.fair_price)}</code> (${fmtSigned(m1.upside_pct)})`
+              : `<span class="muted">양수 PER 또는 향후 EPS 성장률 데이터 부족으로 산출 불가</span>`
+          }
+        </div>
+        <div class="formula-box">
+          <strong>방법② Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)</strong><br/>
+          ${
+            m2.available && isFiniteNum(m2.fair_price)
+              ? `기대성장률 <code>${fmtNum(m2.growth_pct, "%", 2)}</code> → 적정 PER = 8.5 + 2 × ${fmtNum(m2.growth_pct, "", 2)} = <strong>${fmtNum(m2.fair_per, "배", 2)}</strong><br/>
+                 적정 주가 = (${fmtNum(m2.fair_per, "", 2)} / ${fmtNum(s7.pe_used, "", 2)}) × ${fmtPrice(s7.current_price)} = <code>${fmtPrice(m2.fair_price)}</code> (${fmtSigned(m2.upside_pct)})`
+              : `<span class="muted">Finviz 5년 EPS 성장률 미제공 (신규 상장 등)</span>`
+          }
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>${escHtml(s8.title || "8. ROE (자기자본이익률)")}</h3>${badgeHtml(s8.status)}</div>
+        <div class="summary-callout ${statusMeta(s8.status).callout}">${escHtml(s8.summary || "-")}</div>
+        <div class="formula-box">
+          워런 버핏 ROE 3대 기준: ① 낮은 부채(D/E <strong>${fmtNum(s8.debt_to_equity)}</strong>) · ② 장기 지속성(표준편차 <strong>${fmtNum(s8.std_roe_pct, "%p", 1)}</strong>) · ③ 높은 ROE(<code>≥ 15%</code>)
+        </div>
+        <div class="chart-box"><canvas id="chartStep8"></canvas></div>
+      </div>
+
+      <div class="card" style="grid-column: 1 / -1;">
+        <div class="card-head"><h3>${escHtml(s9.title || "9. ROIC (투하자본이익률)")}</h3>${badgeHtml(s9.status)}</div>
+        <div class="summary-callout ${statusMeta(s9.status).callout}">${escHtml(s9.summary || "-")}</div>
+        <div class="step-grid" style="align-items:center;">
+          <div class="chart-box"><canvas id="chartStep9"></canvas></div>
+          <div class="table-wrap">
+            <table class="data-table roic-tier-table">
+              <thead><tr><th>ROIC 수준</th><th>해석 (해달 기준표)</th></tr></thead>
+              <tbody>
+                ${roicTiers
+                  .map(([rng, desc, active]) => `<tr class="${active ? "active-tier" : ""}"><td>${escHtml(rng)}</td><td>${escHtml(desc)}${active ? " ◀ 현재" : ""}</td></tr>`)
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:24px;">
+      <div class="card-head">
+        <h3>정성 분석 (IR 공시 · 증권사 리포트 · 최신 이슈 종합)</h3>
+        ${q.generated_by ? `<span class="badge badge-neutral">${escHtml(q.generated_by)}</span>` : ""}
+      </div>
+      <p style="margin-top:0;">${escHtml(q.business_overview || "정성 분석 요약이 아직 등록되지 않았습니다.")}</p>
+
+      <div class="qual-grid" style="margin-top:18px;">
+        <div>
+          <h4>📰 최근 관련 이슈</h4>
+          <ul class="qual-list">${renderQualList(q.recent_issues)}</ul>
+        </div>
+        <div>
+          <h4>❗ 핵심 리스크</h4>
+          <ul class="qual-list">${renderQualList(q.key_risks)}</ul>
+        </div>
+        <div>
+          <h4>🚀 미래 수익 모델 및 성장 동력</h4>
+          <ul class="qual-list">${renderQualList(q.growth_drivers)}</ul>
+        </div>
+      </div>
+
+      ${
+        q.investment_thesis
+          ? `<div class="thesis-box" style="margin-top:20px;">
+              <h4 style="margin-top:0;">🎯 투자 매력 및 종합 전략</h4>
+              <p><strong>• 단기 관점:</strong> ${escHtml(q.investment_thesis.short_term || "-")}</p>
+              <p><strong>• 중장기 관점:</strong> ${escHtml(q.investment_thesis.long_term || "-")}</p>
+              <p style="margin-bottom:0;"><strong>• 전략 요약:</strong> ${escHtml(q.investment_thesis.strategy || "-")}</p>
+            </div>`
+          : ""
+      }
+
+      <div style="margin-top:20px;">
+        <h4>🔗 데이터 · SEC IR 공시 · 참고 뉴스/리포트 출처</h4>
+        <div class="source-chips">${sourceChips}${secChips}</div>
+        ${
+          combinedNews.length
+            ? `<ul class="qual-list" style="margin-top:12px;">
+                ${combinedNews
+                  .map((n) => {
+                    const href = safeUrl(n?.url);
+                    const titleHtml = href
+                      ? `<a href="${escHtml(href)}" target="_blank" rel="noopener"><strong>${escHtml(n?.title || "")}</strong></a>`
+                      : `<strong>${escHtml(n?.title || "")}</strong>`;
+                    return `<li>${titleHtml}<span class="muted small">${escHtml(n?.publisher || "")} · ${escHtml(n?.date || "")}</span></li>`;
+                  })
+                  .join("")}
+              </ul>`
+            : ""
+        }
+      </div>
+    </div>
+  `;
+
+  drawDetailCharts(r);
+}
+
+function renderChart(canvasId, hasData, emptyMessage, configBuilder) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  const box = canvas.parentElement;
+
+  if (typeof Chart === "undefined") {
+    if (box) box.outerHTML = `<div class="chart-empty">차트 라이브러리(Chart.js)를 불러오지 못했습니다.</div>`;
+    return;
+  }
+
+  if (!hasData) {
+    if (box) box.outerHTML = `<div class="chart-empty">${escHtml(emptyMessage)}</div>`;
+    return;
+  }
+
+  try {
+    STATE.charts.push(new Chart(canvas, configBuilder()));
+  } catch {
+    if (box) box.outerHTML = `<div class="chart-empty">차트 렌더링 중 오류가 발생했습니다.</div>`;
+  }
+}
+
+function drawDetailCharts(r) {
+  const st = r.steps || {};
+  const commonOpts = { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: "bottom" } } };
+
+  const inc = Array.isArray(st.step1_revenue?.history) ? st.step1_revenue.history : [];
+  renderChart(
+    "chartStep1",
+    inc.some((d) => isFiniteNum(d?.revenue_usd_m) || isFiniteNum(d?.revenue_growth_pct)),
+    "매출 시계열 데이터가 없습니다.",
+    () => ({
+      data: {
+        labels: inc.map((d) => d.period),
+        datasets: [
+          {
+            type: "bar",
+            label: "매출 ($B)",
+            data: inc.map((d) => (isFiniteNum(d?.revenue_usd_m) ? +(Number(d.revenue_usd_m) / 1000).toFixed(2) : null)),
+            backgroundColor: "#3b82f6",
+            yAxisID: "y",
+          },
+          {
+            type: "line",
+            label: "YoY 성장률 (%)",
+            data: inc.map((d) => (isFiniteNum(d?.revenue_growth_pct) ? Number(d.revenue_growth_pct) : null)),
+            borderColor: "#10b981",
+            backgroundColor: "#10b981",
+            tension: 0.3,
+            yAxisID: "y1",
+          },
+        ],
+      },
+      options: {
+        ...commonOpts,
+        scales: {
+          y: { position: "left", title: { display: true, text: "$B" } },
+          y1: { position: "right", grid: { drawOnChartArea: false }, title: { display: true, text: "%" } },
+        },
+      },
+    })
+  );
+
+  const rat = Array.isArray(st.step2_analyst_ratings?.monthly) ? st.step2_analyst_ratings.monthly : [];
+  renderChart(
+    "chartStep2",
+    rat.some((d) => isFiniteNum(d?.strong_buy) || isFiniteNum(d?.buy) || isFiniteNum(d?.hold) || isFiniteNum(d?.sell) || isFiniteNum(d?.strong_sell)),
+    "월별 애널리스트 의견 데이터가 없습니다.",
+    () => ({
+      type: "bar",
+      data: {
+        labels: rat.map((d) => d.month),
+        datasets: [
+          { label: "Strong Buy", data: rat.map((d) => d.strong_buy ?? 0), backgroundColor: "#15803d" },
+          { label: "Buy", data: rat.map((d) => d.buy ?? 0), backgroundColor: "#4ade80" },
+          { label: "Hold", data: rat.map((d) => d.hold ?? 0), backgroundColor: "#fbbf24" },
+          { label: "Sell", data: rat.map((d) => d.sell ?? 0), backgroundColor: "#f87171" },
+          { label: "Strong Sell", data: rat.map((d) => d.strong_sell ?? 0), backgroundColor: "#b91c1c" },
+        ],
+      },
+      options: { ...commonOpts, scales: { x: { stacked: true }, y: { stacked: true } } },
+    })
+  );
+
+  const eps = Array.isArray(st.step3_analyst_estimates?.eps_estimates) ? st.step3_analyst_estimates.eps_estimates : [];
+  renderChart(
+    "chartStep3",
+    eps.some((d) => isFiniteNum(d?.low) || isFiniteNum(d?.avg) || isFiniteNum(d?.high)),
+    "향후 EPS 애널리스트 추정치가 없습니다.",
+    () => ({
+      type: "bar",
+      data: {
+        labels: eps.map((d) => d.period),
+        datasets: [
+          { label: "EPS Low", data: eps.map((d) => (isFiniteNum(d?.low) ? Number(d.low) : null)), backgroundColor: "#94a3b8" },
+          { label: "EPS Avg", data: eps.map((d) => (isFiniteNum(d?.avg) ? Number(d.avg) : null)), backgroundColor: "#2563eb" },
+          { label: "EPS High", data: eps.map((d) => (isFiniteNum(d?.high) ? Number(d.high) : null)), backgroundColor: "#10b981" },
+        ],
+      },
+      options: commonOpts,
+    })
+  );
+
+  const peH = Array.isArray(st.step4_per?.history) ? st.step4_per.history : [];
+  renderChart(
+    "chartStep4",
+    peH.some((d) => isFiniteNum(d?.pe) || isFiniteNum(d?.forward_pe)),
+    "과거 PER 시계열 데이터가 없습니다 (신규 상장 또는 적자 구간).",
+    () => ({
+      type: "line",
+      data: {
+        labels: peH.map((d) => d.period),
+        datasets: [
+          { label: "PE Ratio", data: peH.map((d) => (isFiniteNum(d?.pe) ? Number(d.pe) : null)), borderColor: "#2563eb", backgroundColor: "#2563eb", tension: 0.25 },
+          { label: "Forward PE", data: peH.map((d) => (isFiniteNum(d?.forward_pe) ? Number(d.forward_pe) : null)), borderColor: "#f59e0b", backgroundColor: "#f59e0b", borderDash: [5, 5], tension: 0.25 },
+        ],
+      },
+      options: commonOpts,
+    })
+  );
+
+  const pegH = Array.isArray(st.step5_peg_dividend?.history) ? st.step5_peg_dividend.history : [];
+  renderChart(
+    "chartStep5",
+    pegH.some((d) => isFiniteNum(d?.peg)),
+    "과거 PEG 시계열 데이터가 없습니다 (신규 상장 또는 미산출).",
+    () => ({
+      type: "bar",
+      data: {
+        labels: pegH.map((d) => d.period),
+        datasets: [
+          {
+            label: "PEG Ratio",
+            data: pegH.map((d) => (isFiniteNum(d?.peg) ? Number(d.peg) : null)),
+            backgroundColor: pegH.map((d) => (isFiniteNum(d?.peg) && Number(d.peg) <= 1.0 ? "#10b981" : "#f59e0b")),
+          },
+        ],
+      },
+      options: commonOpts,
+    })
+  );
+
+  const pt = st.step6_fair_value?.analyst_target || {};
+  const dcfV = st.step6_fair_value?.dcf?.fair_value;
+  const fvEntries = [
+    { label: "현재가", value: r.profile?.current_price, color: "#0f172a" },
+    { label: "목표가 Low", value: pt.low, color: "#94a3b8" },
+    { label: "목표가 Avg", value: pt.average, color: "#2563eb" },
+    { label: "목표가 High", value: pt.high, color: "#10b981" },
+    { label: "자체 DCF", value: dcfV, color: "#8b5cf6" },
+  ].filter((item) => isFiniteNum(item.value));
+
+  renderChart(
+    "chartStep6",
+    fvEntries.length > 0,
+    "비교 가능한 주가/목표가 데이터가 없습니다.",
+    () => ({
+      type: "bar",
+      data: {
+        labels: fvEntries.map((e) => e.label),
+        datasets: [{ label: "주가 ($)", data: fvEntries.map((e) => Number(e.value)), backgroundColor: fvEntries.map((e) => e.color) }],
+      },
+      options: { ...commonOpts, plugins: { legend: { display: false } } },
+    })
+  );
+
+  const roeH = Array.isArray(st.step8_roe?.history) ? st.step8_roe.history : [];
+  renderChart(
+    "chartStep8",
+    roeH.some((d) => isFiniteNum(d?.roe) || isFiniteNum(d?.debt_to_equity)),
+    "과거 ROE 및 부채비율 시계열 데이터가 없습니다.",
+    () => ({
+      data: {
+        labels: roeH.map((d) => d.period),
+        datasets: [
+          { type: "bar", label: "ROE (%)", data: roeH.map((d) => (isFiniteNum(d?.roe) ? Number(d.roe) : null)), backgroundColor: "#2563eb", yAxisID: "y" },
+          { type: "line", label: "Debt/Equity", data: roeH.map((d) => (isFiniteNum(d?.debt_to_equity) ? Number(d.debt_to_equity) : null)), borderColor: "#ef4444", tension: 0.25, yAxisID: "y1" },
+        ],
+      },
+      options: {
+        ...commonOpts,
+        scales: {
+          y: { position: "left", title: { display: true, text: "ROE %" } },
+          y1: { position: "right", grid: { drawOnChartArea: false }, title: { display: true, text: "D/E" } },
+        },
+      },
+    })
+  );
+
+  const roicH = Array.isArray(st.step9_roic?.history) ? st.step9_roic.history : [];
+  renderChart(
+    "chartStep9",
+    roicH.some((d) => isFiniteNum(d?.roic)),
+    "과거 ROIC 시계열 데이터가 없습니다.",
+    () => ({
+      type: "bar",
+      data: {
+        labels: roicH.map((d) => d.period),
+        datasets: [
+          {
+            label: "ROIC (%)",
+            data: roicH.map((d) => (isFiniteNum(d?.roic) ? Number(d.roic) : null)),
+            backgroundColor: roicH.map((d) => {
+              if (!isFiniteNum(d?.roic)) return "#94a3b8";
+              const v = Number(d.roic);
+              return v >= 20 ? "#15803d" : v >= 15 ? "#22c55e" : v >= 10 ? "#f59e0b" : "#ef4444";
+            }),
+          },
+        ],
+      },
+      options: commonOpts,
+    })
+  );
+}
+
+async function triggerAnalyze(tickerInput) {
+  const ticker = String(tickerInput || "").trim();
+  if (!ticker || STATE.dispatching) return;
+
+  const banner = getActiveStatusBanner();
+  if (banner) banner.classList.remove("hidden");
+
+  const tkEsc = escHtml(ticker);
+  const cfg = getGhConfig();
+  if (!cfg.repo || !cfg.token) {
+    if (banner) {
+      banner.innerHTML = `⚠️ GitHub Actions 연동을 위해 우측 상단 <strong>⚙️ GitHub 연동 설정</strong>에서 저장소(<code>owner/repo</code>)와 PAT 토큰을 먼저 입력해 주세요.<br/>(로컬 터미널에서는 <code>python scripts/analyze_stock.py ${tkEsc}</code> 로 즉시 실행할 수 있습니다.)`;
+    }
+    openModal();
+    return;
+  }
+
+  const publishNotion = document.getElementById("publishNotionCheck")?.checked ?? false;
+  if (banner) {
+    banner.innerHTML = `⏳ <strong>${tkEsc}</strong> 분석 워크플로우를 GitHub Actions에 요청 중입니다...`;
+  }
+
+  STATE.dispatching = true;
+  try {
+    const repoPath = normalizeRepoInput(cfg.repo);
+    const url = `https://api.github.com/repos/${repoPath}/actions/workflows/analyze-stock.yml/dispatches`;
+    const res = await fetch(url, {
+      method: "POST",
+      headers: {
+        Accept: "application/vnd.github+json",
+        Authorization: `Bearer ${cfg.token}`,
+        "X-GitHub-Api-Version": "2022-11-28",
+      },
+      body: JSON.stringify({
+        ref: cfg.branch || "main",
+        inputs: { ticker, publish_notion: publishNotion },
+      }),
+    });
+
+    if (res.status === 204) {
+      const actionsHref = safeUrl(`https://github.com/${repoPath}/actions`);
+      if (banner) {
+        banner.innerHTML = `✅ <strong>${tkEsc}</strong> 리포트 조사가 시작되었습니다! 약 1~2분 뒤 완료되면 이 페이지에 자동 반영됩니다.${actionsHref ? ` <a href="${escHtml(actionsHref)}" target="_blank" rel="noopener">GitHub Actions 진행 상황 보기 →</a>` : ""}`;
+      }
+    } else {
+      const errTxt = await res.text();
+      if (banner) {
+        banner.innerHTML = `❌ 요청 실패 (${res.status}): ${escHtml(errTxt.slice(0, 180))}`;
+      }
+    }
+  } catch (err) {
+    if (banner) {
+      banner.innerHTML = `❌ 네트워크 오류: ${escHtml(err?.message || "알 수 없는 오류")}`;
+    }
+  } finally {
+    STATE.dispatching = false;
+  }
+}
+
+function showSettingsError(msg) {
+  const el = document.getElementById("settingsError");
+  if (!el) return;
+  if (!msg) {
+    el.textContent = "";
+    el.classList.add("hidden");
+  } else {
+    el.textContent = msg;
+    el.classList.remove("hidden");
+  }
+}
+
+function openModal() {
+  const cfg = getGhConfig();
+  document.getElementById("cfgRepo").value = cfg.repo;
+  document.getElementById("cfgBranch").value = cfg.branch;
+  document.getElementById("cfgToken").value = cfg.token;
+  const persistEl = document.getElementById("cfgPersistToken");
+  if (persistEl) persistEl.checked = cfg.persistToken;
+  showSettingsError("");
+  document.getElementById("settingsModal").classList.remove("hidden");
+}
+
+function closeModal() {
+  document.getElementById("settingsModal").classList.add("hidden");
+  showSettingsError("");
+}
+
+function handleRoute() {
+  const seq = ++STATE.routeSeq;
+  const hash = window.location.hash || "#/";
+  const match = hash.match(/^#\/report\/([^/?#]+)/);
+  if (match) {
+    let decoded = match[1];
+    try {
+      decoded = decodeURIComponent(match[1]);
+    } catch {
+      // Keep raw segment if malformed percent-encoding
+    }
+    if (decoded.trim()) {
+      openReport(decoded, seq);
+      return;
+    }
+  }
+  clearCharts();
+  document.title = "해달 정기주주총회 · 9단계 주식 분석 리포트";
+  document.getElementById("detailView").classList.add("hidden");
+  document.getElementById("dashboardView").classList.remove("hidden");
+  renderDashboard();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("analyzeForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    triggerAnalyze(document.getElementById("tickerInput").value);
+  });
+  document.getElementById("filterSearch").addEventListener("input", renderDashboard);
+  document.getElementById("sortSelect").addEventListener("change", renderDashboard);
+  document.getElementById("btnHome").addEventListener("click", () => {
+    window.location.hash = "#/";
+  });
+  document.getElementById("btnSettings").addEventListener("click", openModal);
+  document.getElementById("btnCloseModal").addEventListener("click", closeModal);
+  document.getElementById("modalBackdrop").addEventListener("click", closeModal);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !document.getElementById("settingsModal").classList.contains("hidden")) {
+      closeModal();
+    }
+  });
+
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-action='reanalyze']");
+    if (btn) {
+      triggerAnalyze(btn.dataset.ticker || "");
+    }
+  });
+
+  document.getElementById("btnClearSettings").addEventListener("click", () => {
+    localStorage.removeItem("haedal_gh_repo");
+    localStorage.removeItem("haedal_gh_branch");
+    localStorage.removeItem("haedal_gh_token");
+    sessionStorage.removeItem("haedal_gh_token");
+    document.getElementById("cfgRepo").value = "";
+    document.getElementById("cfgBranch").value = "main";
+    document.getElementById("cfgToken").value = "";
+    const persistEl = document.getElementById("cfgPersistToken");
+    if (persistEl) persistEl.checked = false;
+    closeModal();
+  });
+
+  document.getElementById("settingsForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const repo = normalizeRepoInput(document.getElementById("cfgRepo").value);
+    const branch = document.getElementById("cfgBranch").value.trim() || "main";
+    const token = document.getElementById("cfgToken").value.trim();
+    const persist = Boolean(document.getElementById("cfgPersistToken")?.checked);
+
+    if (repo && !/^[^/\s]+\/[^/\s]+$/.test(repo)) {
+      showSettingsError("저장소는 owner/repo 형식으로 입력해 주세요 (예: username/rich-haedal-stock-analysis).");
+      return;
+    }
+
+    localStorage.setItem("haedal_gh_repo", repo);
+    localStorage.setItem("haedal_gh_branch", branch);
+    if (persist) {
+      localStorage.setItem("haedal_gh_token", token);
+      sessionStorage.removeItem("haedal_gh_token");
+    } else {
+      sessionStorage.setItem("haedal_gh_token", token);
+      localStorage.removeItem("haedal_gh_token");
+    }
+    closeModal();
+  });
+
+  window.addEventListener("hashchange", handleRoute);
+  loadIndex().then(handleRoute);
+});

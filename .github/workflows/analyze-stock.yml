@@ -1,0 +1,75 @@
+name: Analyze Stock Report
+
+on:
+  workflow_dispatch:
+    inputs:
+      ticker:
+        description: "Ticker or company name (e.g. AVGO, NVDA, ANT, 앤스로픽)"
+        required: true
+        type: string
+      publish_notion:
+        description: "Also publish report to Notion (requires NOTION_TOKEN & NOTION_PARENT_PAGE_ID secrets)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate workflow inputs
+        env:
+          INPUT_TICKER: ${{ inputs.ticker }}
+        run: |
+          python3 -c '
+          import os, re, sys
+          t = os.environ.get("INPUT_TICKER", "").strip()
+          if not t or len(t) > 40 or not re.fullmatch(r"[A-Za-z0-9가-힣 .\-]+", t):
+              print("Invalid ticker input format.", file=sys.stderr)
+              sys.exit(1)
+          '
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run 9-step stock analysis
+        env:
+          INPUT_TICKER: ${{ inputs.ticker }}
+          INPUT_PUBLISH_NOTION: ${{ inputs.publish_notion }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
+          EXPOSE_NOTION_URL: ${{ vars.EXPOSE_NOTION_URL || 'false' }}
+        run: |
+          if [ "$INPUT_PUBLISH_NOTION" = "true" ]; then
+            python scripts/analyze_stock.py "$INPUT_TICKER" --publish-notion
+          else
+            python scripts/analyze_stock.py "$INPUT_TICKER"
+          fi
+
+      - name: Commit and push updated report data
+        env:
+          INPUT_TICKER: ${{ inputs.ticker }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "report: analyze $INPUT_TICKER"
+            git push
+          else
+            echo "No changes to commit."
+          fi
