@@ -143,6 +143,15 @@ def publish_to_notion(report: dict[str, Any]) -> str | None:
         for item in qual["growth_drivers"][:5]:
             blocks.append(_bullet(item.get("detail", ""), item.get("title", "")))
 
+    mx = qual.get("multiple_expansion")
+    if isinstance(mx, dict) and mx.get("summary"):
+        blocks.append(_h3(f"📈 시장 기대감 & 멀티플 확장 매력도 [{mx.get('verdict', '')}]"))
+        blocks.append(_p(mx.get("summary", "")))
+        for c in (mx.get("catalysts") or [])[:4]:
+            blocks.append(_bullet(str(c), "멀티플 정당화 근거"))
+        if mx.get("watch_out"):
+            blocks.append(_bullet(mx["watch_out"], "멀티플 축소 경계 트리거"))
+
     thesis = qual.get("investment_thesis", {})
     if thesis:
         blocks.append(_h3("투자 매력 및 종합 전략"))

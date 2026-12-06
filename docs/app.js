@@ -603,6 +603,29 @@ function renderReportDetail(r) {
       </div>
 
       ${
+        q.multiple_expansion && q.multiple_expansion.summary
+          ? (() => {
+              const mx = q.multiple_expansion;
+              const mxCls = mx.score === "높음" ? "badge-pass" : mx.score === "주의" ? "badge-fail" : "badge-warn";
+              const cats = Array.isArray(mx.catalysts) ? mx.catalysts : [];
+              return `<div class="formula-box" style="margin-top:20px;border-left:4px solid var(--primary);">
+                <div class="card-head" style="margin-bottom:8px;">
+                  <h4 style="margin:0;">📈 시장 기대감 &amp; 멀티플 확장 매력도 (높은 PER 정당화 여부)</h4>
+                  <span class="badge ${mxCls}">${escHtml(mx.verdict || mx.score || "판단")}</span>
+                </div>
+                <p style="margin:0 0 10px;">${escHtml(mx.summary)}</p>
+                ${
+                  cats.length
+                    ? `<ul style="margin:0 0 10px;padding-left:18px;">${cats.map((c) => `<li>${escHtml(c)}</li>`).join("")}</ul>`
+                    : ""
+                }
+                ${mx.watch_out ? `<div class="muted small"><strong>⚠️ 멀티플 축소 경계 트리거:</strong> ${escHtml(mx.watch_out)}</div>` : ""}
+              </div>`;
+            })()
+          : ""
+      }
+
+      ${
         q.investment_thesis
           ? `<div class="thesis-box" style="margin-top:20px;">
               <h4 style="margin-top:0;">🎯 투자 매력 및 종합 전략</h4>

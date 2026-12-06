@@ -148,6 +148,13 @@ def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_
   "growth_drivers": [
     {{"title": "성장 동력 제목", "detail": "구체적인 미래 수익 모델 및 확장 근거 (2~3문장)"}}
   ],
+  "multiple_expansion": {{
+    "verdict": "상승 (높은 멀티플 정당화 가능) | 중립 (실적 검증 필요) | 부담 (멀티플 축소 주의) 중 하나",
+    "score": "높음 | 보통 | 주의 중 하나",
+    "summary": "시장이 이 기업에 대해 기대감을 계속 높이고 있는지, PER이 높아져도 프리미엄 멀티플을 부여하고 투자할 만한 구조적 매력이 있는지 핵심 판단 (2~3문장)",
+    "catalysts": ["높은 PER을 정당화하는 시장 기대감 근거 1", "근거 2", "근거 3"],
+    "watch_out": "부여된 높은 멀티플이 급격히 축소(디레이팅)될 수 있는 핵심 경계 트리거"
+  }},
   "investment_thesis": {{
     "short_term": "단기 관점 (1~2문장)",
     "long_term": "중장기 관점 (1~2문장)",
@@ -221,6 +228,13 @@ def build_qual_report(quant: dict[str, Any], override_qual: dict[str, Any] | Non
                 "growth_drivers": [
                     {"title": "향후 실적 컨센서스 및 IR 자료 참고", "detail": quant["steps"]["step3_analyst_estimates"]["summary"]}
                 ],
+                "multiple_expansion": {
+                    "verdict": "중립 (실적 검증 필요)",
+                    "score": "보통",
+                    "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+                    "catalysts": [quant["steps"]["step2_analyst_ratings"]["summary"], quant["steps"]["step3_analyst_estimates"]["summary"]],
+                    "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성",
+                },
                 "investment_thesis": {
                     "short_term": quant["steps"]["step2_analyst_ratings"]["summary"],
                     "long_term": quant["steps"]["step9_roic"]["summary"],
