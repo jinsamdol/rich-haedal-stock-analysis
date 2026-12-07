@@ -1,0 +1,364 @@
+{
+  "ticker": "005930.KS",
+  "generated_at": "2026-12-07 01:47 UTC",
+  "profile": {
+    "short_name": "SamsungElec",
+    "long_name": "Samsung Electronics Co., Ltd.",
+    "exchange": "KSC",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "website": "https://www.samsung.com",
+    "currency": "KRW",
+    "current_price": 185000.0,
+    "market_cap_usd_b": 1204706.52,
+    "week52_high": 374500.0,
+    "week52_low": 102700.0,
+    "beta": 1.62,
+    "summary_en": "Samsung Electronics Co., Ltd. engages in the consumer electronics, information technology and mobile communications, and device solutions businesses worldwide. The company operates through four divisions: Device eXperience (DX), Device Solutions (DS), SDC, and Harman. The company offers smartphones, tablets, audio sounds, watches, switches, and accessories; TVs, and sound devices; appliances, including refrigerators, washing machines and dryers, vacuum cleaners, cooking appliances, dishwashers, air conditioners, and air purifiers; monitors and memory storage products; displays, and smart and LED signages; and other accessories. It also engages in venture capital investments, cloud services, network devices installation, semiconductor equipment services, digital advertising platforms, marketing, consulting, connected services provider, logistics, financing, and software design activities. In addition, the company provides toll processing and sales of semiconductors and display panels; development and sale of network solutions; manufacture of semiconductors and food; the provision of repair services for electronic devices; and development and supply of semiconductor process defect and quality control software, as well as digital televisions, foundry, system large scale integration (LSI). Further, it provides connected car systems, audio and visual products, enterprise automation solutions, and connected services. The company operates an industrial space. Samsung Electronics Co., Ltd. was incorporated in 1969 and is based in Suwon-si, South Korea."
+  },
+  "scorecard": {
+    "pass": 6,
+    "warn": 2,
+    "fail": 0,
+    "neutral": 1,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 3.35%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 3.35,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 302231360.0,
+          "revenue_growth_pct": null,
+          "net_income_usd_m": 54730018.0,
+          "eps": null
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 258935494.0,
+          "revenue_growth_pct": -14.33,
+          "net_income_usd_m": 14473401.0,
+          "eps": null
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 300870903.0,
+          "revenue_growth_pct": 16.2,
+          "net_income_usd_m": 33621363.0,
+          "eps": null
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 333605938.0,
+          "revenue_growth_pct": 10.88,
+          "net_income_usd_m": 44260956.0,
+          "eps": null
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 97.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 97.2,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "0m",
+          "strong_buy": 11,
+          "buy": 24,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 36
+        },
+        {
+          "month": "-1m",
+          "strong_buy": 11,
+          "buy": 24,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 36
+        },
+        {
+          "month": "-2m",
+          "strong_buy": 12,
+          "buy": 24,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 36
+        },
+        {
+          "month": "-3m",
+          "strong_buy": 11,
+          "buy": 24,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 36
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.0%는 유의)",
+      "eps_spread_pct": 57.0,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 695462000.0,
+          "avg_usd_m": 722578979.64,
+          "high_usd_m": 758643000.0,
+          "growth_pct": 116.6,
+          "num_analysts": 33
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 873408921.0,
+          "avg_usd_m": 1016224153.57,
+          "high_usd_m": 1413948000.0,
+          "growth_pct": 40.64,
+          "num_analysts": 36
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 42483.0,
+          "avg": 47598.71,
+          "high": 59916.0,
+          "growth_pct": 620.65,
+          "num_analysts": 34
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 59021.71,
+          "avg": 76813.83,
+          "high": 102815.0,
+          "growth_pct": 61.38,
+          "num_analysts": 34
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "warn",
+      "summary": "후행 순이익 기준 PER은 아직 산출되지 않으며(적자/신규상장), Forward PER은 2.41배로 높은 프리미엄이 형성되어 있습니다.",
+      "current_pe": null,
+      "forward_pe": 2.41,
+      "historical_avg_pe": null,
+      "history": []
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.13로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.13,
+      "dividend_yield_pct": 9.75,
+      "dividend_ttm_raw": null,
+      "history": []
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "월가 애널리스트 평균 목표주가 $444472.22 (현재가 대비 +140.3%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 213000.0,
+        "average": 444472.22,
+        "median": 440000.0,
+        "high": 690000.0,
+        "upside_pct": 140.26,
+        "num_analysts": 36
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 827255.52,
+        "assumptions": {
+          "fcf_ttm_usd_b": 118200.39,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": 347.17
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.03,
+        "current_ratio": 3.1,
+        "fcf_margin_pct": 19.9
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($37657095.44)가 현재 주가($185000.0) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "Forward PER",
+      "pe_used": 2.41,
+      "current_price": 185000.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 241.03,
+        "fair_per": 490.56,
+        "fair_price": 37657095.44,
+        "upside_pct": 20255.19,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 620.65
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 61.38
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 41.58% (기간 평균 41.58%), 부채비율 0.03로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 41.58,
+      "avg_roe_pct": 41.58,
+      "std_roe_pct": null,
+      "debt_to_equity": 0.03,
+      "distorted": false,
+      "history": []
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "neutral",
+      "summary": "현재 ROIC N/A% (기간 평균 N/A%) → [데이터 부족]",
+      "current_roic_pct": null,
+      "avg_roic_pct": null,
+      "grade": "데이터 부족",
+      "history": []
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/005930/",
+      "financials": "https://stockanalysis.com/quote/krx/005930/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/005930/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/005930/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/005930.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/005930.KS/"
+  },
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "SamsungElec (005930.KS) — Technology / Consumer Electronics",
+    "business_overview": "Samsung Electronics Co., Ltd. engages in the consumer electronics, information technology and mobile communications, and device solutions businesses worldwide. The company operates through four divisions: Device eXperience (DX), Device Solutions (DS), SDC, and Harman. The company offers smartphones, tablets, audio sounds, watches, switches, and accessories; TVs, and sound devices; appliances, including refrigerators, washing machines and dryers, vacuum cleaners, cooking appliances, dishwashers, ",
+    "recent_issues": [
+      {
+        "title": "[중국증시 주간 포인트] 美 금리결정과 3Q 경제지표, 中 10월 PMI 발표, 中 5중전회, 국내외 기술 빅테크 실적발표와 이벤트, 상하이 위성인터넷 산업 계획 - 뉴스핌",
+        "detail": "출처: 뉴스핌 (Mon, 26 Oct 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.0%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 97.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.0%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 97.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC N/A% (기간 평균 N/A%) → [데이터 부족]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/prediction-this-is-what-will-happen-to-microns-stock-price-in-2027/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/musk-says-us-chip-fabs-are-optimistically-10-percent-of-asias-thats-intels-pitch?ref=yahoofinance&tlnk=yf-261205-45q3r2vp",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Is Samsung Electronics (KOSE:A005930) Weighing A $15 Billion AI Infrastructure Deal?",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-weighing-161237176.html",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Micron’s President Says It Had “Between 10 and 15” DRAM Rivals in 2000. Now It Has 2",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/05/taiwan-semiconductor-tsmc-stock-no-real-rival-why-no-brainer-buy/",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "SamsungElec (005930.KS) Q1 FY2026 earnings call transcript - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXd2VzBpZW1ZYURBRGphWWItWTdtWVpCRFlVV041bVV4WVh0bTk4a0c0N1lqRjlSWnpHREVMV250UU9rNWU4R003UHdFNHVERXdiWllkN194cDRXUFNoMGZlRldXYnZZWkpaRGhDUkpOTTJ5V0dfYm91b2VoYm0wRmllb2I4T1lfcm5Fc1VoYkktRFAtMm9YM3U3dw?oc=5",
+        "date": "Thu, 30 Apr 2026"
+      },
+      {
+        "title": "Samsung Elec likely to report stupendous surge in quarterly profit to record level - Reuters",
+        "publisher": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQUQ2clIyQmtpYmJJaFZHX0l4X05Ndm8xRTduMkFqcUNwMWVpNnZlN1B1THE3aWRSYnFlcUZqY0l0NHFpWk9Ick9TOTh4VVBaYlhuZjJPTzgtTURtR0NhRnFtSVhEY3ZjdmNnZ2QydFZGbENybHU3bmJkX0paaTJMUm9walVZeTlOc1JDcXpXcUx2Z1lxM1BEak1OcHQ5dW5ucmxzTldURVY0dnNwa1pqQVhWaU56cXV4TUF0a29QMUFqQm51WTBQTzFKc1RMYkg1a0l2Q1l3TzhBVm93MHJlOUtjNkNkWlI1b0E?oc=5",
+        "date": "Mon, 06 Apr 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "[중국증시 주간 포인트] 美 금리결정과 3Q 경제지표, 中 10월 PMI 발표, 中 5중전회, 국내외 기술 빅테크 실적발표와 이벤트, 상하이 위성인터넷 산업 계획 - 뉴스핌",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jV2xCcTBmSmRkZkc1WU5DS250cFY3TVctUDFVYmZHSmF5Ulo4UGpUSlBDNXJfeEhINlVDLVhYNjBWMjVMNGlyR2ZYV1FVaFEtQ3hfVXljUkR2cnBC?oc=5",
+        "date": "Mon, 26 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null
+}

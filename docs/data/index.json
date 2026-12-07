@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-07 01:03 UTC",
+  "updated_at": "2026-12-07 01:47 UTC",
   "reports": [
+    {
+      "ticker": "005930.KS",
+      "name": "SamsungElec",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "current_price": 185000.0,
+      "market_cap_usd_b": 1204706.52,
+      "generated_at": "2026-12-07 01:47 UTC",
+      "scorecard": {
+        "pass": 6,
+        "warn": 2,
+        "fail": 0,
+        "neutral": 1,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": 2.41,
+      "peg": 0.13,
+      "roe_pct": 41.58,
+      "roic_pct": null,
+      "target_price": 444472.22,
+      "target_upside_pct": 140.26,
+      "graham_price": 37657095.44,
+      "one_liner": "SamsungElec (005930.KS) — Technology / Consumer Electronics",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "MRNA",
       "name": "Moderna, Inc.",
