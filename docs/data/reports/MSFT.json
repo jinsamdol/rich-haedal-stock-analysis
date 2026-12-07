@@ -1,0 +1,659 @@
+{
+  "ticker": "MSFT",
+  "generated_at": "2026-12-08 01:34 KST",
+  "profile": {
+    "short_name": "Microsoft Corporation",
+    "long_name": "Microsoft Corporation",
+    "exchange": "NMS",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "website": "https://www.microsoft.com",
+    "currency": "USD",
+    "current_price": 453.43,
+    "market_cap_usd_b": 3367.26,
+    "week52_high": 559.15,
+    "week52_low": 349.2,
+    "beta": 1.07,
+    "summary_en": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington."
+  },
+  "scorecard": {
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 13.74%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 13.74,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 198270.0,
+          "revenue_growth_pct": 17.96,
+          "net_income_usd_m": 72738.0,
+          "eps": 9.65
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 211915.0,
+          "revenue_growth_pct": 6.88,
+          "net_income_usd_m": 72361.0,
+          "eps": 9.68
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 245122.0,
+          "revenue_growth_pct": 15.67,
+          "net_income_usd_m": 88136.0,
+          "eps": 11.8
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 281724.0,
+          "revenue_growth_pct": 14.93,
+          "net_income_usd_m": 101832.0,
+          "eps": 13.64
+        },
+        {
+          "period": "FY 2026",
+          "revenue_usd_m": 331839.0,
+          "revenue_growth_pct": 17.79,
+          "net_income_usd_m": 133749.0,
+          "eps": 17.95
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 346445.0,
+          "revenue_growth_pct": 17.91,
+          "net_income_usd_m": 142631.0,
+          "eps": 19.15
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 94.8%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 94.8,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 40,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 57
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 38,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 55
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 39,
+          "buy": 14,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 55
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 41,
+          "buy": 12,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 58
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 41,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 58
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 41,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 58
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Wells Fargo",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$750",
+          "upside": "+65.35%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Stifel Nicolaus",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$650",
+          "upside": "+43.30%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Evercore ISI",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$635",
+          "upside": "+40.00%",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "firm": "DZ BANK AG",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "n/a",
+          "upside": "n/a",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "firm": "Citi",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$680",
+          "upside": "+49.92%",
+          "date": "Nov 24, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다.",
+      "eps_spread_pct": 14.0,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 385062.0,
+          "avg_usd_m": 395968.68,
+          "high_usd_m": 403797.0,
+          "growth_pct": 19.33,
+          "num_analysts": 49
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 437636.0,
+          "avg_usd_m": 478476.49,
+          "high_usd_m": 504609.0,
+          "growth_pct": 20.84,
+          "num_analysts": 54
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 19.55,
+          "avg": 20.08,
+          "high": 21.9,
+          "growth_pct": 16.23,
+          "num_analysts": 33
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 22.9,
+          "avg": 24.26,
+          "high": 26.3,
+          "growth_pct": 20.81,
+          "num_analysts": 33
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 23.68배(Forward 18.82배)로 과거 평균(31.22배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 23.68,
+      "forward_pe": 18.82,
+      "historical_avg_pe": 31.22,
+      "history": [
+        {
+          "period": "FY 2022",
+          "pe": 26.41,
+          "forward_pe": 25.33
+        },
+        {
+          "period": "FY 2023",
+          "pe": 34.99,
+          "forward_pe": 32.37
+        },
+        {
+          "period": "FY 2024",
+          "pe": 37.69,
+          "forward_pe": 35.35
+        },
+        {
+          "period": "FY 2025",
+          "pe": 36.31,
+          "forward_pe": 34.5
+        },
+        {
+          "period": "FY 2026",
+          "pe": 20.72,
+          "forward_pe": 20.14
+        },
+        {
+          "period": "Current",
+          "pe": 23.68,
+          "forward_pe": 21.83
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.96로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.96,
+      "dividend_yield_pct": 0.86,
+      "dividend_ttm_raw": "3.71 (0.82%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "peg": 1.59,
+          "dividend_yield": 0.96
+        },
+        {
+          "period": "FY 2023",
+          "peg": 2.71,
+          "dividend_yield": 0.8
+        },
+        {
+          "period": "FY 2024",
+          "peg": 2.58,
+          "dividend_yield": 0.67
+        },
+        {
+          "period": "FY 2025",
+          "peg": 3.04,
+          "dividend_yield": 0.67
+        },
+        {
+          "period": "FY 2026",
+          "peg": 1.25,
+          "dividend_yield": 0.98
+        },
+        {
+          "period": "Current",
+          "peg": 1.32,
+          "dividend_yield": 0.86
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $636.18 (현재가 대비 +40.3%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 440.0,
+        "average": 636.18,
+        "median": 630.0,
+        "high": 870.0,
+        "upside_pct": 40.3,
+        "num_analysts": 54
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 3.27,
+        "assumptions": {
+          "fcf_ttm_usd_b": 2.99,
+          "growth_rate_used_pct": 19.7,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 19.7% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -99.28
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.28,
+        "current_ratio": 1.22,
+        "fcf_margin_pct": 0.9
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($916.43)가 현재 주가($453.43) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 23.68,
+      "current_price": 453.43,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 18.5,
+        "growth_used_pct": 18.5,
+        "capped": false,
+        "fair_per": 45.5,
+        "fair_price": 871.24,
+        "upside_pct": 92.14,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 16.23
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 20.81
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 19.68,
+        "growth_used_pct": 19.68,
+        "capped": false,
+        "fair_per": 47.86,
+        "fair_price": 916.43,
+        "upside_pct": 102.11,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 34.22% (기간 평균 37.44%), 부채비율 0.28로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 34.22,
+      "avg_roe_pct": 37.44,
+      "std_roe_pct": 4.75,
+      "debt_to_equity": 0.28,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2022",
+          "roe": 47.15,
+          "debt_to_equity": 0.47
+        },
+        {
+          "period": "FY 2023",
+          "roe": 38.82,
+          "debt_to_equity": 0.39
+        },
+        {
+          "period": "FY 2024",
+          "roe": 37.13,
+          "debt_to_equity": 0.36
+        },
+        {
+          "period": "FY 2025",
+          "roe": 33.28,
+          "debt_to_equity": 0.33
+        },
+        {
+          "period": "FY 2026",
+          "roe": 34.04,
+          "debt_to_equity": 0.29
+        },
+        {
+          "period": "Current",
+          "roe": 34.22,
+          "debt_to_equity": 0.28
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 28.45% (기간 평균 39.35%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 28.45,
+      "avg_roic_pct": 39.35,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": 61.87
+        },
+        {
+          "period": "FY 2023",
+          "roic": 45.6
+        },
+        {
+          "period": "FY 2024",
+          "roic": 38.47
+        },
+        {
+          "period": "FY 2025",
+          "roic": 32.48
+        },
+        {
+          "period": "FY 2026",
+          "roic": 29.25
+        },
+        {
+          "period": "Current",
+          "roic": 28.45
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/msft/",
+      "financials": "https://stockanalysis.com/stocks/msft/financials/",
+      "ratios": "https://stockanalysis.com/stocks/msft/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/msft/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=MSFT",
+    "yahoo_finance": "https://finance.yahoo.com/quote/MSFT/"
+  },
+  "name_ko": "마이크로소프트",
+  "qualitative": {
+    "one_liner": "강력한 클라우드 및 엔터프라이즈 AI 해자를 바탕으로 밸류에이션 매력까지 갖춘 초우량 빅테크 대표주",
+    "business_overview": "마이크로소프트는 생산성 소프트웨어(Office 365, Teams), 클라우드 플랫폼(Azure), 그리고 개인용 컴퓨팅 및 게이밍을 아우르는 글로벌 종합 IT 기업입니다. 엔터프라이즈 시장에서의 막강한 독점적 지위를 바탕으로 구독형 모델과 AI 인프라 소비 기반 매출을 창출하며 독보적인 수익성을 유지하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "OpenAI 성장세 둔화 우려와 MS 주가 영향",
+        "detail": "최근 OpenAI의 성장 속도 둔화 이슈가 수면 위로 떠오르며 MS 주가에 단기 하락 압력으로 작용했습니다. 파트너십 의존도에 대한 시장의 우려가 제기되고 있으나, 기업용 AI 인프라 부문의 견조한 수요는 지속되고 있습니다."
+      },
+      {
+        "title": "애저(Azure) 클라우드 고성장 및 기업용 AI 수요 가속",
+        "detail": "애저 연매출이 1,000억 달러 고지를 돌파하며 자본지출(Capex) 투자에 대한 우려를 실적으로 입증했습니다. 월가 애널리스트들 역시 94.8%의 매수 의견과 함께 평균 목표주가 $636 이상을 제시하며 긍정적 전망을 유지하고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "OpenAI 관련 리스크 노출 및 파트너십 변수",
+        "detail": "OpenAI의 성장 정체나 내부 변동성은 MS의 생성형 AI 모멘텀에 직간접적인 영향을 줄 수 있습니다. 파트너십 의존도가 높은 만큼 관련 리스크가 불거질 경우 단기 주가 변동성이 확대될 수 있습니다."
+      },
+      {
+        "title": "AI 인프라 Capex 증가에 따른 단기 마진 압박",
+        "detail": "엔터프라이즈 AI 수요 폭증에 대응하기 위한 대규모 데이터센터 및 인프라 투자가 계속되고 있습니다. 수익화 속도가 투자를 따라잡지 못할 경우 영업이익률 개선이 일시적으로 지연될 수 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "애저(Azure) 중심의 기업용 AI 인프라 확장",
+        "detail": "클라우드 인프라와 최첨단 AI 모델을 결합한 애저 플랫폼이 글로벌 기업 시장을 빠르게 점유하고 있습니다. AI 소비 기반 매출 확대는 향후 수년간 높은 이익 성장을 이끌 핵심 동력입니다."
+      },
+      {
+        "title": "Microsoft 365 Copilot을 통한 B2B 수익성 극대화",
+        "detail": "기존의 막강한 B2B 소프트웨어 고객 기반에 Copilot 구독을 추가 적용하면서 고객당 평균 매출(ARPU)이 가속화되고 있습니다. 높은 마진의 정기 구독 매출 확대가 장기 이익 구조를 강화합니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 Forward PER(18.82배)과 PEG(0.96)는 과거 5년 평균 PER(31.22배) 및 견조한 실적 성장률 대비 뚜렷하게 저평가된 구간입니다. 높은 ROE(34.22%)와 강력한 경제적 해자를 바탕으로 시장 우려가 해소될 시 프리미엄 멀티플 재평가(Re-rating)가 기대됩니다.",
+      "catalysts": [
+        "애저(Azure) 클라우드 매출 내 AI 기여도 가속화",
+        "Microsoft 365 Copilot의 B2B 침투율 상승 및 고마진 구독 매출 확대",
+        "과거 평균 PER(31.22배) 수준으로의 밸류에이션 갭 메우기"
+      ],
+      "watch_out": "AI 인프라 대규모 투자 대비 실질 매출 가속 지연 및 OpenAI 파트너십 균열 발생 시 디레이팅 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "OpenAI 둔화 우려로 인한 단기 주가 조정은 Forward PER 18배 수준의 밸류에이션 매력도를 극대화해주는 구간입니다.",
+      "long_term": "클라우드 및 기업용 AI 시장의 절대 강자로서 높은 ROE와 경제적 해자를 통해 우상향 기조를 이어갈 전망입니다.",
+      "strategy": "단기 노이즈에 따른 분할 매수 관점이 유효하며, 애저 분기 성장률과 AI Capex 대비 매출화 속도를 모니터링해야 합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-05",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-04",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-28",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-10-28",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-28",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-02",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965d8k.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Why OpenAI's growth rate is becoming Microsoft's problem",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Accelerating Demand Across Enterprise AI Infrastructure Buildout Strengthens Microsoft Corp. (MSFT)",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/technology/ai/articles/accelerating-demand-across-enterprise-ai-161747472.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Salesforce Just Stopped Reporting Agentforce Revenue. Here’s What It Means for Shareholders",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/07/salesforce-just-stopped-reporting-agentforce-revenue-heres-what-it-means-for-shareholders/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "The Magnificent Seven Are No Longer Leading Wall Street’s Recovery. Here’s Where the Money Is Going.",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/etf/2026/12/07/the-magnificent-seven-are-no-longer-leading-wall-streets-recovery-heres-where-the-money-is-going/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Here is What to Know Beyond Why Microsoft Corporation (MSFT) is a Trending Stock - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2o0VDAtNjV1QXVsWjFab1RuV3E4QWxHMzBoaEFCWnY0WDNuT05KRFhvRWYxNXJyMm9nT2hrNV9JVVZ2TkQ4eFNwNFJ1Uk0zN2pRQWxSOGRLbGk1dXhLZWlFOVBpT0FJb2JjRGFMUDZiSXpsYXJ5WHZDYUpJTUdQNFVKRFp0ajFuQ1hsOFJUaFhxRVhiSTF4RzBNcE9oSnRrYUduUw?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "Microsoft announces quarterly earnings release date - Microsoft Source",
+        "publisher": "Microsoft Source",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVG9pakxFUnFzQkZhVTRtRDEtaUE5dUVZenVTNVcwa0tXWHhMNnV0QUN3bEhib0M1WmMzSEdvc3NBUndGV3JEakVtTFVoYXdNZUlBTE5tSWhodldQSWZ5UkJxSTJvaXFOdm96clpFY2xXYklycDE5OW14QW9LTC1wNHB1YTRpUEx3TUFnVlVUREd4Q0x0NFJaSFB3dGg5NEtPRFE?oc=5",
+        "date": "Wed, 07 Oct 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "마이크로소프트, AI 보안 보고서 ‘사이버 펄스(Cyber Pulse)’ 발표 - Microsoft Source",
+        "publisher": "Microsoft Source",
+        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOcGRwNXJHeHlqanFMekNJaDJmSE1CeHpqRkM4c3VEWklSY2VNLXNRREtvSEpCUHlaODdONHQzSWktanloMEVvOWFzY3BicFNfNEFVVjB5UWpaaEhSQmRwLVV2V3ltWWFFN3BuSEo1WXRCNV9DRjFOSDJGdFRhS2kwczc4ek9pZnRQSzBWaHd6VFlJQy03aFhkSUVTR2FhOXBzQmFYOGU5RURCUXBRMkpHT0pUYjVqU19iaDd5dEZsWV9CaldHd2FKVDhxOHpOV1BMNm9qT1MwVDYyT1ZsdHRaQ1B3VW1sOG5tZFJaTXpiN3pwOVRndXNEcGlid21qSnF3R250ZmxqWWpSZUR4RWpoaC1sb1EtZ05mRlBsVms2YUJXMkhMN3Bpb3V3N25JbDhGdE9vWWpxOGZJZ2hwRFNIOFhPU0ZyakRNa2hIZm9n?oc=5",
+        "date": "Wed, 11 Feb 2026"
+      },
+      {
+        "title": "월가, '마이크로소프트(MSFT)' 매수 추천...\"AI 불안할수록 돈 몰린다\" - 코인리더스",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TZ1gwUFNwSFJYNTV2VVU3NHpKTVBlUTZVQVItbU1ZeXJRS21LVkRIV3lPbmg5TkpoNENIS2FBbUdlUlFUQ2tPSzVn?oc=5",
+        "date": "Wed, 07 Oct 2026"
+      },
+      {
+        "title": "MSFT|Microsoft Corp|가격:453.595|Chg%:+3.595 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLOTV6bU1tU3RlYlJpUVZFcGJZTGNwc3ZUVmZDS3VMbk5sZ1hVTEtlYTEwZjFIY1h5M0EwOE9lTzN5enVmd0s1VjE3SU1QZWg1Z1c5cWJ6Yy1nQjFkcHc?oc=5",
+        "date": "Wed, 28 Oct 2026"
+      },
+      {
+        "title": "MS, 애저 연매출 1000억달러 돌파…투자 결실에 시간외 주가 상승 - 매일경제",
+        "publisher": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nWmd1aWtaSmlCaEdVYmRMLVdlek5SYW1ac0k3RHlJWHI2UVNHSE1uYmFpejNTNXduMDBKRmszdHRYR0MtcmdaWDVJOWpJQQ?oc=5",
+        "date": "Thu, 30 Jul 2026"
+      },
+      {
+        "title": "마이크로소프트 +8.88%·메타 -7.45%...빅테크, 어닝쇼크와 대박 갈림길 - 코인리더스",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53c2tXUXpiOGsyc1FPRzlyU0tFVkV3aTA2WlRVOVBWcVVEeElyeG12dTI3WjJiN09FbGtQT0hNa0NHc3hJc1dtcDZB?oc=5",
+        "date": "Thu, 30 Jul 2026"
+      },
+      {
+        "title": "Microsoft Corporation Fell 7% This Week. Here’s Where the Stock Could Be Headed in 2026 - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXFRZW00aWV1WG1JbHBFZXZVSHNEcnFsYUNIRWpYT2lMNW1TMVZZNFRKZmdoR1VwdUNqbUJLS2VYNlNYWUo5VzNPd0pTTDcyeXdDeGRxNlkxaEJ6S2wzeXoxakxZOFpxSmJpR2tyWU5jUUdpeFZVM3NON1V5Wm9zdHJrNmQwSFVxQ3ZDQ21WWWVfSlZ1OEFkSTNlQlhoS1NPd3RYZGppejE4TkxYVWVPNU1Bcw?oc=5",
+        "date": "Mon, 09 Feb 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "warn",
+    "reviewed_at": "2026-12-08 01:35 KST",
+    "reviewer": "Gemini API (gemini-3.6-flash) + Rule Engine",
+    "summary": "OpenAI 관련 리스크 및 애저 연매출 1000억 달러 돌파 등 핵심 뉴스 출처와 정성적 서술은 잘 부합하지만, 정량 지표 중 일부 수치(DCF 적정가치 및 PER 수준)에 데이터 이상치가 존재해 검토 및 보완이 필요합니다.",
+    "source_verification": "뉴스 출처의 OpenAI 성장세 둔화 우려, 기업용 AI 수요 및 애저 연매출 이슈가 정성 분석과 적절히 연결되어 있음을 확인했습니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "key_metrics.dcf_fair_value",
+        "detail": "dcf_fair_value 수치가 3.27로 기록되어 있습니다. 현재 주가($453.43) 대비 단위 오류나 계산 이상치일 수 있으므로 정리가 필요합니다."
+      },
+      {
+        "severity": "low",
+        "section": "key_metrics.pe",
+        "detail": "현재가 $453.43 기준 PER 23.68배 및 Forward PER 18.82배는 실제 시장 산출 방식(TTM EPS 대비)에 비해 다소 낮게 집계되었을 가능성이 있으므로 데이터 소스 재확인이 권장됩니다."
+      }
+    ]
+  }
+}
