@@ -659,13 +659,43 @@ function renderReportDetail(r) {
     ...(Array.isArray(q.news_en) ? q.news_en.slice(0, 4) : []),
   ];
 
+  const quickListRows = [...STATE.index]
+    .sort((a, b) => String(fmtKst(b.generated_at) || "").localeCompare(String(fmtKst(a.generated_at) || "")))
+    .map((item) => {
+      const itk = String(item.ticker || "");
+      const isCur = itk.toUpperCase() === String(r.ticker || "").toUpperCase();
+      const dName = getDisplayName(itk, item.name, item.name_ko);
+      return `<div class="quick-list-row${isCur ? " is-current" : ""}">
+        <div class="quick-list-meta">
+          <span class="quick-list-name">${escHtml(dName)}</span>
+          <span class="quick-list-date">${escHtml(fmtKst(item.generated_at))}</span>
+        </div>
+        ${
+          isCur
+            ? `<span class="badge badge-pass">현재 보기</span>`
+            : `<a class="btn btn-outline btn-sm" href="#/report/${encodeURIComponent(itk)}">조회</a>`
+        }
+      </div>`;
+    })
+    .join("");
+
   detail.innerHTML = `
     <div class="detail-nav">
-      <a href="#/" class="btn btn-outline">← 리포트 관리로 돌아가기</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="#/" class="btn btn-outline">← 리포트 관리</a>
+        <button type="button" class="btn btn-outline" id="btnToggleQuickList">📋 리포트 목록 (${STATE.index.length})</button>
+      </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         ${notionDetailBadge}
         <button type="button" class="btn btn-primary" data-action="reanalyze" data-ticker="${tkEsc}">🔄 최신 데이터 재조사</button>
       </div>
+    </div>
+    <div id="quickListPanel" class="quick-list-panel hidden">
+      <div class="quick-list-head">
+        <strong>📋 저장된 리포트 목록 (${STATE.index.length}개)</strong>
+        <button type="button" class="btn-icon" id="btnCloseQuickList" aria-label="목록 닫기">✕</button>
+      </div>
+      <div class="quick-list-items">${quickListRows || '<div class="muted small">저장된 리포트가 없습니다.</div>'}</div>
     </div>
     <div id="detailTriggerStatus" class="status-banner status-banner-light hidden"></div>
 
@@ -958,6 +988,14 @@ function renderReportDetail(r) {
   `;
 
   drawDetailCharts(r);
+
+  const quickPanel = document.getElementById("quickListPanel");
+  document.getElementById("btnToggleQuickList")?.addEventListener("click", () => {
+    quickPanel?.classList.toggle("hidden");
+  });
+  document.getElementById("btnCloseQuickList")?.addEventListener("click", () => {
+    quickPanel?.classList.add("hidden");
+  });
 }
 
 function renderChart(canvasId, hasData, emptyMessage, configBuilder) {

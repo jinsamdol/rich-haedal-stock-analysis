@@ -395,6 +395,54 @@ a:hover { text-decoration: underline; }
   flex-wrap: wrap;
   gap: 10px;
 }
+.quick-list-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+.quick-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.quick-list-head strong { font-size: 0.94rem; }
+.quick-list-items {
+  max-height: min(300px, 45dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.quick-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 9px;
+  background: var(--surface-alt);
+}
+.quick-list-row.is-current {
+  background: #dbeafe;
+  border: 1px solid #93c5fd;
+}
+.quick-list-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.quick-list-name { font-weight: 700; font-size: 0.9rem; color: var(--text); }
+.quick-list-date { font-size: 0.78rem; color: var(--muted); }
 .detail-hero {
   background: var(--surface);
   border: 1px solid var(--border);
