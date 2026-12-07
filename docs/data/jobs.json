@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 01:11 KST",
+  "updated_at": "2026-12-08 01:12 KST",
   "jobs": [
+    {
+      "ticker": "003230.KS",
+      "name": "삼양식품",
+      "status": "success",
+      "reason": "제출된 삼양식품(003230.KS) 리포트는 정량적 재무 지표와 정성적 분석 내용 간의 모순이 없고, 높은 ROE, ROIC 및 성장률 수치가 정확히 반영되어 있습니다.",
+      "updated_at": "2026-12-08 01:12 KST"
+    },
     {
       "ticker": "ANT",
       "name": "앤스로픽",
@@ -70,13 +77,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 08:22 UTC"
-    },
-    {
-      "ticker": "003230.KS",
-      "name": "삼양식품",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 08:15 UTC"
     },
     {
       "ticker": "278470.KS",

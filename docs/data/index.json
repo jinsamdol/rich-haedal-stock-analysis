@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:10 KST",
+  "updated_at": "2026-12-08 01:11 KST",
   "reports": [
+    {
+      "ticker": "003230.KS",
+      "name": "SamyangFood",
+      "name_ko": "삼양식품",
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "currency": "KRW",
+      "current_price": 1256000.0,
+      "market_cap_usd_b": 9461.46,
+      "generated_at": "2026-12-08 01:11 KST",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 20.23,
+      "forward_pe": 14.04,
+      "peg": 0.6,
+      "roe_pct": 34.83,
+      "roic_pct": 35.89,
+      "target_price": 1824118.0,
+      "target_upside_pct": 45.23,
+      "graham_price": 3632031.64,
+      "one_liner": "불닭 브랜드 기반 글로벌 폭풍 성장에 따른 압도적 ROE·ROIC와 강한 경제적 해자를 보유한 K-푸드 대표 기업",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
@@ -259,35 +288,6 @@
       "target_upside_pct": 56.57,
       "graham_price": 2374.72,
       "one_liner": "ASML Holding N.V. - New York Re (ASML) — Technology / Semiconductor Equipment & Materials",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "003230.KS",
-      "name": "SamyangFood",
-      "name_ko": "삼양식품",
-      "sector": "Consumer Defensive",
-      "industry": "Packaged Foods",
-      "currency": "KRW",
-      "current_price": 1256000.0,
-      "market_cap_usd_b": 9461.46,
-      "generated_at": "2026-12-07 08:14 UTC",
-      "scorecard": {
-        "pass": 9,
-        "warn": 0,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 20.23,
-      "forward_pe": 14.04,
-      "peg": 0.61,
-      "roe_pct": 34.83,
-      "roic_pct": 35.89,
-      "target_price": 1824118.0,
-      "target_upside_pct": 45.23,
-      "graham_price": 3632031.64,
-      "one_liner": "SamyangFood (003230.KS) — Consumer Defensive / Packaged Foods",
       "notion_published": false,
       "notion_url": null
     },
