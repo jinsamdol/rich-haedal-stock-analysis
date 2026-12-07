@@ -1,0 +1,599 @@
+{
+  "ticker": "GEV",
+  "generated_at": "2026-12-07 14:49 UTC",
+  "profile": {
+    "short_name": "GE Vernova Inc.",
+    "long_name": "GE Vernova Inc.",
+    "exchange": "NYQ",
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "website": "https://www.gevernova.com",
+    "currency": "USD",
+    "current_price": 731.6,
+    "market_cap_usd_b": 193.64,
+    "week52_high": 1195.94,
+    "week52_low": 607.4,
+    "beta": 1.2,
+    "summary_en": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation technologies, including onshore and offshore wind turbines and blades. The Electrification segment provides grid solutions; power conversion; electrification software; and solar and storage solutions technologies required for the transmission, distribution, conversion, storage, and orchestration of electricity from point of generation to point of consumption. The company was incorporated in 2023 and is headquartered in Cambridge, Massachusetts."
+  },
+  "scorecard": {
+    "pass": 6,
+    "warn": 3,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 3.63%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 3.63,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 33006.0,
+          "revenue_growth_pct": null,
+          "net_income_usd_m": -633.0,
+          "eps": null
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 29654.0,
+          "revenue_growth_pct": -10.16,
+          "net_income_usd_m": -2736.0,
+          "eps": -10.0
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 33239.0,
+          "revenue_growth_pct": 12.09,
+          "net_income_usd_m": -438.0,
+          "eps": -1.6
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 34935.0,
+          "revenue_growth_pct": 5.1,
+          "net_income_usd_m": 1552.0,
+          "eps": 5.58
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 38068.0,
+          "revenue_growth_pct": 8.97,
+          "net_income_usd_m": 4884.0,
+          "eps": 17.69
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 44040.0,
+          "revenue_growth_pct": 16.91,
+          "net_income_usd_m": 10368.0,
+          "eps": 38.26
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 81.1%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 81.1,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 24,
+          "buy": 6,
+          "hold": 8,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 38
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 24,
+          "buy": 6,
+          "hold": 7,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 37
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 24,
+          "buy": 6,
+          "hold": 7,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 37
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 26,
+          "buy": 6,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 38
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 25,
+          "buy": 7,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 37
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 24,
+          "buy": 6,
+          "hold": 7,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 37
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "J.P. Morgan",
+          "rating": "Hold",
+          "action": "Downgrades",
+          "price_target": "$1,000 → $950",
+          "upside": "+29.82%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Rothschild & Co Redburn",
+          "rating": "Hold",
+          "action": "Downgrades",
+          "price_target": "$1,200 → $590",
+          "upside": "-19.37%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "Bernstein",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$1,298",
+          "upside": "+77.38%",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "firm": "Bank of America Securities",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$1,310",
+          "upside": "+79.02%",
+          "date": "Nov 30, 2026"
+        },
+        {
+          "firm": "Erste Group",
+          "rating": "Hold",
+          "action": "Downgrades",
+          "price_target": "n/a",
+          "upside": "n/a",
+          "date": "Nov 18, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "warn",
+      "summary": "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다.",
+      "eps_spread_pct": 36.9,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 45910.4,
+          "avg_usd_m": 47091.57,
+          "high_usd_m": 48048.0,
+          "growth_pct": 23.7,
+          "num_analysts": 34
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 51070.78,
+          "avg_usd_m": 53668.43,
+          "high_usd_m": 57586.9,
+          "growth_pct": 13.97,
+          "num_analysts": 32
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 30.03,
+          "avg": 31.78,
+          "high": 32.73,
+          "growth_pct": 79.67,
+          "num_analysts": 21
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 22.22,
+          "avg": 26.16,
+          "high": 31.87,
+          "growth_pct": -17.68,
+          "num_analysts": 24
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 19.18배(Forward 28.2배)로 과거 평균(47.34배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 19.18,
+      "forward_pe": 28.2,
+      "historical_avg_pe": 47.34,
+      "history": [
+        {
+          "period": "FY 2024",
+          "pe": 58.38,
+          "forward_pe": 51.96
+        },
+        {
+          "period": "FY 2025",
+          "pe": 36.31,
+          "forward_pe": 59.6
+        },
+        {
+          "period": "Current",
+          "pe": 19.12,
+          "forward_pe": 31.47
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "warn",
+      "summary": "현재 PEG 1.06로 기준(≤ 1.0)을 상회하나, 피터 린치 매도 구간(> 2.0) 미만으로 프리미엄 정당화 여부를 함께 판단해야 합니다.",
+      "current_peg": 1.06,
+      "dividend_yield_pct": 0.27,
+      "dividend_ttm_raw": "2.00 (0.27%)",
+      "history": [
+        {
+          "period": "FY 2024",
+          "peg": 1.79,
+          "dividend_yield": 0.08
+        },
+        {
+          "period": "FY 2025",
+          "peg": 2.17,
+          "dividend_yield": 0.19
+        },
+        {
+          "period": "Current",
+          "peg": 0.89,
+          "dividend_yield": 0.27
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $1,125.00 (현재가 대비 +53.8%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 590.0,
+        "average": 1125.0,
+        "median": 1139.0,
+        "high": 1400.0,
+        "upside_pct": 53.77,
+        "num_analysts": 33
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 3244.45,
+        "assumptions": {
+          "fcf_ttm_usd_b": 22.1,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": 343.47
+      },
+      "financial_health": {
+        "grade": "보통",
+        "debt_to_equity": 0.25,
+        "current_ratio": 0.81,
+        "fcf_margin_pct": 50.2
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($2,231.42) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($731.60) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 19.18,
+      "current_price": 731.6,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 21.62,
+        "growth_used_pct": 21.62,
+        "capped": false,
+        "fair_per": 51.74,
+        "fair_price": 1973.57,
+        "upside_pct": 169.76,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 79.67
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": -17.68
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 26.67,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 2231.42,
+        "upside_pct": 205.01,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 103.54% (기간 평균 36.84%), 부채비율 0.25로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 103.54,
+      "avg_roe_pct": 36.84,
+      "std_roe_pct": 36.53,
+      "debt_to_equity": 0.25,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2023",
+          "roe": -4.74,
+          "debt_to_equity": 0.14
+        },
+        {
+          "period": "FY 2024",
+          "roe": 16.43,
+          "debt_to_equity": 0.1
+        },
+        {
+          "period": "FY 2025",
+          "roe": 42.64,
+          "debt_to_equity": 0.1
+        },
+        {
+          "period": "Current",
+          "roe": 93.03,
+          "debt_to_equity": 0.3
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 26.79% (기간 평균 14.85%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 26.79,
+      "avg_roic_pct": 14.85,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": -16.3
+        },
+        {
+          "period": "FY 2023",
+          "roic": 0.99
+        },
+        {
+          "period": "FY 2024",
+          "roic": 12.03
+        },
+        {
+          "period": "FY 2025",
+          "roic": 50.73
+        },
+        {
+          "period": "Current",
+          "roic": 26.79
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/gev/",
+      "financials": "https://stockanalysis.com/stocks/gev/financials/",
+      "ratios": "https://stockanalysis.com/stocks/gev/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/gev/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=GEV",
+    "yahoo_finance": "https://finance.yahoo.com/quote/GEV/"
+  },
+  "name_ko": null,
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "GE Vernova Inc. (GEV) — Industrials / Specialty Industrial Machinery",
+    "business_overview": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation",
+    "recent_issues": [
+      {
+        "title": "GE버노바 GEV(GE VERNOVA INC) | 이익전망 - 초이스스탁US",
+        "detail": "출처: 초이스스탁US (Sat, 05 Dec 2026)"
+      },
+      {
+        "title": "GE Vernova, 실적 예상치 상회·전망 상향에 주가 2.5% 상승 - Investing.com 한국어",
+        "detail": "출처: Investing.com 한국어 (Wed, 28 Oct 2026)"
+      },
+      {
+        "title": "Ge Vernova Inc (GEV) 주식 움직였습니다 상승 3.90%에 10월1일: 어떤 신호인가요? - TradingKey",
+        "detail": "출처: TradingKey (Thu, 01 Oct 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 81.1%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다."
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 81.1%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 26.79% (기간 평균 14.85%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [
+      {
+        "form": "10-Q",
+        "date": "2026-10-28",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-28",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gev-20261028.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-08-27",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000153/gev-20260825.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-07-22",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-22",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gev-20260722.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-05-22",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000115/gev-20260520.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It “At Best, Priced to Perfection”",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/bloom-energy-sinks-9-as-ai-spending-fears-return-morningstar-calls-it-at-best-priced-to-perfection?ref=yahoofinance&tlnk=yf-261207-c8xq7jmf",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "What Just Happened To GE Vernova Stock?",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/gev/articles/631852/what-just-happened-to-ge-vernova-stock-2/2026-12-07",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/rothschild-co-redburn-just-cut-its-ge-vernova-target-from-1200-to-590?ref=yahoofinance&tlnk=yf-261205-5mm7hm45",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027",
+        "publisher": "MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/event-ge-vernova-raises-gas-contract-outlook-sees-250-billion-backlog-by-2027-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "GE Vernova Stock And 2 Power Infrastructure Picks For Faster US Grid Buildout",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-stock-2-power-061607336.html",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Musk Says Tesla’s Powercore “Would Replace a Substation.” That’s GE Vernova’s and Eaton’s Turf",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/musk-says-teslas-powercore-would-replace-a-substation-thats-ge-vernovas-and-eatons-turf?ref=yahoofinance&tlnk=yf-261206-55698h5j",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "GE Vernova (GEV) Rises Higher Than Market: Key Facts - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMkp1NnBhR216REZtTVN4cGlCeGNrY1dGaHVKOTlqNGdXVnliSVlyVjBlMXlUVTNvYThjQ2ZTODNCOW8xNVR2UHhmWXpkcXBZTnRZWlJtMkphOWdUeFlaQ3plUzJyUEZHUHlSUUMwSldLLVNuY09XVGRob2htd3AyUEZ0WG1pSzZNS0hxUzdhS3FpaGw5ejlr?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "GE Vernova downgraded by Analyst with a new price target - Quantisnow",
+        "publisher": "Quantisnow",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWhkTnJXTUt4VWVSVjlvbzNtVWpHdGEybHhlNEhtQklBaGF4VVd1Q0RJcjVHcmdvUUplR25Vc2J0cDFiX1VTekdEMlMtOXh5UFBEQjdvdGEwQ2JjRkI0aU9DWjBHeXNDYlEzYWhUQTV1eEU5Mk1XY1B3WnFvaXN3SFRvRC1lRl94QXhudUFPTHdWd0psdWc3dDZDUzVocU8z?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "GE버노바 GEV(GE VERNOVA INC) | 이익전망 - 초이스스탁US",
+        "publisher": "초이스스탁US",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Pa3J3UWtyOFpzT3BJLWZjU2l4WjBaQlJSZUVqTkZkMjlRcml3eVVfNUJoQXFlQXE4Q2h6MmtJdDd3Y3pRdmNZSi0xeUswUTltcXJPV3Jxa25CbkVp?oc=5",
+        "date": "Sat, 05 Dec 2026"
+      },
+      {
+        "title": "GE Vernova, 실적 예상치 상회·전망 상향에 주가 2.5% 상승 - Investing.com 한국어",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdkJva2hhUVpyS0RnbTVBYjYtdEdUXzBiWjNjRGFyV2hhMmd6anlueXhNWFFQS2dKRXVMaF9jOVVLZENBMlVCaVRUcW9PLVdITm93V19zNGdQV1VrSVpGa3ByYVk?oc=5",
+        "date": "Wed, 28 Oct 2026"
+      },
+      {
+        "title": "Ge Vernova Inc (GEV) 주식 움직였습니다 상승 3.90%에 10월1일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDRyejBVVXltVHlpTUEzRWtmUzRjaFZuMUlIRUpHZ1pfWHpmYVJWN2EwcWZORTJXbUYzREtNUGhnTlVrOC1oSjhKd3NoclNnMWowUzhrSkN2YkRsZ0V5RHdhbUVaS1AxQnd0WTlvd0NNRFZqc1VINW5WemcxYXFlVUJ4OXEtZkk0TFpWQXNB?oc=5",
+        "date": "Thu, 01 Oct 2026"
+      },
+      {
+        "title": "Jefferies, 밸류에이션 전망 반영해 GE Vernova 목표주가 하향 - Investing.com 한국어",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsdTViTGI3Q2RUZ1oyWHBUS2F3ODdWbnhRNVo1OW51QmZFcnpIZ2J3WWpKRExqeFl1UHoyNEtic0hNS3pFSUxjbS1TTlZTd3Uta3JBNUp3U2dpWDc0bGpzWFpCNzktWVZyZnVPWUVSbjQ3Zzd0?oc=5",
+        "date": "Thu, 29 Oct 2026"
+      },
+      {
+        "title": "GE Vernova Stock Is Up 44% Over the Past Year, Will It Keep Climbing in 2026? Here’s What Analysts Say. - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHY2N1ZVMHpKcVBaZ0ZPSkFYUnpTaUlCVVRTdkp4M0MzcDNUbHN4ODVXWlkxbjdtUnluRjlTREZ6dE50a2JOQkF3UUpuZGtWcjFaWVRvVUN2dEQ0aS1OSXFxR3VaeWxQY2FlbC1NX3FRaGljS1o1cXZyZERaMWhGTkJzbW9lZUhNZDBJVC0zclFKTDgtb0xSX0lVMHBwalNhY3hicjdEYmlPTlhNaEE2cHZiUER0cnd2Z3V5SnF6cG1VWUU4SHc?oc=5",
+        "date": "Mon, 31 Aug 2026"
+      },
+      {
+        "title": "Ge Vernova Inc (GEV) 주식 움직였습니다 하락 3.62%에 10월30일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON0lXMVFHSUlFa3VCenhMNlg2b0tGZzNaQzktV3pvRWdQVWNfWHUtYVpINmNTRTVkRGpWWFJzOUZiZWFQQ0JaVDJieVVCbXgzNXp4dkNVZXNGSnMyRHFrUTJ5ZC1fZXBJLThwU1NLb3B4ZTRHN1k1eG9va2FsSXlPdWNVV2x4ZVBBSzRPal9B?oc=5",
+        "date": "Fri, 30 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 14:49 UTC",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}

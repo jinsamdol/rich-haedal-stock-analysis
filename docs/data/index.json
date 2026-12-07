@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 14:48 UTC",
+  "updated_at": "2026-12-07 14:49 UTC",
   "reports": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "name_ko": null,
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "currency": "USD",
+      "current_price": 731.6,
+      "market_cap_usd_b": 193.64,
+      "generated_at": "2026-12-07 14:49 UTC",
+      "scorecard": {
+        "pass": 6,
+        "warn": 3,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 19.18,
+      "forward_pe": 28.2,
+      "peg": 1.06,
+      "roe_pct": 103.54,
+      "roic_pct": 26.79,
+      "target_price": 1125.0,
+      "target_upside_pct": 53.77,
+      "graham_price": 2231.42,
+      "one_liner": "GE Vernova Inc. (GEV) — Industrials / Specialty Industrial Machinery",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies ",

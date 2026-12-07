@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-07 14:48 UTC",
+  "updated_at": "2026-12-07 14:49 UTC",
   "jobs": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-07 14:49 UTC"
+    },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies ",
