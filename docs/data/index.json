@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 04:04 UTC",
+  "updated_at": "2026-12-07 07:55 UTC",
   "reports": [
+    {
+      "ticker": "000660.KS",
+      "name": "SK hynix",
+      "name_ko": "SK하이닉스",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "currency": "KRW",
+      "current_price": 1234000.0,
+      "market_cap_usd_b": 870183.86,
+      "generated_at": "2026-12-07 07:55 UTC",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 4.65,
+      "forward_pe": 2.29,
+      "peg": 0.03,
+      "roe_pct": 92.54,
+      "roic_pct": 101.31,
+      "target_price": 2823819.0,
+      "target_upside_pct": 128.83,
+      "graham_price": 15524516.13,
+      "one_liner": "SK hynix (000660.KS) — Technology / Semiconductors",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "009150.KS",
       "name": "SamsungElecMech",

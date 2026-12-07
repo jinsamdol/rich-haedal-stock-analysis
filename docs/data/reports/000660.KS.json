@@ -1,0 +1,559 @@
+{
+  "ticker": "000660.KS",
+  "generated_at": "2026-12-07 07:55 UTC",
+  "profile": {
+    "short_name": "SK hynix",
+    "long_name": "SK hynix Inc.",
+    "exchange": "KSC",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "website": "https://www.skhynix.com",
+    "currency": "KRW",
+    "current_price": 1234000.0,
+    "market_cap_usd_b": 870183.86,
+    "week52_high": 2987000.0,
+    "week52_low": 525000.0,
+    "beta": 2.48,
+    "summary_en": "SK hynix Inc. through its subsidiaries, engages in research, develops, manufactures, distributes, and sells semiconductor devices in Korea, China, rest of Asia, the United States, Europe, and internationally. It offers DRAM, such as server memory, graphics memory, mobile memory, PC memory, consumer memory; NAND flash memory; SSD; and MCP products. It also engages in foundry business, produces non-memory semiconductors. The company serves its products for server, networking, mobile, personal computer, consumer, and automotive applications. The company was formerly known as Hynix Semiconductor Inc. and changed its name to SK hynix Inc. in March 2012. SK hynix Inc. was incorporated in 1949 and is headquartered in Icheon-si, South Korea."
+  },
+  "scorecard": {
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 22.6%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 22.6,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 42997792.0,
+          "revenue_growth_pct": 34.79,
+          "net_income_usd_m": 9602316.0,
+          "eps": 13984.0
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 44621568.0,
+          "revenue_growth_pct": 3.78,
+          "net_income_usd_m": 2229560.0,
+          "eps": 3242.0
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 32765719.0,
+          "revenue_growth_pct": -26.57,
+          "net_income_usd_m": -9112428.0,
+          "eps": -13244.0
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 66192960.0,
+          "revenue_growth_pct": 102.02,
+          "net_income_usd_m": 19788681.0,
+          "eps": 28418.66
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 97146675.0,
+          "revenue_growth_pct": 46.76,
+          "net_income_usd_m": 42919287.0,
+          "eps": 60377.79
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 269337169.0,
+          "revenue_growth_pct": 220.31,
+          "net_income_usd_m": 188904587.0,
+          "eps": 265181.57
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 97.6%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 97.6,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 25,
+          "buy": 11,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 37
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 27,
+          "buy": 11,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 39
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 28,
+          "buy": 11,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 40
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 28,
+          "buy": 12,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 41
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 28,
+          "buy": 12,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 41
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 28,
+          "buy": 12,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 41
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 91.2%는 유의)",
+      "eps_spread_pct": 91.2,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 339190000.0,
+          "avg_usd_m": 364573523.18,
+          "high_usd_m": 387551000.0,
+          "growth_pct": 275.28,
+          "num_analysts": 40
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 472174000.0,
+          "avg_usd_m": 584033176.56,
+          "high_usd_m": 738334000.0,
+          "growth_pct": 60.2,
+          "num_analysts": 46
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 268435.94,
+          "avg": 358807.0,
+          "high": 426371.0,
+          "growth_pct": 494.33,
+          "num_analysts": 36
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 387400.8,
+          "avg": 537803.1,
+          "high": 877791.0,
+          "growth_pct": 49.89,
+          "num_analysts": 36
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 4.65배(Forward 2.29배)로 과거 평균(12.26배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 4.65,
+      "forward_pe": 2.29,
+      "historical_avg_pe": 12.26,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 9.38,
+          "forward_pe": 8.27
+        },
+        {
+          "period": "FY 2022",
+          "pe": 23.13,
+          "forward_pe": 220.29
+        },
+        {
+          "period": "FY 2023",
+          "pe": null,
+          "forward_pe": 33.78
+        },
+        {
+          "period": "FY 2024",
+          "pe": 6.06,
+          "forward_pe": 5.05
+        },
+        {
+          "period": "FY 2025",
+          "pe": 10.47,
+          "forward_pe": 7.64
+        },
+        {
+          "period": "Current",
+          "pe": 4.65,
+          "forward_pe": 2.51
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.03로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.03,
+      "dividend_yield_pct": 0.87,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 0.51,
+          "dividend_yield": 1.18
+        },
+        {
+          "period": "FY 2022",
+          "peg": 15.93,
+          "dividend_yield": 1.6
+        },
+        {
+          "period": "FY 2023",
+          "peg": 0.46,
+          "dividend_yield": 0.85
+        },
+        {
+          "period": "FY 2024",
+          "peg": 0.1,
+          "dividend_yield": 1.27
+        },
+        {
+          "period": "FY 2025",
+          "peg": 0.17,
+          "dividend_yield": 0.47
+        },
+        {
+          "period": "Current",
+          "peg": 0.03,
+          "dividend_yield": 0.87
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩2,823,819 (현재가 대비 +128.8%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 1350000.0,
+        "average": 2823819.0,
+        "median": 3000000.0,
+        "high": 4300000.0,
+        "upside_pct": 128.83,
+        "num_analysts": 39
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.06,
+        "current_ratio": 3.12,
+        "fcf_margin_pct": null
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가(₩15,524,516) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩1,234,000) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 4.65,
+      "current_price": 1234000.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 198.47,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 15524516.13,
+        "upside_pct": 1158.06,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 494.33
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 49.89
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 92.54% (기간 평균 28.76%), 부채비율 0.06로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 92.54,
+      "avg_roe_pct": 28.76,
+      "std_roe_pct": 34.3,
+      "debt_to_equity": 0.06,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 16.86,
+          "debt_to_equity": 0.31
+        },
+        {
+          "period": "FY 2022",
+          "roe": 3.57,
+          "debt_to_equity": 0.39
+        },
+        {
+          "period": "FY 2023",
+          "roe": -15.65,
+          "debt_to_equity": 0.61
+        },
+        {
+          "period": "FY 2024",
+          "roe": 31.07,
+          "debt_to_equity": 0.34
+        },
+        {
+          "period": "FY 2025",
+          "roe": 44.14,
+          "debt_to_equity": 0.21
+        },
+        {
+          "period": "Current",
+          "roe": 92.54,
+          "debt_to_equity": 0.06
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 101.31% (기간 평균 29.16%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 101.31,
+      "avg_roic_pct": 29.16,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 13.36
+        },
+        {
+          "period": "FY 2022",
+          "roic": 4.92
+        },
+        {
+          "period": "FY 2023",
+          "roic": -9.71
+        },
+        {
+          "period": "FY 2024",
+          "roic": 23.96
+        },
+        {
+          "period": "FY 2025",
+          "roic": 41.11
+        },
+        {
+          "period": "Current",
+          "roic": 101.31
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/000660/",
+      "financials": "https://stockanalysis.com/quote/krx/000660/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/000660/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/000660/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/000660.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/000660.KS/"
+  },
+  "name_ko": "SK하이닉스",
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "SK hynix (000660.KS) — Technology / Semiconductors",
+    "business_overview": "SK hynix Inc. through its subsidiaries, engages in research, develops, manufactures, distributes, and sells semiconductor devices in Korea, China, rest of Asia, the United States, Europe, and internationally. It offers DRAM, such as server memory, graphics memory, mobile memory, PC memory, consumer memory; NAND flash memory; SSD; and MCP products. It also engages in foundry business, produces non-memory semiconductors. The company serves its products for server, networking, mobile, personal comp",
+    "recent_issues": [
+      {
+        "title": "SK하이닉스, 2026년 3분기 경영실적 발표 - SK hynix",
+        "detail": "출처: SK hynix (Wed, 28 Oct 2026)"
+      },
+      {
+        "title": "노무라 메모리 호황 2028년까지 지속…삼성전자·SK하이닉스 매수 유지 - 아주경제",
+        "detail": "출처: 아주경제 (Mon, 07 Dec 2026)"
+      },
+      {
+        "title": "삼성전자·SK하이닉스, 이틀째 약세…美 AI주 불확실성 여파 - 블루밍비트",
+        "detail": "출처: 블루밍비트 (Mon, 07 Dec 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 91.2%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 97.6%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 91.2%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 97.6%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 101.31% (기간 평균 29.16%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "AI chip pullback risks: the stocks most exposed to further downside",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+        "publisher": "The Wall Street Journal",
+        "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c?siteid=yhoof2&yptr=yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-fervo-energy-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-h8h4c65w",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/anthropic-just-overtook-meta-in-market-value-one-posted-an-operating-loss-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261206-3jjx9q64",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Micron Is “Pretty Much Out of Mobile NAND,” Says CEO Sanjay Mehrotra. That’s Good News for Sandisk",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/micron-is-pretty-much-out-of-mobile-nand-says-ceo-sanjay-mehrotra-thats-good-news-for-sandisk?ref=yahoofinance&tlnk=yf-261206-gw24c8rv",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/prediction-this-is-what-will-happen-to-microns-stock-price-in-2027/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "SK Hynix (KOSE:A000660) Stock May Be Undervalued As Earnings Stay In Focus - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTZOZ0dhSV9lZUtGajc2dS1BM3E4ZnJDS1pQczRtRmpUM3FSUTBNQmhtNmJBcDNzV1puZmlBdE1GLXZGcldYSDU1dkRZY0g3QW8xTXJxU3plUjRQZVRuTm9US0UzTGNHVXJNbWUydExMY2FoSDAyeVNiR3JhcktObk42MGJsNDJmMTNicVFYOVNJY2pfUWpr?oc=5",
+        "date": "Fri, 25 Sep 2026"
+      },
+      {
+        "title": "CLSA Calls Memory Sector an \"Earnings Reset,\" Not a Downturn; Cuts Samsung, SK Hynix Price Targets - BigGo Finance",
+        "publisher": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00TFc4cnNRR0RTd29WcW16dUg5ZjJ5VXl2c2dFT3FfOHJqWnN3ejA0eEpMcVFiUjhNS3hWQ2QzcFVUZm5aYTBoNFlEeWRNNW1OdnZBQUtEZXExTWpjWWNNZ2ljVFZJZm1MNTZyQzFaUHBDNHhsVmc?oc=5",
+        "date": "Tue, 01 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "SK하이닉스, 2026년 3분기 경영실적 발표 - SK hynix",
+        "publisher": "SK hynix",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RbWFPRmUyMjltVDdGN0JoYnVham1kVHJuLWY0NmxVYUxMckNGWTl3NUdDcFlma1k1RTBwZmFZNWVPb25oQWpPR09BRkFxMEM1a0NzYlhwR3hmcFFCdGFoallB?oc=5",
+        "date": "Wed, 28 Oct 2026"
+      },
+      {
+        "title": "노무라 메모리 호황 2028년까지 지속…삼성전자·SK하이닉스 매수 유지 - 아주경제",
+        "publisher": "아주경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42REZ5UWlBbk00eEFPbDNkZEdvRnRvLXFaY3ota0x2aVZ4dHJLYTdQY1A5SEhUdmFxc3g2TG5wMzlReUE0NmdPOUQyX1pVQ1NCRXRoUTljakktZ9IBWEFVX3lxTE9lZC0tSFpYM0dHSXc1TzhpOVlJZ1dVNC1JaWdsNFY2Y1BIbGVlRWpsVEJMdnRoNXhaYWo1Q1hVYXE3WFdOcG1BR0kxQUlXMm9ieUNLeGlISWk?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "삼성전자·SK하이닉스, 이틀째 약세…美 AI주 불확실성 여파 - 블루밍비트",
+        "publisher": "블루밍비트",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5d0VJS1YxeVV3amVIc3BRMVhrTmN3eGRRQThrUzFicWFGVVcwOHF3Z0haVXhfSVhtV2JmUng4UkI0eldlTkdTQ2NMVEVtYkVj?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "반도체 호황 끝나면 SK하이닉스도 끝일까…이미 확보한 ‘50%’에 쏠리는 눈 - 데일리25",
+        "publisher": "데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zeURiTWxicEZkNjFGMXRxT0R4b0V1UmNmNnlTX0E4NURjczZlZVhINzREN3pTZS1lWTVkNWNQUFN4OWJPb3pKQ2hTNUEtUlBMOHVqX0NDSm5XZlpUdE1LaW1LOFdxTEYtdTB5WQ?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "title": "SK하이닉스 청주 인력 1만7천명 전망… 기숙사 3천500실 확충 - 중부매일",
+        "publisher": "중부매일",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HTlduNnloZV9mc05hbl9WcFpVN0JtUkpieUdDUHdjbVZjN3hJWlU3VDdReXVBQ2pjeEpzX0llY0ZEUHY4bDB3b2h4NnBPRnFENFNqd0FpX29NWHBtMjZIRXZJTU4ycXd6UmfSAW5BVV95cUxPd2lZWVZtS2kxbTgyUjY3bm9IaTktYzZuZTBmc185UGVzTGZwd2RIYjJQdXNPNjZDVjQyNkRzUWt1bE95Qzkxb2ZuY1VyOHJ3UWlKU0hqNHgtZXJPaEFfR3NWM0Jhcm1kdXRzX3pOUQ?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "삼전닉스 개미들 '날벼락' 맞았는데…\"지금 사라\" 반전 전망 - 한국경제",
+        "publisher": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oeE1YYzM3Yi1QM0lmcmhHSGVzOF9Gd09keTBDb0p0QW1qRTU2Mng0Q1plNThZLTZ0b0N4VFF4Y3FORWo3ZlhiY3NfWW9xVzlsODNqaDQzZ3FNZw?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 07:55 UTC",
+    "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}
