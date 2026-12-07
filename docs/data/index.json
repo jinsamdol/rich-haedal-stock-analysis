@@ -31,6 +31,35 @@
       "notion_url": null
     },
     {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "name_ko": "모더나",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "currency": "USD",
+      "current_price": 249.71,
+      "market_cap_usd_b": 101.04,
+      "generated_at": "2026-12-08 01:10 KST",
+      "scorecard": {
+        "pass": 1,
+        "warn": 0,
+        "fail": 6,
+        "neutral": 2,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": -59.61,
+      "peg": null,
+      "roe_pct": -34.5,
+      "roic_pct": -35.62,
+      "target_price": 166.37,
+      "target_upside_pct": -33.37,
+      "graham_price": null,
+      "one_liner": "mRNA 플랫폼 기반 바이오테크 선두주자로, 흑자전환 시도와 항암 백신 기대감 속 밸류에이션 부담이 대두되는 기업",
+      "notion_published": false,
+      "notion_url": null
+    },
+    {
       "ticker": "SNDK",
       "name": "Sandisk Corporation",
       "name_ko": "샌디스크",
@@ -433,35 +462,6 @@
       "target_upside_pct": 136.55,
       "graham_price": 1856782.09,
       "one_liner": "SamsungElec (005930.KS) — Technology / Consumer Electronics",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "MRNA",
-      "name": "Moderna, Inc.",
-      "name_ko": "모더나",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "currency": "USD",
-      "current_price": 253.34,
-      "market_cap_usd_b": 102.51,
-      "generated_at": "2026-12-07 02:28 UTC",
-      "scorecard": {
-        "pass": 1,
-        "warn": 0,
-        "fail": 6,
-        "neutral": 2,
-        "total": 9
-      },
-      "pe": null,
-      "forward_pe": -62.52,
-      "peg": null,
-      "roe_pct": -34.5,
-      "roic_pct": -35.62,
-      "target_price": 166.37,
-      "target_upside_pct": -34.33,
-      "graham_price": null,
-      "one_liner": "Moderna, Inc. (MRNA) — Healthcare / Biotechnology",
       "notion_published": false,
       "notion_url": null
     }

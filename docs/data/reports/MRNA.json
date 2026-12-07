@@ -1,6 +1,6 @@
 {
   "ticker": "MRNA",
-  "generated_at": "2026-12-07 02:28 UTC",
+  "generated_at": "2026-12-08 01:10 KST",
   "profile": {
     "short_name": "Moderna, Inc.",
     "long_name": "Moderna, Inc.",
@@ -9,8 +9,8 @@
     "industry": "Biotechnology",
     "website": "https://www.modernatx.com",
     "currency": "USD",
-    "current_price": 253.34,
-    "market_cap_usd_b": 102.51,
+    "current_price": 249.71,
+    "market_cap_usd_b": 101.04,
     "week52_high": 280.8,
     "week52_low": 26.89,
     "beta": 1.22,
@@ -138,11 +138,19 @@
       ],
       "recent_actions": [
         {
+          "firm": "Morgan Stanley",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$200",
+          "upside": "-19.92%",
+          "date": "Dec 7, 2026"
+        },
+        {
           "firm": "Deutsche Bank",
           "rating": "Sell",
           "action": "Downgrades",
           "price_target": "$175",
-          "upside": "-30.92%",
+          "upside": "-29.93%",
           "date": "Dec 3, 2026"
         },
         {
@@ -150,7 +158,7 @@
           "rating": "Hold",
           "action": "Maintains",
           "price_target": "$260",
-          "upside": "+2.63%",
+          "upside": "+4.10%",
           "date": "Dec 2, 2026"
         },
         {
@@ -158,7 +166,7 @@
           "rating": "Hold",
           "action": "Maintains",
           "price_target": "$215 → $200",
-          "upside": "-21.05%",
+          "upside": "-19.92%",
           "date": "Nov 25, 2026"
         },
         {
@@ -166,15 +174,7 @@
           "rating": "Sell",
           "action": "Maintains",
           "price_target": "$77 → $102",
-          "upside": "-59.74%",
-          "date": "Nov 17, 2026"
-        },
-        {
-          "firm": "Morgan Stanley",
-          "rating": "Hold",
-          "action": "Reiterates",
-          "price_target": "$95 → $200",
-          "upside": "-21.05%",
+          "upside": "-59.16%",
           "date": "Nov 17, 2026"
         }
       ]
@@ -226,7 +226,7 @@
       "status": "fail",
       "summary": "순이익 적자 또는 데이터 부족으로 PER 산출이 어렵습니다.",
       "current_pe": null,
-      "forward_pe": -62.52,
+      "forward_pe": -59.61,
       "historical_avg_pe": 8.34,
       "history": [
         {
@@ -274,7 +274,7 @@
         "average": 166.37,
         "median": 175.0,
         "high": 305.0,
-        "upside_pct": -34.33,
+        "upside_pct": -33.37,
         "num_analysts": 19
       },
       "dcf": {
@@ -296,7 +296,7 @@
       "summary": "양수 PER 또는 향후 EPS 성장률 추정치가 부족해 그레이엄 공식을 직접 적용하기 어렵습니다.",
       "pe_basis_label": "N/A",
       "pe_used": null,
-      "current_price": 253.34,
+      "current_price": 249.71,
       "method1_geom_avg": {
         "available": false,
         "growth_pct": 18.54,
@@ -417,50 +417,63 @@
   },
   "name_ko": "모더나",
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
-    "one_liner": "Moderna, Inc. (MRNA) — Healthcare / Biotechnology",
-    "business_overview": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseas",
+    "one_liner": "mRNA 플랫폼 기반 바이오테크 선두주자로, 흑자전환 시도와 항암 백신 기대감 속 밸류에이션 부담이 대두되는 기업",
+    "business_overview": "모더나는 COVID-19 백신(Spikevax)으로 입증된 메신저 RNA(mRNA) 플랫폼 기술을 활용하여 호흡기 질환, 항암제, 희귀질환 치료제 및 백신을 개발하는 바이오테크 기업입니다. 팬데믹 단일 매출 구조에서 벗어나 RSV, 독감, 맞춤형 흑색종 백신 등 다각화된 파이프라인으로 전환하며 상업화 라인업을 확장하고 있습니다.",
     "recent_issues": [
       {
-        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 4.68%에 12월4일: 핵심 원인 공개 - TradingKey",
-        "detail": "출처: TradingKey (Fri, 04 Dec 2026)"
+        "title": "3분기 실적 흑자전환 및 연간 매출 전망 상향",
+        "detail": "모더나는 예상보다 견조한 코로나 백신 매출에 힘입어 3분기 깜짝 흑자전환을 달성하고 연간 매출 성장률 전망치를 15~25%로 상향 조정했습니다. 이로 인해 단기 주가는 상승세를 보였으나, 지속 가능한 순이익 창출 여부에 대해서는 시장의 의구심이 남아있습니다."
       },
       {
-        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 5.22%에 11월30일: 투자자가 알아야 할 정보 - TradingKey",
-        "detail": "출처: TradingKey (Mon, 30 Nov 2026)"
+        "title": "FDA의 mRNA 백신 정책 재정비 및 규제 리스크",
+        "detail": "흑색종 백신 허가 신청을 앞둔 시점에서 미 FDA가 mRNA 백신 평가 기준 및 표준에 대한 재검토에 나섰다는 소식이 전해졌습니다. 규제 환경 변화는 승인 심사 일정 연기나 추가 검증 요구로 이어질 수 있어 파이프라인 상용화 불확실성을 높이고 있습니다."
       },
       {
-        "title": "모더나, 3분기 흑자전환…연간 매출 성장률 전망 15~25%로 상향 - 데이터투자",
-        "detail": "출처: 데이터투자 (Fri, 06 Nov 2026)"
+        "title": "경영진의 대규모 자사주 매도",
+        "detail": "모더나 사장이 주가 상승 구간에서 하루 만에 2억 2천만 달러 규모의 자사주를 매도했다는 소식이 공시되었습니다. 주가가 급등한 시점에서 이루어진 대규모 내부자 매도는 투심에 부정적인 영향을 미치고 있습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "월가 목표가 대비 과도한 주가 프리미엄 및 투자의견 하향",
+        "detail": "현재 주가($249.71)는 월가 애널리스트 평균 목표가($166.37)를 크게 상회하고 있어 밸류에이션 부담이 극심합니다. J.P. Morgan, Deutsche Bank 등 주요 IB들이 Sell(매도) 및 Hold(중립) 의견을 유지하고 있어 주가 하락 조정 위험이 존재합니다."
+      },
+      {
+        "title": "규제 장벽 강화에 따른 차세대 파이프라인 지연 위험",
+        "detail": "FDA의 mRNA 기준 강화 움직임은 모더나의 핵심 차기 동력인 암 백신(mRNA-4157)의 승인 시점을 지연시킬 가능성이 있습니다. 임상 및 허가 일정 차질 시 밸류에이션 디레이팅이 불가피합니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 104.8%는 유의)"
+        "title": "머크(Merck) 제휴 맞춤형 흑색종 백신(mRNA-4157)",
+        "detail": "머크의 키트루다와 병용 투여하는 개인맞춤형 암 백신 임상 3상은 모더나의 가장 강력한 성장 동력입니다. 임상 3상 성공 및 상업화 진입 시 감염병 백신 기업에서 종합 항암 바이오테크로의 재평가가 기대됩니다."
+      },
+      {
+        "title": "호흡기 바이러스 백신 포트폴리오 다각화",
+        "detail": "RSV 백신(mRESVIA) 및 독감-코로나 콤보 백신 등 호흡기 질환 라인업의 출시가 가시화되고 있습니다. 계절성 백신 시장 정착을 통해 매년 예측 가능한 정기적 현금흐름을 확보할 수 있습니다."
+      },
+      {
+        "title": "AI(OpenAI) 활용 R&D 효율화 및 파이프라인 확장",
+        "detail": "OpenAI, Vertex 등과의 글로벌 전략적 제휴를 통해 신약 후보물질 발굴 및 임상 개발 속도를 끌어올리고 있습니다. 인공지능 기술 도입을 통해 R&D 비용 절감과 신약 개발 성공률 향상을 도모하고 있습니다."
       }
     ],
     "multiple_expansion": {
-      "verdict": "중립 (실적 검증 필요)",
-      "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "verdict": "부담 (멀티플 축소 주의)",
+      "score": "주의",
+      "summary": "3분기 흑자전환 및 암 백신 모멘텀으로 주가가 $249.71까지 상승했으나, 이는 증권가 평균 목표가($166.37)를 크게 웃도는 수준입니다. FDA 규제 강화 불확실성과 지속적인 영업적자 구조(ROE -34.5%)를 고려할 때 현 주가 수준에서의 추가적인 멀티플 확장은 정당화되기 어렵습니다.",
       "catalysts": [
-        "애널리스트 매수 의견 비중이 낮거나 커버리지 데이터가 부족합니다.",
-        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 104.8%는 유의)"
+        "머크 공동 개발 흑색종 백신의 성공적인 임상 3상 데이터 및 FDA 조기 승인",
+        "독감-코로나 결합 백신의 성공적인 시장 안착으로 구조적 흑자 정착",
+        "희귀질환 파이프라인의 기술 수출 및 신규 파트너십 체결"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "FDA 심사 기준 강회에 따른 암 백신 승인 지연 및 3분기 일시적 흑자 이후 다시 심화되는 호흡기 백신 매출 감소"
     },
     "investment_thesis": {
-      "short_term": "애널리스트 매수 의견 비중이 낮거나 커버리지 데이터가 부족합니다.",
-      "long_term": "현재 ROIC -35.62% (기간 평균 36.69%) → [매우 비효율적 (<5%)]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "단기적으로 3분기 실적 호조 호재는 이미 주가에 반영되었으며, 내부자 대규모 매도와 FDA 규제 리스크로 인해 변동성이 커질 가능성이 높아 보수적인 접근이 필요합니다.",
+      "long_term": "중장기적으로는 mRNA 기반 흑색종 백신의 성공적인 승인 및 상업화 여부가 모더나의 기업가치 재평가를 결정짓는 핵심 분수령이 될 것입니다.",
+      "strategy": "현 주가 대에서는 신규 매수를 지양하고, FDA 규제 방침 정립과 흑색종 백신의 임상 3상 최종 결과 발표를 확인한 후 진입 여부를 결정하는 관망 전략을 추천합니다."
     },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
     "sec_filings": [
       {
         "form": "8-K",
@@ -501,40 +514,52 @@
     ],
     "news_en": [
       {
+        "title": "FDA revamps mRNA policies ahead of Moderna’s cancer vaccine filing",
+        "publisher": "Pharmaceutical Technology",
+        "url": "https://www.pharmaceutical-technology.com/news/fda-revamps-mrna-policies-ahead-of-modernas-cancer-vaccine-filing/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Prediction: Here’s What Needs to Happen for Moderna’s Stock to Soar in 2027",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/07/prediction-here-s-what-needs-to-happen-for-moderna-s-stock-to-soar-in-2027/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Warning for Moderna: Trump’s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/warning-for-moderna-trumps-fda-launches-a-review-of-mrna-standards-as-it-prepares-a-melanoma-vaccine-filing?ref=yahoofinance&tlnk=yf-261206-qwfcxx7p",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "BioCryst Pharmaceuticals Sees ORLADEYO Sales Near High End, Sets Sights on 2027 Data",
+        "publisher": "MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/event-biocryst-pharmaceuticals-sees-orladeyo-sales-near-high-end-sets-sights-on-2027-data-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Did Phase 3 Melanoma Vaccine Data Just Shift Moderna's (MRNA) Investment Narrative?",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/healthcare/articles/did-phase-3-melanoma-vaccine-141113135.html",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Moderna’s President Just Sold $220 Million of Stock in a Single Day",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/05/modernas-president-just-sold-220-million-of-stock-in-a-single-day/",
+        "date": "2026-12-05"
+      },
+      {
         "title": "MRNA Q3 Earnings Beat on COVID Sales, Raises '26 Outlook, Stock Rises - Eastern Progress",
         "publisher": "Eastern Progress",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOTl1aVdHcnJhaTRBcmd4bzZZSzhIbDBKWUt2TTJYY3pFYUVia3FwcklQX2lhNkV2aHhPcm9HYU94eGM5cXpXcmVodTZLWU05STRYeTlkekZDNnd2ZFBaX1YyRFJ3YkdyRVM1OUpmWTE1cHJBYmp1UDdSTmt5bFo4Ql9jSng3aUc1YzFzS0hiUWtlZ2c1dE5sd05HeHllNjgtY0ZCUUFuS2g0d05ELWJmbk5LOWtvZjA0bTZRVVBiQ0RpZWRTUUV0UU5nb2J3eXpJbGVxTEpzWGVhdnVDVGlVbEF3?oc=5",
         "date": "Sun, 06 Dec 2026"
       },
       {
-        "title": "Moderna Inc (MRNA) Stock Price, Quote, News & History - Benzinga",
-        "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OdEJPb1hNeE9XV2hBNTNwMUZiemU5UVBYTmFtNEV0dTMzZGVmUjBEYTZLbDhfcmtjZU53OGxkLWhmTXgxNktFYjAwbw?oc=5",
-        "date": "Sat, 05 Dec 2026"
-      },
-      {
-        "title": "Moderna, Inc. (MRNA) Analyst/Investor Day - Slideshow (NASDAQ:MRNA) 2026-11-13 - Seeking Alpha",
-        "publisher": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmRHNnFkZWNhT2ltd3BwVWhlb2NOUzdYRFFDYjk0R0hndHdnckFwUVBTZE1XeU9iV3lZLXluN2dSWGF5bG82STFzVVdDUTNRUm1YOERWREdsR1Z5RWNaNl9HeFg3Yy10emFNNWdZMFlqeUptYVdnUEdWLVlXcEZmdWtkVFJHeVBaaU1zbm5mOHk1Zw?oc=5",
-        "date": "Fri, 13 Nov 2026"
-      },
-      {
         "title": "Buy Moderna Stock Before Q3 Earnings? Here's What to Know - Yahoo Finance",
         "publisher": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVRBbms4X2h1ZjhEay1lUzFDUWhYOTVvY1R3cC1YRXI0UXRJRWZsc29jSkJ6WFE3NGdXdW10UkN1ZWo1MFZVSGNZaUVoaUF4Rlh1Q0lvSlRZdEFuYm9iYzBnTjhMX1hTSkYxSlJMNEV3Y0RPOVVma3p3S3A3c1E2WHFmbFVoVzBCTUh4cXBwOXJhWExwRVl5YUx3?oc=5",
         "date": "Mon, 02 Nov 2026"
-      },
-      {
-        "title": "MRNA Stock Up 3% Since Q3 Earnings Release: How to Play the Stock? - TradingView",
-        "publisher": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnhlZURPS3F2WUN4RTBsS0FlVnpyLWJ4cTNNRlA3a2VtUldwaEw4UW1xMHBxMXZhZV9wRnptREpJQTZfWDVPaGFSb1N3OEVULVMwZE1EMVRLTWhuSDFGaXNDR3V2cHRnTG9TNU13NUsxeE9hdzlnd2Uxckttb1hrSXYwaVpDejdjTFBHejdIQ2dZLWZsVXNvU0QtTTdTQ2JGblk0Yk5zRkRlSkVKbm5JcTVjVzBzNlJEWDBZ?oc=5",
-        "date": "Thu, 12 Nov 2026"
-      },
-      {
-        "title": "Moderna Lays Out Oncology-Driven Growth Plan at 2026 Analyst Day - Pharmaceutical Executive",
-        "publisher": "Pharmaceutical Executive",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnhhSFlZd0k2a0txcEZzR0pqWXVkaXl5NU1oOXg1ekZNRElZWGxIYzhnUEQyNjJNWGd3bFUtSHVraXpZdWgwcTNYZkRkT1Y4YmZOSGdjaWlqcHR5QS1xZ3ZoRzFFX3U1RDFMNlJzLXM5LXBHaGd5M2Jxa1NNUDVmb19oc3hyd1VkajM0?oc=5",
-        "date": "Thu, 12 Nov 2026"
       }
     ],
     "news_ko": [
@@ -545,16 +570,16 @@
         "date": "Fri, 04 Dec 2026"
       },
       {
-        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 5.22%에 11월30일: 투자자가 알아야 할 정보 - TradingKey",
-        "publisher": "TradingKey",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnd3S2hiMnJtY1lwWmNVWVdILVVXZmg3MDVaNVJVTzFRT0V0QWl0MzBpQmJPejl2a3FndXFJc0VtVl9QNk1EdGJobldVeVhwVzRRTnB3UFRrby1COFFvVGQ2X2hLaElMck14MWwwM3BzbXE2WERNLVhRU3pNNTZpNC1SeVhsSGJnWnNLS19tWQ?oc=5",
-        "date": "Mon, 30 Nov 2026"
-      },
-      {
         "title": "모더나, 3분기 흑자전환…연간 매출 성장률 전망 15~25%로 상향 - 데이터투자",
         "publisher": "데이터투자",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXUjFYS1oxMnVyQldIeVpLM1ZkMERqT1drSmdUNUhUZFJNd0N3MDBiRjFZY1FwakFvZlR1M0V0QkwtaGNJTzUtQTJMSHZhcTloVEpqTk0xSlpVTWxIMmhwanhZT0cxMlBqZUVrX2p1eXh4Mmc?oc=5",
         "date": "Fri, 06 Nov 2026"
+      },
+      {
+        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 5.22%에 11월30일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnd3S2hiMnJtY1lwWmNVWVdILVVXZmg3MDVaNVJVTzFRT0V0QWl0MzBpQmJPejl2a3FndXFJc0VtVl9QNk1EdGJobldVeVhwVzRRTnB3UFRrby1COFFvVGQ2X2hLaElMck14MWwwM3BzbXE2WERNLVhRU3pNNTZpNC1SeVhsSGJnWnNLS19tWQ?oc=5",
+        "date": "Mon, 30 Nov 2026"
       },
       {
         "title": "MRNA|Moderna Inc|가격:253.340|Chg%:+7.380 - TradingKey",
@@ -563,19 +588,33 @@
         "date": "Fri, 06 Nov 2026"
       },
       {
-        "title": "[모닝 리포트] 알테오젠, mRNA 암 백신 시대에 키트루다SC 가치 부각 - 뉴스핌",
-        "publisher": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVWxWbE40cXd1RUtLVzBWYk94M1dRckpkYVdyaG9UY013WTBfZ3JlQU5JVmFmajhtRDBYYlkweWZDVGpqZFZlYkhFZVk5eXF4NnhzeHZjQUxZOEhY?oc=5",
-        "date": "Mon, 24 Aug 2026"
-      },
-      {
         "title": "미국 mRNA 백신 생태계 - 브런치",
         "publisher": "브런치",
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RT01iMG5xQ3ppcmNUNnY1b0xKd3J4MlM5SFBRZFhtOWNFT0JGMy1UVW1oVGJMWnJHSWdvbkhaNWVfanRKc09BWA?oc=5",
         "date": "Fri, 21 Aug 2026"
+      },
+      {
+        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 9.76%에 11월6일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUNMc3EyaUNvTHpOZ2hKYkk3NlVZM3NPYnlwR2R6TnNRa1ZSbkJ2TGlKQnVsSnRkWGp6M1drdEkzOV82ZGE4R3R0ZXRlR0J4S0VFUDRVQUhNZmxkMWJURzR1ckN6NlJVaVRWS2dOQzRqQzRwQ3BOMjVMOEVVYWh2RGlQREQ3amxKcWY4TFJrTQ?oc=5",
+        "date": "Fri, 06 Nov 2026"
       }
     ]
   },
   "notion_published": false,
-  "notion_url": null
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-08 01:11 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "제출된 모더나(MRNA) 리포트는 정량 지표와 정성적 분석 내용이 상호 유기적으로 잘 부합하며, 주요 수치 및 출처가 적절하게 반영되어 있어 그대로 배포하기에 적합합니다.",
+    "source_verification": "재무 지표(ROE, ROIC, CAGR 등)와 스코어카드 판정이 실제 데이터와 일치하며, 3분기 흑자전환, FDA 규제 리스크, 머크 협력 암 백신 등의 주요 이슈가 뉴스 및 출처를 정확히 반영하고 있습니다.",
+    "issues": [
+      {
+        "severity": "low",
+        "section": "step4_per",
+        "detail": "현재 순이익 적자 구간으로 PER 산출이 불가한 상태이나, forward_pe(-59.61) 등이 지표상 혼선을 줄 수 있으므로 투자자 안내 시 참고가 필요합니다."
+      }
+    ]
+  }
 }
