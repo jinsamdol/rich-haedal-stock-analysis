@@ -179,6 +179,7 @@ def update_index(report: dict) -> None:
         "name": prof["short_name"],
         "sector": prof["sector"],
         "industry": prof["industry"],
+        "currency": prof.get("currency", "USD"),
         "current_price": prof["current_price"],
         "market_cap_usd_b": prof["market_cap_usd_b"],
         "generated_at": report["generated_at"],

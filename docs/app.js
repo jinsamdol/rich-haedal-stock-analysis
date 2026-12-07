@@ -52,9 +52,13 @@ function fmtNum(v, suffix = "", digits = 2) {
   return `${Number(v).toLocaleString("en-US", { maximumFractionDigits: digits })}${suffix}`;
 }
 
-function fmtPrice(v) {
+function fmtPrice(v, currency = "USD") {
   if (!isFiniteNum(v)) return "N/A";
   const n = Number(v);
+  if (String(currency || "USD").toUpperCase() === "KRW") {
+    const absKr = Math.round(Math.abs(n)).toLocaleString("ko-KR");
+    return n < 0 ? `-₩${absKr}` : `₩${absKr}`;
+  }
   const abs = Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   return n < 0 ? `-$${abs}` : `$${abs}`;
 }
@@ -221,8 +225,8 @@ function renderDashboard() {
             <div class="rc-name">${escHtml(r.name || tk)} · ${escHtml(r.sector || "-")}</div>
           </div>
           <div class="rc-price">
-            <strong>${fmtPrice(r.current_price)}</strong>
-            <span class="muted small">시총 ${isFiniteNum(r.market_cap_usd_b) ? `$${fmtNum(r.market_cap_usd_b, "B", 1)}` : "N/A"}</span>
+            <strong>${fmtPrice(r.current_price, r.currency)}</strong>
+            <span class="muted small">시총 ${isFiniteNum(r.market_cap_usd_b) ? (r.currency === "KRW" ? `${fmtNum(r.market_cap_usd_b / 1000, "조원", 1)}` : `$${fmtNum(r.market_cap_usd_b, "B", 1)}`) : "N/A"}</span>
           </div>
         </div>
         <div class="rc-oneliner">${escHtml(r.one_liner || "9단계 펀더멘털 분석 리포트")}</div>

@@ -312,7 +312,11 @@ def run_suite() -> None:
             })()"""
         )
         first_by_roic = cdp.eval_js("document.querySelector('#reportCardsGrid .rc-ticker').textContent")
-        assert "[26.12] AVGO" in first_by_roic, f"Sort by roic expected [26.12] AVGO first, got {first_by_roic}"
+        top_roic_ticker = max(
+            json.loads((DOCS_DIR / "data" / "index.json").read_text(encoding="utf-8")).get("reports", []),
+            key=lambda r: r.get("roic_pct") if r.get("roic_pct") is not None else -999,
+        )["ticker"]
+        assert top_roic_ticker in first_by_roic, f"Sort by roic expected {top_roic_ticker} first, got {first_by_roic}"
         print("[PASS] Dashboard search filter & sort controls")
 
         # Navigate to AVGO detail

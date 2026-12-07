@@ -73,9 +73,14 @@ def _parse_sa_table(table) -> list[list[str]]:
 
 
 def fetch_stockanalysis(session: c_requests.Session, ticker: str) -> dict[str, Any]:
-    """Fetch Financials, Ratios, and Forecast tables from StockAnalysis.com."""
-    slug = ticker.lower().replace(".", "-")
-    base = f"https://stockanalysis.com/stocks/{slug}"
+    """Fetch Financials, Ratios, and Forecast tables from StockAnalysis.com (US & KRX)."""
+    tk_up = ticker.upper().strip()
+    if tk_up.endswith(".KS") or tk_up.endswith(".KQ"):
+        code = tk_up.split(".")[0]
+        base = f"https://stockanalysis.com/quote/krx/{code}"
+    else:
+        slug = tk_up.lower().replace(".", "-")
+        base = f"https://stockanalysis.com/stocks/{slug}"
     out: dict[str, Any] = {
         "source_urls": {
             "overview": f"{base}/",
@@ -502,23 +507,8 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
     tk = ticker.upper().strip()
     is_krx = tk.endswith(".KS") or tk.endswith(".KQ")
     session = c_requests.Session(impersonate="chrome")
+    sa = fetch_stockanalysis(session, tk)
     if is_krx:
-        code = tk.split(".")[0]
-        sa = {
-            "source_urls": {
-                "overview": f"https://stockanalysis.com/quote/krx/{code}/",
-                "financials": f"https://stockanalysis.com/quote/krx/{code}/financials/",
-                "ratios": f"https://stockanalysis.com/quote/krx/{code}/financials/ratios/",
-                "forecast": f"https://stockanalysis.com/quote/krx/{code}/forecast/",
-            },
-            "income_history": [],
-            "ratios_history": [],
-            "price_target": {},
-            "analyst_ratings_monthly": [],
-            "recent_analyst_actions": [],
-            "forecast_eps_growth_1y": None,
-            "forecast_rev_growth_1y": None,
-        }
         fv = {
             "source_url": f"https://finance.yahoo.com/quote/{tk}/",
             "pe": None, "forward_pe": None, "peg": None, "eps_ttm": None,
@@ -528,7 +518,6 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
             "target_price": None, "price": None, "beta": None, "market_cap_raw": None, "dividend_ttm_raw": None,
         }
     else:
-        sa = fetch_stockanalysis(session, tk)
         fv = fetch_finviz(session, tk)
     yfd = fetch_yfinance(tk)
 
