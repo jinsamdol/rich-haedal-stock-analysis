@@ -1,6 +1,6 @@
 {
   "ticker": "AMZN",
-  "generated_at": "2026-12-07 02:11 UTC",
+  "generated_at": "2026-12-07 02:54 UTC",
   "profile": {
     "short_name": "Amazon.com, Inc.",
     "long_name": "Amazon.com, Inc.",
@@ -224,9 +224,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 20.57배(Forward 23.73배)로 과거 평균(43.25배) 대비 합리적이거나 할인된 구간입니다.",
+      "summary": "현재 PER 20.57배(Forward 23.67배)로 과거 평균(43.25배) 대비 합리적이거나 할인된 구간입니다.",
       "current_pe": 20.57,
-      "forward_pe": 23.73,
+      "forward_pe": 23.67,
       "historical_avg_pe": 43.25,
       "history": [
         {
@@ -304,7 +304,7 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "월가 애널리스트 평균 목표주가 $326.34 (현재가 대비 +28.2%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $326.34 (현재가 대비 +28.2%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 230.0,
         "average": 326.34,
@@ -329,13 +329,15 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가($764.43)가 현재 주가($254.52) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가($723.84) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($254.52) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
       "pe_used": 20.57,
       "current_price": 254.52,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 21.99,
+        "growth_used_pct": 21.99,
+        "capped": false,
         "fair_per": 52.48,
         "fair_price": 649.35,
         "upside_pct": 155.13,
@@ -354,9 +356,11 @@
       "method2_finviz_5y": {
         "available": true,
         "growth_pct": 26.64,
-        "fair_per": 61.78,
-        "fair_price": 764.43,
-        "upside_pct": 200.34,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 723.84,
+        "upside_pct": 184.39,
         "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
       }
     },
@@ -615,5 +619,13 @@
     ]
   },
   "notion_published": false,
-  "notion_url": null
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 02:54 UTC",
+    "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
 }
