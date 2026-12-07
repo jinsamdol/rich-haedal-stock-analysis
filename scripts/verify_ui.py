@@ -265,7 +265,7 @@ def run_suite() -> None:
             }))()"""
         )
         assert ac_kr["visible"] and "005930.KS" in ac_kr["firstText"], f"KR autocomplete failed on PC: {ac_kr}"
-        cdp.eval_js("document.querySelector('#symbolDropdown .ac-item').dispatchEvent(new MouseEvent('mousedown', {bubbles:true}))")
+        cdp.eval_js("document.querySelector('#symbolDropdown .ac-item').click()")
         sel_text = cdp.eval_js("document.getElementById('selectedSymbolBar').textContent")
         assert "005930.KS" in sel_text and "확정 종목" in sel_text, f"Selected pill missing: {sel_text}"
         cdp.eval_js("document.getElementById('btnClearSelectedSymbol').click()")
@@ -302,7 +302,8 @@ def run_suite() -> None:
             })()"""
         )
         first_by_score = cdp.eval_js("document.querySelector('#reportCardsGrid .rc-ticker').textContent")
-        assert "[26.12] 브로드컴" in first_by_score, f"Sort by score expected [26.12] 브로드컴 first, got {first_by_score}"
+        max_pass = max((r.get("scorecard", {}).get("pass", 0) for r in json.loads((DOCS_DIR / "data" / "index.json").read_text(encoding="utf-8")).get("reports", [])), default=0)
+        assert f"{max_pass}/9 충족" in first_by_score, f"Sort by score expected {max_pass}/9 first, got {first_by_score}"
 
         cdp.eval_js(
             """(() => {

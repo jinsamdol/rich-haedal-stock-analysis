@@ -111,7 +111,7 @@ def _discover_gemini_flash_models(api_key: str) -> list[str]:
             if "flash" in low and "tts" not in low and "image" not in low and "audio" not in low and "thinking" not in low:
                 candidates.append(short)
         ordered = []
-        for pref in ("gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash"):
+        for pref in ("gemini-4-hydrogen", "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"):
             if pref in candidates and pref not in ordered:
                 ordered.append(pref)
         for c in sorted(candidates, reverse=True):
@@ -128,8 +128,9 @@ def _call_gemini_json(api_key: str, primary_model: str, payload: dict[str, Any],
 
     tried: list[str] = []
     queue: list[str] = [primary_model]
-    if primary_model != "gemini-flash-lite-latest":
-        queue.append("gemini-flash-lite-latest")
+    for fb in ("gemini-flash-lite-latest", "gemini-4-hydrogen"):
+        if fb not in queue:
+            queue.append(fb)
     discovered_loaded = False
 
     while queue and len(tried) < 4:

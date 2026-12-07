@@ -1327,7 +1327,7 @@ function renderSymbolDropdown(query) {
     hideSymbolDropdown();
     return;
   }
-  const matches = searchSymbols(q, 8);
+  const matches = searchSymbols(q, 20);
   STATE.acMatches = matches;
   STATE.acActiveIdx = matches.length ? 0 : -1;
 
@@ -1404,13 +1404,27 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  symbolDropdown.addEventListener("mousedown", (e) => {
+  symbolDropdown.addEventListener("click", (e) => {
     const item = e.target.closest(".ac-item");
     if (!item) return;
-    e.preventDefault();
     const idx = Number(item.dataset.acIdx);
     if (STATE.acMatches[idx]) selectSymbol(STATE.acMatches[idx]);
   });
+
+  // Prevent scroll chaining from autocomplete list to page body
+  symbolDropdown.addEventListener(
+    "wheel",
+    (e) => {
+      const atTop = symbolDropdown.scrollTop <= 0 && e.deltaY < 0;
+      const atBottom =
+        symbolDropdown.scrollTop + symbolDropdown.clientHeight >= symbolDropdown.scrollHeight - 1 && e.deltaY > 0;
+      if (atTop || atBottom) {
+        e.preventDefault();
+      }
+      e.stopPropagation();
+    },
+    { passive: false }
+  );
 
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".autocomplete-wrap")) {
