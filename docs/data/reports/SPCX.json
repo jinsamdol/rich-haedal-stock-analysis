@@ -1,6 +1,6 @@
 {
   "ticker": "SPCX",
-  "generated_at": "2026-12-08 00:59 KST",
+  "generated_at": "2026-12-08 01:23 KST",
   "profile": {
     "short_name": "Space Exploration Technologies ",
     "long_name": "Space Exploration Technologies Corp.",
@@ -9,8 +9,8 @@
     "industry": "Aerospace & Defense",
     "website": "https://www.spacex.com",
     "currency": "USD",
-    "current_price": 130.93,
-    "market_cap_usd_b": 1778.1,
+    "current_price": 130.31,
+    "market_cap_usd_b": 1769.75,
     "week52_high": 225.64,
     "week52_low": 104.83,
     "beta": null,
@@ -136,7 +136,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$210",
-          "upside": "+60.31%",
+          "upside": "+61.18%",
           "date": "Dec 7, 2026"
         },
         {
@@ -144,7 +144,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$268",
-          "upside": "+104.58%",
+          "upside": "+105.69%",
           "date": "Dec 4, 2026"
         },
         {
@@ -152,7 +152,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$300",
-          "upside": "+129.01%",
+          "upside": "+130.26%",
           "date": "Dec 4, 2026"
         },
         {
@@ -160,7 +160,7 @@
           "rating": "Buy",
           "action": "Reiterates",
           "price_target": "$230",
-          "upside": "+75.57%",
+          "upside": "+76.53%",
           "date": "Dec 2, 2026"
         }
       ]
@@ -210,9 +210,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "warn",
-      "summary": "현재 PER 569.24배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
-      "current_pe": 569.24,
-      "forward_pe": 47.74,
+      "summary": "현재 PER 566.56배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
+      "current_pe": 566.56,
+      "forward_pe": 47.52,
       "historical_avg_pe": null,
       "history": []
     },
@@ -228,13 +228,13 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 $255.19 (현재가 대비 +94.9%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $255.19 (현재가 대비 +95.8%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 70.0,
         "average": 255.19,
         "median": 247.5,
         "high": 800.0,
-        "upside_pct": 94.91,
+        "upside_pct": 95.83,
         "num_analysts": 38
       },
       "dcf": {
@@ -253,10 +253,10 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "fail",
-      "summary": "현재 주가($130.93)가 그레이엄 적정가($13.46) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
+      "summary": "현재 주가($130.31)가 그레이엄 적정가($13.46) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 569.24,
-      "current_price": 130.93,
+      "pe_used": 566.56,
+      "current_price": 130.31,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 420.51,
@@ -264,7 +264,7 @@
         "capped": true,
         "fair_per": 58.5,
         "fair_price": 13.46,
-        "upside_pct": -89.72,
+        "upside_pct": -89.67,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -327,50 +327,59 @@
   },
   "name_ko": null,
   "qualitative": {
-    "generated_by": "자동 수집 모드 (Gemini API 일시 혼잡/타임아웃 — 재분석 시 자동 재시도)",
-    "one_liner": "Space Exploration Technologies  (SPCX) — Industrials / Aerospace & Defense",
-    "business_overview": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch",
+    "one_liner": "독보적 우주 발사체 기술, 스타링크 위성망, 통합 AI 생태계를 아우르는 대체 불가능한 우주·AI 혁신 선도 기업",
+    "business_overview": "스페이스X(SPCX)는 재사용 가능한 팰컨9·스타쉽 발사체를 운용하는 우주(Space) 부문, 저궤도 위성 기반 초고속 통신망을 제공하는 스타링크(Connectivity) 부문, 그리고 Grok LLM과 X 플랫폼 중심의 AI computational 인프라(AI) 부문으로 구성된 수직계열화 기술 기업입니다. 상업 및 정부 고객 대상의 독점적 우주 수송 서비스와 글로벌 인터넷 통신, AI 솔루션을 결합해 독보적인 밸류체인을 구축하고 있습니다.",
     "recent_issues": [
       {
-        "title": "스페이스X SPCX(SPACE EXPLORATION TECHNOLOGIES CORP) | 이익전망 - 초이스스탁US",
-        "detail": "출처: 초이스스탁US (Sun, 06 Dec 2026)"
+        "title": "테슬라와의 합병 협상 결렬에 따른 주가 변동성 확대",
+        "detail": "2026년 12월 테슬라와의 합병 논의가 무산되며 시장에 단기 충격을 주었으나, 스페이스X의 독립적인 우주 및 AI 사업 가치가 재부각되고 있습니다. 월가 주요 분석가(Dan Ives 등)들은 이번 무산이 단기 파장에 그칠 수 있으며 장기적 시너지 재추진 가능성도 완전히 배제할 수 없다고 평가하고 있습니다."
       },
       {
-        "title": "스페이스 익스플로레이션 테크놀로지스(SPCX)는 미래 현금 흐름을 바탕으로 현재 주가를 정당화할 수 있을까? - Simply Wall St",
-        "detail": "출처: Simply Wall St (Fri, 04 Dec 2026)"
-      },
-      {
-        "title": "Space Exploration Technologies 주가가 오늘 하락하는 이유 - Investing.com 한국어",
-        "detail": "출처: Investing.com 한국어 (Thu, 22 Oct 2026)"
+        "title": "상장 180일 보호예수(Lockup) 해제 이슈 도래",
+        "detail": "2026년 12월 8일 상장 180일 보호예수 기간이 만료됨에 따라 초기 투자자 및 기관의 물량 출회(오버행) 우려가 제기되고 있습니다. 이는 단기 주가 눌림목 요인으로 작용할 수 있어 수급 안정을 확인하는 과정이 필요합니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "Gemini API가 일시적으로 혼잡하여 원문 링크만 수집되었습니다. 잠시 후 '재분석' 버튼을 누르면 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "560배 이상의 극단적 고밸류에이션 부담",
+        "detail": "현재 PER이 566.56배에 달해 초고성장에 대한 시장의 과도한 프리미엄이 선반영되어 있습니다. 예상 실적 추정치가 부족한 상황에서 실적 성장이 기대치에 미달할 경우 가파른 멀티플 축소(디레이팅)가 발생할 위험이 있습니다."
+      },
+      {
+        "title": "그레이엄 적정가 대비 과도한 프리미엄 및 ROE 데이터 부재",
+        "detail": "보수적 상한(25%)을 적용한 그레이엄 적정가($13.46)를 현 주가가 크게 상회하며, 신규 상장 여파로 ROE/ROIC 등 수익성 지표 검증이 아직 미완성된 상태입니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
+        "title": "스타링크(Starlink) 글로벌 가입자 폭증 및 통신 수익성 본격화",
+        "detail": "저궤도 위성 통신망이 B2C를 넘어 항공·해상·정부(B2B/B2G) 시장으로 본격 확장되며 안정적이고 지속적인 캐시카우를 창출하고 있습니다."
+      },
+      {
+        "title": "스타쉽(Starship) 상용화를 통한 킬로그램당 발사 단가 혁신",
+        "detail": "완전 재사용 발사체인 스타쉽의 정식 운용이 가시화되면 발사 비용이 획기적으로 절감되어 민간·정부 우주 수송 시장의 독점적 지배력이 더욱 강화될 전망입니다."
+      },
+      {
+        "title": "Grok AI 및 컴퓨팅 인프라 수직계열화 시너지",
+        "detail": "X 플랫폼의 실시간 빅데이터와 차세대 초거대언어모델 Grok, AI 전용 인프라가 결합되어 차세대 고부가가치 AI 시장에서 핵심 플레이어로 도약하고 있습니다."
       }
     ],
     "multiple_expansion": {
       "verdict": "중립 (실적 검증 필요)",
       "score": "보통",
-      "summary": "Gemini API 일시 혼잡으로 원문 기반 기본 요약만 표시되었습니다. 잠시 후 재분석하시면 시장 기대감·멀티플 확장 매력도 분석이 자동 생성됩니다.",
+      "summary": "모건스탠리($300), 번스틴($268), UBS($230) 등 주요 IB들이 압도적 매수 의견과 현 주가 대비 최대 +130%의 목표주가를 제시하고 있으나, PER 566배의 높은 밸류에이션과 보호예수 해제 여파로 인해 단기 멀티플 추가 확장은 실적 가시성 확보와 오버행 소화 이후에 정당화될 수 있습니다.",
       "catalysts": [
-        "최근 기준 매수/강력 매수 비중이 80.5%로 압도적이며, 매도 의견 비중(4.9%)은 매우 낮습니다.",
-        "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
+        "스타링크 가입자 수 급증 및 글로벌 통신 흑자폭 확대",
+        "스타쉽 차세대 발사체 테스트 성공 및 상업 발사 스케줄 순항",
+        "Grok AI 플랫폼의 기업용 수익화 모델 정착"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "180일 락업 해제 후 대량 매도 물량 출회 및 차세대 발사체 개발 지연으로 인한 실적 추정치 하향 조정"
     },
     "investment_thesis": {
-      "short_term": "최근 기준 매수/강력 매수 비중이 80.5%로 압도적이며, 매도 의견 비중(4.9%)은 매우 낮습니다.",
-      "long_term": "현재 ROIC N/A% (기간 평균 N/A%) → [데이터 부족]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "12월 8일 락업 해제에 따른 오버행 물량 소화와 테슬라 합병 이슈 여파로 단기 변동성이 높으므로 분할 접근이 유효합니다.",
+      "long_term": "우주 발사 시장의 독점력과 스타링크의 고마진 수익성, AI 플랫폼 생태계가 결합된 독보적 펀더멘털을 고려할 때 중장기 우상향 모멘텀은 매우 강력합니다.",
+      "strategy": "락업 해제 직후 주가 수급 안정세를 확인하며 저점 분할 매수하고, 스타링크 가입자 성장률과 스타쉽 발사 성공 주기를 핵심 모니터링 지표로 활용하세요."
     },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
     "sec_filings": [
       {
         "form": "8-K",
@@ -411,6 +420,12 @@
     ],
     "news_en": [
       {
+        "title": "Tesla drops 10% as SpaceX merger talks collapse: Winners and losers",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html",
+        "date": "2026-12-07"
+      },
+      {
         "title": "Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks",
         "publisher": "Yahoo Finance Video",
         "url": "https://finance.yahoo.com/video/why-teslas-stock-is-hurting-worse-than-spacexs-over-canceled-merger-talks-154046140.html",
@@ -438,12 +453,6 @@
         "title": "Why Elon Musk is calling off Tesla–SpaceX merger talks",
         "publisher": "Yahoo Finance Video",
         "url": "https://finance.yahoo.com/video/why-elon-musk-is-calling-off-teslaspacex-merger-talks-141026507.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Winners and losers of the failed Tesla-SpaceX merger",
-        "publisher": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html",
         "date": "2026-12-07"
       },
       {
@@ -501,11 +510,22 @@
   "notion_published": false,
   "notion_url": null,
   "review": {
-    "status": "pass",
-    "reviewed_at": "2026-12-08 00:59 KST",
-    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
-    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
-    "issues": []
+    "status": "warn",
+    "reviewed_at": "2026-12-08 01:23 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "PER 566배 이상의 극단적 고밸류에이션과 그레이엄 적정가($13.46) 대비 현격한 괴리가 존재하며, 180일 보호예수(락업) 해제 및 테슬라 합병 무산 등 단기 오버행 및 변동성 리스크가 뚜렷합니다.",
+    "source_verification": "수집된 뉴스 및 시장 데이터(StockAnalysis/Yahoo Finance 등)와 리포트 내 정량 수치 간 모순은 없으나, 신규 상장 기업 특성상 ROE 및 ROIC 데이터 부재와 미래 추정치에 대한 보수적 접근이 필요합니다.",
+    "issues": [
+      {
+        "severity": "high",
+        "section": "multiple_expansion",
+        "detail": "현재 PER 566.56배 및 그레이엄 적정가($13.46) 대비 현 주가($130.31)의 과도한 괴리가 있어 실적 기대치 미달 시 가파른 멀티플 축소 위험이 존재합니다."
+      },
+      {
+        "severity": "medium",
+        "section": "recent_issues",
+        "detail": "2026년 12월 8일 상장 180일 보호예수(Lockup) 해제에 따른 오버행 우려와 테슬라와의 합병 무산 이슈로 단기 주가 수급 불안 요인이 상존합니다."
+      }
+    ]
   }
 }

@@ -30,6 +30,13 @@
       "updated_at": "2026-12-08 01:23 KST"
     },
     {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "status": "success",
+      "reason": "PER 566배 이상의 극단적 고밸류에이션과 그레이엄 적정가($13.46) 대비 현격한 괴리가 존재하며, 180일 보호예수(락업) 해제 및 테슬라 합병 무산 등 단기 오버행 및 변동성 리스크가 뚜렷합니다.",
+      "updated_at": "2026-12-08 01:23 KST"
+    },
+    {
       "ticker": "064350.KS",
       "name": "현대로템",
       "status": "success",
@@ -41,13 +48,6 @@
       "name": "샌디스크",
       "status": "success",
       "reason": "리포트 내 주요 정량 지표와 정성 분석 내용 간 모순이 없으며, 최근 수집된 뉴스 및 공시 출처와 일치하여 배포에 적합합니다.",
-      "updated_at": "2026-12-08 01:13 KST"
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies ",
-      "status": "error",
-      "reason": "배포 전 자동 검토(Gemini/규칙)에서 오류가 발견되어 차단됨: [qualitative.business_overview 및 growth_drivers] 별도 법인인 xAI의 'Grok'과 'X(구 트위터)'를 스페이스X의 수직통합 사업 부문으로 서술하여 기업 경계 및 사업 구조에 관한 치명적 환각 오류 발생.; [step_summaries.step3_analyst_estimates] 요약 서술에는 '성장 전망이 약하거나 추정치 부족'으로 판정(fail)했으나, key_metrics 내 Graham M1 입력값의 FY Next (",
       "updated_at": "2026-12-08 01:13 KST"
     },
     {
