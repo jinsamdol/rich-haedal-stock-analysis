@@ -1,0 +1,663 @@
+{
+  "ticker": "CVX",
+  "generated_at": "2026-12-08 01:22 KST",
+  "profile": {
+    "short_name": "Chevron Corporation",
+    "long_name": "Chevron Corporation",
+    "exchange": "NYQ",
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "website": "https://www.chevron.com",
+    "currency": "USD",
+    "current_price": 213.37,
+    "market_cap_usd_b": 416.34,
+    "week52_high": 236.48,
+    "week52_low": 146.49,
+    "beta": 0.48,
+    "summary_en": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas."
+  },
+  "scorecard": {
+    "pass": 5,
+    "warn": 3,
+    "fail": 1,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 4.46%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 4.46,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 155067.0,
+          "revenue_growth_pct": 64.96,
+          "net_income_usd_m": 15625.0,
+          "eps": 8.14
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 235916.0,
+          "revenue_growth_pct": 52.14,
+          "net_income_usd_m": 35465.0,
+          "eps": 18.28
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 194799.0,
+          "revenue_growth_pct": -17.43,
+          "net_income_usd_m": 21369.0,
+          "eps": 11.36
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 195568.0,
+          "revenue_growth_pct": 0.4,
+          "net_income_usd_m": 17661.0,
+          "eps": 9.72
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 184654.0,
+          "revenue_growth_pct": -5.58,
+          "net_income_usd_m": 12299.0,
+          "eps": 6.63
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 226257.0,
+          "revenue_growth_pct": 20.03,
+          "net_income_usd_m": 26976.0,
+          "eps": 13.62
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 80.8%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 80.8,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 14,
+          "buy": 6,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 25
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 14,
+          "buy": 6,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 25
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 14,
+          "buy": 6,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 25
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 15,
+          "buy": 6,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 26
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 15,
+          "buy": 6,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 15,
+          "buy": 6,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Mizuho Securities",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$234 → $256",
+          "upside": "+19.99%",
+          "date": "Dec 5, 2026"
+        },
+        {
+          "firm": "Jefferies",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$253 → $245",
+          "upside": "+14.83%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "Wells Fargo",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$266",
+          "upside": "+24.68%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "William Blair",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "n/a",
+          "upside": "n/a",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Piper Sandler",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$243 → $262",
+          "upside": "+22.80%",
+          "date": "Dec 3, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "fail",
+      "summary": "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다.",
+      "eps_spread_pct": 60.9,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 240312.41,
+          "avg_usd_m": 250431.38,
+          "high_usd_m": 268762.42,
+          "growth_pct": 32.48,
+          "num_analysts": 13
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 205309.38,
+          "avg_usd_m": 238938.36,
+          "high_usd_m": 279459.35,
+          "growth_pct": -4.59,
+          "num_analysts": 13
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 17.21,
+          "avg": 18.39,
+          "high": 20.78,
+          "growth_pct": 152.3,
+          "num_analysts": 24
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 12.45,
+          "avg": 16.5,
+          "high": 22.5,
+          "growth_pct": -10.27,
+          "num_analysts": 26
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 15.61배(Forward 13.15배)로 과거 평균(15.35배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 15.61,
+      "forward_pe": 13.15,
+      "historical_avg_pe": 15.35,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 14.37,
+          "forward_pe": 11.33
+        },
+        {
+          "period": "FY 2022",
+          "pe": 9.72,
+          "forward_pe": 10.45
+        },
+        {
+          "period": "FY 2023",
+          "pe": 13.14,
+          "forward_pe": 10.53
+        },
+        {
+          "period": "FY 2024",
+          "pe": 14.74,
+          "forward_pe": 14.35
+        },
+        {
+          "period": "FY 2025",
+          "pe": 24.78,
+          "forward_pe": 21.05
+        },
+        {
+          "period": "Current",
+          "pe": 15.66,
+          "forward_pe": 11.24
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.64로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.64,
+      "dividend_yield_pct": 3.34,
+      "dividend_ttm_raw": "7.12 (3.34%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 0.25,
+          "dividend_yield": 4.53
+        },
+        {
+          "period": "FY 2022",
+          "peg": 2.56,
+          "dividend_yield": 3.13
+        },
+        {
+          "period": "FY 2023",
+          "peg": 2.24,
+          "dividend_yield": 3.98
+        },
+        {
+          "period": "FY 2024",
+          "peg": 5.05,
+          "dividend_yield": 4.4
+        },
+        {
+          "period": "FY 2025",
+          "peg": 1.57,
+          "dividend_yield": 4.45
+        },
+        {
+          "period": "Current",
+          "peg": 0.69,
+          "dividend_yield": 3.34
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $243.46 (현재가 대비 +14.1%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 202.0,
+        "average": 243.46,
+        "median": 244.5,
+        "high": 272.0,
+        "upside_pct": 14.1,
+        "num_analysts": 24
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 420.7,
+        "assumptions": {
+          "fcf_ttm_usd_b": 26.05,
+          "growth_rate_used_pct": 20.5,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 20.5% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": 97.17
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.17,
+        "current_ratio": 1.34,
+        "fcf_margin_pct": 11.5
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($676.88)가 현재 주가($213.37) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 15.61,
+      "current_price": 213.37,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 50.46,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 799.62,
+        "upside_pct": 274.76,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 152.3
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": -10.27
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 20.51,
+        "growth_used_pct": 20.51,
+        "capped": false,
+        "fair_per": 49.52,
+        "fair_price": 676.88,
+        "upside_pct": 217.23,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROE 14.04% (기간 평균 13.48%)로 양호하나, 부채 수준(D/E 0.17) 및 장기 지속성을 점검해야 합니다.",
+      "current_roe_pct": 14.04,
+      "avg_roe_pct": 13.48,
+      "std_roe_pct": 5.05,
+      "debt_to_equity": 0.17,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 11.51,
+          "debt_to_equity": 0.25
+        },
+        {
+          "period": "FY 2022",
+          "roe": 23.72,
+          "debt_to_equity": 0.17
+        },
+        {
+          "period": "FY 2023",
+          "roe": 13.29,
+          "debt_to_equity": 0.16
+        },
+        {
+          "period": "FY 2024",
+          "roe": 11.27,
+          "debt_to_equity": 0.19
+        },
+        {
+          "period": "FY 2025",
+          "roe": 7.23,
+          "debt_to_equity": 0.24
+        },
+        {
+          "period": "Current",
+          "roe": 13.85,
+          "debt_to_equity": 0.17
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 10.71% (기간 평균 10.0%) → [경쟁력 있는 기업 (10~15%)]",
+      "current_roic_pct": 10.71,
+      "avg_roic_pct": 10.0,
+      "grade": "경쟁력 있는 기업 (10~15%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 6.77
+        },
+        {
+          "period": "FY 2022",
+          "roic": 17.77
+        },
+        {
+          "period": "FY 2023",
+          "roic": 11.17
+        },
+        {
+          "period": "FY 2024",
+          "roic": 8.1
+        },
+        {
+          "period": "FY 2025",
+          "roic": 5.46
+        },
+        {
+          "period": "Current",
+          "roic": 10.71
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/cvx/",
+      "financials": "https://stockanalysis.com/stocks/cvx/financials/",
+      "ratios": "https://stockanalysis.com/stocks/cvx/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/cvx/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=CVX",
+    "yahoo_finance": "https://finance.yahoo.com/quote/CVX/"
+  },
+  "name_ko": "셰브론",
+  "qualitative": {
+    "one_liner": "글로벌 통합 에너지 거인이자 우수한 밸류에이션과 배당·자사주 매입의 강력한 주주환원을 갖춘 가치투자 핵심 종목",
+    "business_overview": "셰브론(Chevron Corporation)은 원유 및 천연가스의 탐사·생산(Upstream)부터 정제·유통·화학 제품 생산(Downstream)까지 에너지 전반을 다루는 글로벌 통합 에너지 기업입니다. 북미, 남미, 아시아, 호주 등 전 세계 주요 지역에서 균형 잡힌 포트폴리오를 보유하고 있으며, 수직계열화된 구조를 통해 유가 변동성 속에서도 견고한 현금흐름을 창출합니다.",
+    "recent_issues": [
+      {
+        "title": "주요 증권사 목표주가 대폭 상향 및 매수 의견 집중",
+        "detail": "Wells Fargo($266), Piper Sandler($262), Mizuho($256) 등 대형 IB들이 셰브론의 투자의견을 'Buy'로 유지하며 목표주가를 연달아 상향 조정했습니다. 전체 애널리스트의 80.8%가 매수 의견을 제시하는 등 시장의 평가가 매우 긍정적입니다."
+      },
+      {
+        "title": "전략적 M&A 및 신규 에너지 자산 확보 추진",
+        "detail": "셰브론은 M&A 시장에서 적극적인 인수 협상을 이끌며 장기적 자산 효율성을 개선하고 있습니다. 전략적 포트폴리오 재편을 통해 생산 단가를 낮추고 업스트림 부문의 경쟁력을 한층 강화하는 신호를 보여주고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "국제 유가 하락 및 정제 마진 압박",
+        "detail": "유가 변동성 악화 및 정제 마진 약세가 장기화될 경우 업스트림 및 다운스트림 부문의 이익률 감소로 이어질 수 있습니다. 이는 실적 추정치 하향 및 주가 상방을 제한하는 요인이 됩니다."
+      },
+      {
+        "title": "지정학적 리스크 및 에너지 전환 규제 비용",
+        "detail": "중동 및 기타 지역의 지정학적 파이프라인 협상 변수와 함께 글로벌 탄소 배출 규제 강화에 따른 중장기 친환경 전환 자본지출(CapEx) 부담이 존재합니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "성장성 대비 저평가된 밸류에이션 (PEG 0.64)",
+        "detail": "현재 PER 15.61배, Forward PER 13.15배, PEG 0.64로 성장성과 수익성 대비 주가가 합리적 구간에 위치해 있습니다. 그레이엄 적정주가 대비로도 현저히 저평가되어 있어 가치투자 관점의 안전식빵(Margin of Safety)을 제공합니다."
+      },
+      {
+        "title": "매력적인 배당 수익률과 강력한 주주 환원",
+        "detail": "3% 이상의 안정적인 연 배당수익률과 꾸준한 자사주 매입을 지속하고 있어 유가 약세장에서도 하방 지지력이 뛰어납니다. 잉여현금흐름(FCF) 기반의 '통 큰 보너스' 및 주주환원 정책이 투자 매력도를 높입니다."
+      },
+      {
+        "title": "우수한 자본 효율성(ROIC 10.71%)과 낮은 부채율",
+        "detail": "부채 비율(D/E 0.17)이 매우 낮아 재무 건전성이 탁월하며, ROIC 10.71%로 경쟁력 있는 자본 재투자 효율을 보여주고 있어 장기적 펀더멘털이 견고합니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "보통",
+      "summary": "80% 이상의 애널리스트가 매수를 추천할 정도로 사업 펀더멘털이 탄탄하며, PEG 0.64 수준으로 성장성 대비 주가가 매우 저평가되어 있습니다. 강력한 주주 환원과 원가 효율성이 뒷받침되어 유가 반등 시 빠른 멀티플 리레이팅이 가능할 것으로 기대됩니다.",
+      "catalysts": [
+        "PEG 0.64 및 Forward PER 13.15배 수준의 밸류에이션 매력",
+        "지속적인 자사주 매입과 3% 이상의 높은 배당수익률",
+        "M&A를 통한 효율적 업스트림 자산 확충 및 자본 효율성(ROIC 10.71%) 유지"
+      ],
+      "watch_out": "국제 유가의 장기 하락세로 인한 잉여현금흐름 감소 및 배당/자사주 매입 여력 축소"
+    },
+    "investment_thesis": {
+      "short_term": "월가 IB들의 잇따른 목표주가 상향(최대 25% 상승 여력)과 강력한 주주환원책 덕분에 단기 하방이 매우 견고하며 조정 시 반등 모멘텀이 유효합니다.",
+      "long_term": "낮은 부채비율(D/E 0.17)과 뛰어난 자본효율성을 바탕으로 유가 주기와 무관하게 안정적 복리 수익과 배당 성장을 안겨줄 대표적 장기 가치투자 종목입니다.",
+      "strategy": "주가 조정 시 분할 매수 전략이 유효하며, 향후 유가 추이와 정제 마진, FCF 기반 자사주 매입 규모를 핵심 지표로 모니터링해야 합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [
+      {
+        "form": "10-Q",
+        "date": "2026-11-05",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-30",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/cvx-20261030.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-06",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-05",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000188/cvx-20260930.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-08-06",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000167/cvx-20260630.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-31",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000162/cvx-20260731.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Iraq seeks to expand oil exports via Turkey as US-Qatari pipeline talks advance",
+        "publisher": "IntelliNews",
+        "url": "https://www.intellinews.com/iraq-seeks-to-expand-oil-exports-via-turkey-as-us-qatari-pipeline-talks-advance/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Oil Fell 21%, Exxon Stock 9%. What's Priced In?",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "25% Upside for Chevron? Wells Fargo Thinks So, and Here’s How",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/25-upside-for-chevron-wells-fargo-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-348q29q4",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "3 Top Dividend Stocks With Yields Over 3%",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-dividend-stocks-yields-090741648.html",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Here’s What Lifted Chevron Corporation (CVX) in Q3 - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXZTUzkzSmFSR3YteS1JRmxXQ3lCTXp6a0p6ckhFUWpacTJGbklFek1PYUtmMGdwcDdZVElrcHNxd252YXVlaWYzdEh6UXdJMFVXa0xwXzZrNG5OUURrLXhHc0dOMUhhd3Z0ZnkySmpadDhFQ2lQVUhhall0RUF3aWRmbnZ4NDJMdXRqQV9mT3ZGTE5odWFOTk5IY1c0U1E?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027? - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSW52cmdnZ3JNR2VkYTR0VWV5NkhSM3VJWUZqa1RhY2prS2xoXzBnWTJ5QW9MQkVjVktqVFR4SW9Va3F3TXdYel9wZHJmdm43dDVSWElIX05QRWFzWkVaLTdubjJvcklRcnpwOGZaVXhVSlRqZFJlTVZPdmZ2VFMzX2d0Mk1za2xGTmxuTUxxWjgwWGZMYXVMU2pDbldndklkN3EtM0ZlVDZhZHVrZFo1NWN0NEhkcFBh?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "셰브론(CVX) 에너지 회사 인수 협상 선두..호재보다 전략적 신호 - 알파경제",
+        "publisher": "알파경제",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41LVBGX1VRdlVLY3F3c1VzUTVRVWNpOGFHWTlNREN2YV9NZktLUVA4VE9qY0d1TzFMekxEN1oxNG1fa3lRTTZMMVZnSGZQNXgzaTI5OERscDgxdEFqYUZLVXd1SHQ3MjFuNTRMNFNR?oc=5",
+        "date": "Wed, 18 Nov 2026"
+      },
+      {
+        "title": "CVX|Chevron Corp|가격:212.310|Chg%:-0.020 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DRXRpRTZvTUlCNzZQX0l5cS1sTDNZUVFVOEtNaHF3Y3JWM0Q3VWE3dkwyTWFmOU16c2tVU0hFT2xMYVZVRlNyUU5BQ0JGa3Q1eTVDNW82MVAySlBu?oc=5",
+        "date": "Fri, 30 Oct 2026"
+      },
+      {
+        "title": "독립 경영 나선 헤스 미드스트림(HESM), 실적 우려에 주가 14%↓ - 인포스탁데일리",
+        "publisher": "인포스탁데일리",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43OVlzRlRMNUxwVkhwYXBodUxTeHpmRENpTkJtRE9rQmtidUo4Sm1lY3VOU0h3UTFVMUd5Ym9VTEQxX2llUFpsWXUxcWx2cjJaZ1NrUGxjenBmeG1sQWlBRFVwMFJiRmFDNENpNTZLdWZUYjE4Vmc?oc=5",
+        "date": "Thu, 08 Oct 2026"
+      },
+      {
+        "title": "셰브론(CVX.N) 역대급 실적에 '통 큰 보너스'…직원 월급 절반 더 준다 - 알파경제",
+        "publisher": "알파경제",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YmxvVk1CZEE2Zzg5WnhURGk2WVhHWEYxX2JMRkNTb0hWQWh3dzFJV1psczFlRkw0cGZqNk45bFhBXzlkV2FpSHpMRDZ3WTFTZHpHSDhCT0JvSlEwNUFVbzVEaGFpNnpmYlV3MVl3?oc=5",
+        "date": "Tue, 04 Aug 2026"
+      },
+      {
+        "title": "셰브론 주식 전망 2026: 배당, 자사주 매입, 상승 여력 - EBC Financial Group",
+        "publisher": "EBC Financial Group",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FZlk3b2FwaDJreXR0cXhucVotYnVjbUEzenBPUHB0WW13OV9QTjlpQkxLaC1VRTFwNE4wLXZiWlRqT2RJMXZZUnh6RTZoVkJKQUE?oc=5",
+        "date": "Tue, 06 Jan 2026"
+      },
+      {
+        "title": "Chevron Q1 2026 Earnings: Adjusted EPS Beats by 46%, But Margin Pressure Persists - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEJhejM5VjVxUkt4OUgtRkM0NU84UDZicWZ1TEZDN2hwcEo1RGVnaTRNYjFuYVhRZ3NVNnhSSWd2RTd1aXhkNjhjeVZxemg1Y3FlaDZBOE5yMlVQdVYzS2JWYzZna284aHpHOXlxbG9FTG5DY2lodndibmp4elR6bjhrLVVlWHV3ZHpZaWF2MmlDRzVsODkxSFNZZjI5Z3d4S0tkQmxKTXIxbW8?oc=5",
+        "date": "Mon, 04 May 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "warn",
+    "reviewed_at": "2026-12-08 01:23 KST",
+    "reviewer": "Gemini API (gemini-3.6-flash) + Rule Engine",
+    "summary": "전반적인 정량 수치와 출처 뉴스는 정성 분석 내용과 대체로 일치하지만, Step 3(실적 추정)의 'fail' 판정과 일방적으로 긍정적인 투자 서술 간의 간극에 대해 보완이 필요합니다.",
+    "source_verification": "수집된 뉴스(Wells Fargo 등 IB 목표주가 상향, M&A 및 배당 뉴스)와 주요 밸류에이션 지표(PER 15.61, PEG 0.64 등)는 리포트 서술의 출처 근거로 적절히 뒷받침됩니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "step_summaries / investment_thesis",
+        "detail": "Step 3(애널리스트 추정치)에서 장래 EPS/매출 성장 약화로 'fail' 판정이 내려졌으나, 정성 분석 및 키 드라이버에서는 약한 실적 전망에 대한 설명 없이 긍정적 성장성과 low PEG(0.64)만 강조되어 다소 모순이 느껴집니다."
+      },
+      {
+        "severity": "low",
+        "section": "key_metrics / graham",
+        "detail": "그레이엄 공식을 통한 적정주가 계산에 쓰인 향후 EPS 성장률(20.51% ~ 50.46%)이 정유/에너지 대형주 특성 대비 다소 높게 반영되어 있어, 투자자 주의가 필요할 수 있습니다."
+      }
+    ]
+  }
+}

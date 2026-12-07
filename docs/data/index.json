@@ -60,6 +60,35 @@
       "notion_url": null
     },
     {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "name_ko": "셰브론",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "currency": "USD",
+      "current_price": 213.37,
+      "market_cap_usd_b": 416.34,
+      "generated_at": "2026-12-08 01:22 KST",
+      "scorecard": {
+        "pass": 5,
+        "warn": 3,
+        "fail": 1,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 15.61,
+      "forward_pe": 13.15,
+      "peg": 0.64,
+      "roe_pct": 14.04,
+      "roic_pct": 10.71,
+      "target_price": 243.46,
+      "target_upside_pct": 14.1,
+      "graham_price": 676.88,
+      "one_liner": "글로벌 통합 에너지 거인이자 우수한 밸류에이션과 배당·자사주 매입의 강력한 주주환원을 갖춘 가치투자 핵심 종목",
+      "notion_published": false,
+      "notion_url": null
+    },
+    {
       "ticker": "000660.KS",
       "name": "SK hynix",
       "name_ko": "SK하이닉스",

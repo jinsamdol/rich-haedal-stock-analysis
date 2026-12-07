@@ -9,6 +9,13 @@
       "updated_at": "2026-12-08 01:23 KST"
     },
     {
+      "ticker": "CVX",
+      "name": "셰브론",
+      "status": "success",
+      "reason": "전반적인 정량 수치와 출처 뉴스는 정성 분석 내용과 대체로 일치하지만, Step 3(실적 추정)의 'fail' 판정과 일방적으로 긍정적인 투자 서술 간의 간극에 대해 보완이 필요합니다.",
+      "updated_at": "2026-12-08 01:23 KST"
+    },
+    {
       "ticker": "064350.KS",
       "name": "현대로템",
       "status": "success",
@@ -98,13 +105,6 @@
       "status": "success",
       "reason": "전반적인 정량 데이터와 밸류에이션 지표는 일관성을 유지하고 있으나, API 혼잡으로 인해 일부 정성적 리스크 항목과 멀티플 확장 분석에 플레이스홀더 문구가 남아있어 투자자 주의가 필요합니다.",
       "updated_at": "2026-12-07 15:49 UTC"
-    },
-    {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 08:25 UTC"
     }
   ]
 }
