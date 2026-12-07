@@ -23,6 +23,13 @@
       "updated_at": "2026-12-08 01:23 KST"
     },
     {
+      "ticker": "WM",
+      "name": "Waste Management, Inc.",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-08 01:23 KST"
+    },
+    {
       "ticker": "064350.KS",
       "name": "현대로템",
       "status": "success",
@@ -98,13 +105,6 @@
       "status": "success",
       "reason": "제출된 모더나(MRNA) 리포트는 정량 지표와 정성적 분석 내용이 상호 유기적으로 잘 부합하며, 주요 수치 및 출처가 적절하게 반영되어 있어 그대로 배포하기에 적합합니다.",
       "updated_at": "2026-12-08 01:11 KST"
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "status": "success",
-      "reason": "GE Vernova Inc.(GEV) 리포트는 전반적으로 우수한 정량적 지표와 긍정적인 애널리스트 평가를 반영하고 있으나, 일부 정성 분석 항목에서 API 혼잡으로 인한 기본 문구 및 리스크 요인 보완이 필요합니다.",
-      "updated_at": "2026-12-08 01:00 KST"
     }
   ]
 }

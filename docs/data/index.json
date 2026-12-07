@@ -118,6 +118,35 @@
       "notion_url": null
     },
     {
+      "ticker": "WM",
+      "name": "Waste Management, Inc.",
+      "name_ko": null,
+      "sector": "Industrials",
+      "industry": "Waste Management",
+      "currency": "USD",
+      "current_price": 244.27,
+      "market_cap_usd_b": 97.13,
+      "generated_at": "2026-12-08 01:22 KST",
+      "scorecard": {
+        "pass": 4,
+        "warn": 3,
+        "fail": 2,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 32.04,
+      "forward_pe": 27.48,
+      "peg": 2.95,
+      "roe_pct": 31.67,
+      "roic_pct": 11.83,
+      "target_price": 256.84,
+      "target_upside_pct": 5.15,
+      "graham_price": 206.76,
+      "one_liner": "독점적 매립지 인프라와 신재생 에너지(RNG) 신사업을 기반으로 고수익 현금흐름을 창출하는 북미 폐기물 처리 1위 기업",
+      "notion_published": false,
+      "notion_url": null
+    },
+    {
       "ticker": "000660.KS",
       "name": "SK hynix",
       "name_ko": "SK하이닉스",

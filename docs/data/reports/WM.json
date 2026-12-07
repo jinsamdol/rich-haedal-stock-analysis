@@ -1,0 +1,648 @@
+{
+  "ticker": "WM",
+  "generated_at": "2026-12-08 01:22 KST",
+  "profile": {
+    "short_name": "Waste Management, Inc.",
+    "long_name": "Waste Management, Inc.",
+    "exchange": "NYQ",
+    "sector": "Industrials",
+    "industry": "Waste Management",
+    "website": "https://www.wm.com",
+    "currency": "USD",
+    "current_price": 244.27,
+    "market_cap_usd_b": 97.13,
+    "week52_high": 249.92,
+    "week52_low": 200.58,
+    "beta": 0.36,
+    "summary_en": "Waste Management, Inc., through its subsidiaries, provides environmental solutions to residential, commercial, industrial, and municipal customers in the United States, Canada, Western Europe, and internationally. It offers collection services, including picking up and transporting waste and recyclable materials from where it was generated to a transfer station, recovery facility, or disposal site; owns and operates transfer stations; and owns, develops, and operates landfill gas-to-energy facilities that produce renewable electricity and renewable natural gas. It also operates materials processing and commodities recycling services, including cardboard, paper, glass, metals, plastics, construction and demolition materials, and other recycling commodities are recovered for resale or redirected for other purposes; markets and resells recycling commodities; recycling brokerage services, such as managing the marketing of recyclable materials for third parties; and other strategic business solutions. In addition, the company collects recyclable food and yard waste, as well as markets and sells mulch, compost, soil amendments, and renewable energy; offers remediation and construction, and industrial waste services; and manages and markets fly ash. Further, it provides Regulated Waste and Compliance Services (RWCS), which offers compliance programs, as well as collection, processing, and disposal of regulated and specialized waste, including medical, pharmaceutical, and hazardous waste; and Secure Information Destruction (SID) services that include the collection of personal and confidential information for secure destruction and recycling of sorted office paper. The company was formerly known as USA Waste Services, Inc. and changed its name to Waste Management, Inc. in 1998. Waste Management, Inc. was founded in 1968 and is based in Houston, Texas."
+  },
+  "scorecard": {
+    "pass": 4,
+    "warn": 3,
+    "fail": 2,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 8.88%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 8.88,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 17931.0,
+          "revenue_growth_pct": 17.83,
+          "net_income_usd_m": 1816.0,
+          "eps": 4.29
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 19698.0,
+          "revenue_growth_pct": 9.85,
+          "net_income_usd_m": 2238.0,
+          "eps": 5.39
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 20426.0,
+          "revenue_growth_pct": 3.7,
+          "net_income_usd_m": 2304.0,
+          "eps": 5.66
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 22063.0,
+          "revenue_growth_pct": 8.01,
+          "net_income_usd_m": 2746.0,
+          "eps": 6.81
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 25204.0,
+          "revenue_growth_pct": 14.24,
+          "net_income_usd_m": 2708.0,
+          "eps": 6.7
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 26070.0,
+          "revenue_growth_pct": 5.19,
+          "net_income_usd_m": 3070.0,
+          "eps": 7.62
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 67.9%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 67.9,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jun '26",
+          "strong_buy": 16,
+          "buy": 3,
+          "hold": 9,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Jul '26",
+          "strong_buy": 16,
+          "buy": 3,
+          "hold": 9,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 16,
+          "buy": 3,
+          "hold": 9,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 16,
+          "buy": 3,
+          "hold": 9,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 16,
+          "buy": 3,
+          "hold": 9,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 16,
+          "buy": 3,
+          "hold": 9,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Rothschild & Co Redburn",
+          "rating": "Buy",
+          "action": "Initiates",
+          "price_target": "$290",
+          "upside": "+18.74%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Bernstein",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$270",
+          "upside": "+10.55%",
+          "date": "Nov 25, 2026"
+        },
+        {
+          "firm": "TD Cowen",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$275",
+          "upside": "+12.59%",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$220",
+          "upside": "-9.92%",
+          "date": "Nov 12, 2026"
+        },
+        {
+          "firm": "RBC Capital",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$247",
+          "upside": "+1.13%",
+          "date": "Nov 11, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다.",
+      "eps_spread_pct": 18.3,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 26389.0,
+          "avg_usd_m": 26462.81,
+          "high_usd_m": 26499.92,
+          "growth_pct": 4.99,
+          "num_analysts": 25
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 27501.0,
+          "avg_usd_m": 27873.82,
+          "high_usd_m": 28185.0,
+          "growth_pct": 5.33,
+          "num_analysts": 26
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 7.91,
+          "avg": 8.1,
+          "high": 8.68,
+          "growth_pct": 7.98,
+          "num_analysts": 28
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 8.35,
+          "avg": 8.94,
+          "high": 9.99,
+          "growth_pct": 10.42,
+          "num_analysts": 28
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 32.04배(Forward 27.48배)로 과거 평균(32.14배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 32.04,
+      "forward_pe": 27.48,
+      "historical_avg_pe": 32.14,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 38.45,
+          "forward_pe": 30.82
+        },
+        {
+          "period": "FY 2022",
+          "pe": 28.77,
+          "forward_pe": 26.22
+        },
+        {
+          "period": "FY 2023",
+          "pe": 31.31,
+          "forward_pe": 27.4
+        },
+        {
+          "period": "FY 2024",
+          "pe": 29.49,
+          "forward_pe": 25.74
+        },
+        {
+          "period": "FY 2025",
+          "pe": 32.69,
+          "forward_pe": 27.23
+        },
+        {
+          "period": "Current",
+          "pe": 32.06,
+          "forward_pe": 28.45
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "fail",
+      "summary": "현재 PEG 2.95로 기준(≤ 1.0) 불충족. 기대 성장률 대비 주가 부담이 큰 구간입니다.",
+      "current_peg": 2.95,
+      "dividend_yield_pct": 1.55,
+      "dividend_ttm_raw": "3.78 (1.55%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 2.34,
+          "dividend_yield": 1.37
+        },
+        {
+          "period": "FY 2022",
+          "peg": 2.24,
+          "dividend_yield": 1.65
+        },
+        {
+          "period": "FY 2023",
+          "peg": 2.28,
+          "dividend_yield": 1.56
+        },
+        {
+          "period": "FY 2024",
+          "peg": 2.08,
+          "dividend_yield": 1.49
+        },
+        {
+          "period": "FY 2025",
+          "peg": 2.54,
+          "dividend_yield": 1.5
+        },
+        {
+          "period": "Current",
+          "peg": 2.92,
+          "dividend_yield": 1.55
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "warn",
+      "summary": "애널리스트 평균 목표주가 $256.84 (현재가 대비 +5.2%)로 적정가 부근에서 거래 중입니다.",
+      "analyst_target": {
+        "low": 220.0,
+        "average": 256.84,
+        "median": 260.0,
+        "high": 285.0,
+        "upside_pct": 5.15,
+        "num_analysts": 25
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 70.7,
+        "assumptions": {
+          "fcf_ttm_usd_b": 2.48,
+          "growth_rate_used_pct": 9.3,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 9.3% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -71.06
+      },
+      "financial_health": {
+        "grade": "주의",
+        "debt_to_equity": 2.37,
+        "current_ratio": 0.82,
+        "fcf_margin_pct": 9.5
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "fail",
+      "summary": "현재 주가($244.27)가 그레이엄 적정가($206.76)를 크게 상회합니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 32.04,
+      "current_price": 244.27,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 9.19,
+        "growth_used_pct": 9.19,
+        "capped": false,
+        "fair_per": 26.88,
+        "fair_price": 204.93,
+        "upside_pct": -16.11,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 7.98
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 10.42
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 9.31,
+        "growth_used_pct": 9.31,
+        "capped": false,
+        "fair_per": 27.12,
+        "fair_price": 206.76,
+        "upside_pct": -15.36,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROE 31.67% (기간 평균 31.28%)로 양호하나, 부채 수준(D/E 2.37) 및 장기 지속성을 점검해야 합니다.",
+      "current_roe_pct": 31.67,
+      "avg_roe_pct": 31.28,
+      "std_roe_pct": 3.45,
+      "debt_to_equity": 2.37,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 24.93,
+          "debt_to_equity": 1.96
+        },
+        {
+          "period": "FY 2022",
+          "roe": 32.02,
+          "debt_to_equity": 2.26
+        },
+        {
+          "period": "FY 2023",
+          "roe": 33.08,
+          "debt_to_equity": 2.43
+        },
+        {
+          "period": "FY 2024",
+          "roe": 36.24,
+          "debt_to_equity": 3.02
+        },
+        {
+          "period": "FY 2025",
+          "roe": 29.7,
+          "debt_to_equity": 2.39
+        },
+        {
+          "period": "Current",
+          "roe": 31.68,
+          "debt_to_equity": 2.37
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 11.83% (기간 평균 11.84%) → [경쟁력 있는 기업 (10~15%)]",
+      "current_roic_pct": 11.83,
+      "avg_roic_pct": 11.84,
+      "grade": "경쟁력 있는 기업 (10~15%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 10.85
+        },
+        {
+          "period": "FY 2022",
+          "roic": 12.25
+        },
+        {
+          "period": "FY 2023",
+          "roic": 12.74
+        },
+        {
+          "period": "FY 2024",
+          "roic": 12.22
+        },
+        {
+          "period": "FY 2025",
+          "roic": 11.17
+        },
+        {
+          "period": "Current",
+          "roic": 11.83
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/wm/",
+      "financials": "https://stockanalysis.com/stocks/wm/financials/",
+      "ratios": "https://stockanalysis.com/stocks/wm/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/wm/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=WM",
+    "yahoo_finance": "https://finance.yahoo.com/quote/WM/"
+  },
+  "name_ko": null,
+  "qualitative": {
+    "one_liner": "독점적 매립지 인프라와 신재생 에너지(RNG) 신사업을 기반으로 고수익 현금흐름을 창출하는 북미 폐기물 처리 1위 기업",
+    "business_overview": "웨이스트 매니지먼트(WM)는 북미 전역에서 일반 폐기물 수집, 운송, 매립지 운영, 재활용 및 매립가스 기반 신재생 에너지(RNG) 생산까지 통합 환경 솔루션을 제공하는 업계 1위 기업입니다. 대체 불가능한 매립지 네트워크를 바탕으로 강력한 진입장벽을 구축하고 있으며, 경기 변동에 강한 인플레이션 연동 요금 체계로 안정적인 매출 성장(5개년 CAGR 8.88%)을 유지하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "Rothschild & Co Redburn의 매수 의견 개시 및 목표가 290달러 제시",
+        "detail": "글로벌 투자은행 롯차일드 레드번이 WM에 대해 '매수' 의견과 함께 목표주가 290달러(약 +18.7% 상방 여력)를 제시하며 긍정적인 분석을 개시했습니다. 대규모 자본 지출 사이클 마무리와 이에 따른 자유현금흐름(FCF) 개선 기대감이 반영되었습니다."
+      },
+      {
+        "title": "대규모 투자 사이클 일단락 및 핵심 사업 5~7% 성장 전망",
+        "detail": "최근 컨퍼런스 발표를 통해 주요 재활용 및 신재생 천연가스(RNG) 설비 투자가 막바지에 다다름에 따라, 코어 사업 부문의 5~7% 성장세가 지속될 것으로 전망되었습니다. 투자 사이클 종료에 따라 향후 현금 창출 능력이 대폭 강화될 것으로 보입니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "PEG 2.95 수준의 높은 밸류에이션 부담",
+        "detail": "현재 PER 32.04배(Forward 27.48배)로 과거 평균 대비 정당화 가능한 수준이나, 성장률 대비 주가를 나타내는 PEG가 2.95에 달해 단기 밸류에이션 부담이 존재합니다. 실적 성장이 기대치에 못 미칠 경우 멀티플 조정(디레이팅) 위험이 있습니다."
+      },
+      {
+        "title": "높은 부채 비율(D/E 2.37)과 금리 리스크",
+        "detail": "대규모 인프라 자본 지출 및 M&A 과정에서 부채 비율(D/E)이 2.37로 높아졌습니다. 이자율 상승 기조가 길어질 경우 금융비용 부담이 증가하여 ROE 및 당기순이익에 부정적 영향을 미칠 수 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "매립가스 활용 신재생 천연가스(RNG) 사업 본격화",
+        "detail": "전국 매립지 네트워크에서 발생하는가스를 신재생 천연가스(RNG)로 전환하는 대규모 시설 투자가 완료 단계에 접어들며 새로운 고마진 수익원 역할을 하고 있습니다. 탄소 중립 정책 수혜와 맞물려 중장기 성장을 견인할 전망입니다."
+      },
+      {
+        "title": "첨단 자동화 재활용 센터 확충 및 원료 공급 계약 확대",
+        "detail": "폴리프로필렌 등 고부가가치 재활용 소재의 공급 계약 체결과 함께 첨단 로보틱스 및 자동화 재활용 시설 구축을 추진하고 있습니다. 이를 통해 처리 원가를 절감하고 재활용 부문의 영업이익률을 향상시키고 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "독점적 매립지 네트워크와 방어적 사업 구조 덕분에 선행 PER 27.5배 수준의 높은 멀티플이 정당화되고 있으나, 높은 PEG(2.95)로 인해 추가적인 멀티플 확장에는 CapEx 축소 이후의 자유현금흐름(FCF) 급증과 RNG 수익성 증명이 필요합니다.",
+      "catalysts": [
+        "자본 지출(CapEx) 사이클 종료에 따른 자유현금흐름(FCF) 본격 턴어라운드",
+        "RNG(신재생 천연가스) 및 자동화 재활용 센터의 고마진 실적 기여",
+        "인플레이션을 상회하는 강력한 요금 인상력(Pricing Power)"
+      ],
+      "watch_out": "RNG 신사업의 실적 기여 미달 및 고금리 환경 장기화에 따른 재무비용 증가 시 멀티플 축소 우려"
+    },
+    "investment_thesis": {
+      "short_term": "현재 주가가 애널리스트 목표가 평균($256.84) 부근에 도달해 있어 단기 상승폭은 제한적일 수 있으므로 밸류에이션 부담에 따른 조정 시 분할 매수로 접근하는 것이 적절합니다.",
+      "long_term": "대규모 CapEx 투자 사이클 종료 이후 강력한 FCF 창출과 RNG 신사업 가시화에 힘입어 우상향 기조를 이어갈 양질의 독점적 비즈니스입니다.",
+      "strategy": "분기별 CapEx 감소 추세와 자유현금흐름(FCF) 턴어라운드 시점, 그리고 RNG 신사업 매출 비중 확대를 핵심 지표로 모니터링할 것을 추천합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.5-flash)",
+    "sec_filings": [
+      {
+        "form": "10-Q",
+        "date": "2026-10-28",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000162828026067830/wm-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-27",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926119188/tm2628322d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-08-26",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926101077/tm2624023d1_8k.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-07-29",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926088016/wm-20260630x10q.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-28",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926087575/tm2621414d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-05-14",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926060755/tm2614440d2_8k.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Can Waste Management’s (WM) Landfill Network Give It an Unassailable Competitive Advantage?",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-landfill-network-020721068.html",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Top Research Reports for Micron, Palo Alto Networks & Danaher",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-micron-palo-205600861.html",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Waste Management Sees 5%–7% Core Growth as Major Investment Cycle Winds Down",
+        "publisher": "MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/event-waste-management-sees-57-core-growth-as-major-investment-cycle-winds-down-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Waste Management (WM) Could Be 5% Undervalued On Conference Update",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-could-5-001703162.html",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Waste Management (WM) Stock May Be Fully Priced After Waste To Energy Forecast",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-stock-may-231818471.html",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Did Polypropylene Supply Deal Just Shift WM Waste Management Stock Investment Narrative?",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/did-polypropylene-supply-deal-just-221231962.html",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Waste Management Stock: Is WM Outperforming the Industrial Sector? - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0VKTkMzX08wOG9ibERzbjBCdnZkNVRuS3V6N0p3RERpOTNNMXQ3eXltdDNlVW12dFkxQ1RrLW4zTHRDdkVLSjdqckRYRnExcXRhZHYxZmxsZ3dwSnF6ZzhXbFpLX205Y0tNdGR0bkF3dDllLU9CdHNaaWJGRVNyRThMY3F0aXhreERaME1OTVd1aHJaMVQzcDd5RWV5OUt5WlF1T0xiaw?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "This Heico Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday - Benzinga",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbjB3S083Nm5vYjdsUXhMd1N1Tzd5TXFudGk4WFpJQzU5QWxTMTVVdk95OVhHWHh2T05xRnBSc1p4WDMzal9GTkpPdExSUmJ4MGZsV1NwbDdSZ05SMTJkU1JkN0MxWEVEa3l6SUN0MkZXSGRZMzVSV1FrbVFscWhEaUF5VXNVUlEzbGZDRzMtSHJSdjVZQURzTXhGZ0wtMzNSOW8tZjlPMXh4a1JMbHdaMGdmNWlKS1N1bEZSQVNnWlJvNkJxVUtJeF9UcTJ0UmJJUHNRSlZLVnRuTlVnY2g5dG1WNHczRDJmalVQdlotdXdTOXpRcnc?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "웨이스트매니지먼트 WM(WASTE MANAGEMENT INC) | 이익전망 - 초이스스탁US",
+        "publisher": "초이스스탁US",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5od2lBd25XTURaSncwRlVRLTIwMFVqQ2YwSXdrcUlLX0dHWFBqdGltbjA5V2VVT1pyTkxUVGVDa2RiUkptODFVSkdPYWpwZlYwQU96ZXJ3dy1nSkU?oc=5",
+        "date": "Sat, 05 Dec 2026"
+      },
+      {
+        "title": "Rothschild Redburn, Waste Management 분석 개시…매수·목표가 290달러 - Investing.com 한국어",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90TE0yZ1RHbXB5bFNlRkVjVTlhbEhnYl9WTmtpWlBfUmFkbjRVZ2VSVFc3d0xYdjVhQlJrRzBjb2ZHVW0xU1VUVzA1N0Z5YWN3bFNkSE5JLW9sbi1LWjIwN3pLc0NabFdjYnBrc1NpRVViZlVM?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "오늘의 Waste Management Inc(WM) 주식 뉴스 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkOXRwWTd4aGJ2MFBtaThmOW40WjBrWFRpaENRMXBCQk1SWEtLVDZwelhRcmtpMzd4a0RaeGkwODA1eUU0VmJaUnlXSVRMWXRnU0lEQ3A2NkxrQ01qRWo5Uk84WnEtdnAzcFpqX0tYQk5zUU1zbnhua213?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "title": "원료 공급 계약이 폐기물 관리 업계의 주가 전망을 바꿀 수 있다 - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWxnY2d4MTR2dno4TmdXUjA2T0xmQ2dhV3Bab0czVy1fNnY2ZEpTNEdJSGNqaHJGd19iblB1OGJ1RnRxaWtEeE1JYzdPdXhmanZSZ2tlSk0xdDBTajMzWXNoY1J4d3JKLWNwdnJOb1YtYlVzZVY5RnAxc09vdlVCM1ZlTG5mck9jS0UzZ0M4NWpmQkN1ZHdTdXdTNXBRaUlSRS1n0gGoAUFVX3lxTE85STNWdHBtWDFrVS1QTmxtcnhVY0xKamxKRlFIdEc4YlMwU3VxWklSbTVQQnlIQlhmUlYyYUhYb0R3cTFVa0pJV19vMm5jRExDZ0FkYUFKM0pBZ3N6eER6TjJLMUMzcXFkY25XaXF3WUR3MXV3WldVNWhJdVdqd2tnZlQxWG5fbUJNcVB1ckJwODVkaFU2cEUtN3dreDJNbnFsYUVfbDZ5cw?oc=5",
+        "date": "Tue, 01 Dec 2026"
+      },
+      {
+        "title": "Waste Management 주가, 실적 발표 후 왜 하락하나? - Investing.com 한국어",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oeFF3cmJUeThTMkFxLXJhMTktNmJrWGxBV2hDUk8yR3BQNjVmR0xUbHBCbVU2WVVNc1NMMkNGaUxjRmRGRDUyQXhqT25hSTYzTXdPYUxjN3ZxQnZjeThXQXBFVFBBWWhadXh6bTFvd3Bfc1A0R0I0?oc=5",
+        "date": "Thu, 29 Oct 2026"
+      },
+      {
+        "title": "WM|Waste Management Inc|가격:244.420|Chg%:+3.245 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WTTNXeHBfRHQyYy1sX1lYYVdacHViSVJzeEtsN3B6Y2s5S0xVbnBIN2NMdzRRM2dKVWxHeDUyQmJsdDJQRmdmR2x4M0F5a0J3UUhKMUxyYkpFNjFqaV8tZ0xXajg2bW5IWmU3S0VLRQ?oc=5",
+        "date": "Mon, 27 Jul 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-08 01:23 KST",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}
