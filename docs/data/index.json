@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:23 KST",
+  "updated_at": "2026-12-08 01:27 KST",
   "reports": [
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "name_ko": "앤스로픽",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "currency": "USD",
+      "current_price": 116.85,
+      "market_cap_usd_b": 1561.89,
+      "generated_at": "2026-12-08 01:27 KST",
+      "scorecard": {
+        "pass": 2,
+        "warn": 2,
+        "fail": 3,
+        "neutral": 2,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": 234.24,
+      "peg": null,
+      "roe_pct": 1845.9,
+      "roic_pct": -26.56,
+      "target_price": 131.09,
+      "target_upside_pct": 12.19,
+      "graham_price": null,
+      "one_liner": "에이전틱 AI 생태계와 클로드(Claude) 플랫폼을 바탕으로 '지능의 가격화'를 주도하는 대표 AI 순수 수혜주",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "RXRX",
       "name": "Recursion Pharmaceuticals, Inc.",
@@ -549,35 +578,6 @@
       "target_upside_pct": 143.0,
       "graham_price": 962872.72,
       "one_liner": "SamsungElecMech (009150.KS) — Technology / Electronic Components",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "name_ko": "앤스로픽",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "currency": "USD",
-      "current_price": 126.0,
-      "market_cap_usd_b": 1684.2,
-      "generated_at": "2026-12-07 02:51 UTC",
-      "scorecard": {
-        "pass": 1,
-        "warn": 3,
-        "fail": 3,
-        "neutral": 2,
-        "total": 9
-      },
-      "pe": null,
-      "forward_pe": 252.59,
-      "peg": null,
-      "roe_pct": 1845.9,
-      "roic_pct": -26.56,
-      "target_price": 131.09,
-      "target_upside_pct": 4.04,
-      "graham_price": null,
-      "one_liner": "Anthropic, PBC (ANT) — Technology / Software - Application",
       "notion_published": false,
       "notion_url": null
     },
