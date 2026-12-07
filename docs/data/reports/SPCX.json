@@ -1,0 +1,511 @@
+{
+  "ticker": "SPCX",
+  "generated_at": "2026-12-07 14:48 UTC",
+  "profile": {
+    "short_name": "Space Exploration Technologies ",
+    "long_name": "Space Exploration Technologies Corp.",
+    "exchange": "NMS",
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "website": "https://www.spacex.com",
+    "currency": "USD",
+    "current_price": 131.2,
+    "market_cap_usd_b": 1781.84,
+    "week52_high": 225.64,
+    "week52_low": 104.83,
+    "beta": null,
+    "summary_en": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services for government agency space programs utilizing Falcon 9, Falcon Heavy, Starship, and Dragon. Its company's Connectivity segment operates broadband data and communications network by various Starlink satellites in low-earth orbit, delivering connectivity to various consumers, enterprise, and government customers. The company's AI segment operates a vertically integrated AI platform spanning a frontier LLM Grok; AI solutions for consumer and enterprise customers; X, a real-time information, entertainment, and free speech platform; and AI computational infrastructure. Space Exploration Technologies Corp. was incorporated in 2002 and is based in Starbase, Texas."
+  },
+  "scorecard": {
+    "pass": 2,
+    "warn": 2,
+    "fail": 2,
+    "neutral": 3,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 34.08%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 34.08,
+      "history": [
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 10387.0,
+          "revenue_growth_pct": null,
+          "net_income_usd_m": -4628.0,
+          "eps": -1.68
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 14015.0,
+          "revenue_growth_pct": 34.93,
+          "net_income_usd_m": 18.0,
+          "eps": 0.01
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 18674.0,
+          "revenue_growth_pct": 33.24,
+          "net_income_usd_m": -4937.0,
+          "eps": -1.69
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 32043.0,
+          "revenue_growth_pct": 128.63,
+          "net_income_usd_m": -3431.0,
+          "eps": -0.55
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 80.5%로 압도적이며, 매도 의견 비중(4.9%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 80.5,
+      "latest_sell_share_pct": 4.9,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 21,
+          "buy": 6,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 35
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 22,
+          "buy": 6,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 35
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 23,
+          "buy": 7,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 3,
+          "total": 38
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 23,
+          "buy": 8,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 39
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 25,
+          "buy": 8,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 41
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 25,
+          "buy": 8,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 41
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Bernstein",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$268",
+          "upside": "+103.86%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$300",
+          "upside": "+128.21%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "UBS",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$230",
+          "upside": "+74.96%",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "firm": "J.P. Morgan",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$500",
+          "upside": "+280.34%",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "firm": "Deutsche Bank",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$250",
+          "upside": "+90.17%",
+          "date": "Nov 30, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "fail",
+      "summary": "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다.",
+      "eps_spread_pct": 303.0,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 40824.0,
+          "avg_usd_m": 49054.75,
+          "high_usd_m": 53101.0,
+          "growth_pct": null,
+          "num_analysts": 38
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 71745.0,
+          "avg_usd_m": 181717.32,
+          "high_usd_m": 290061.0,
+          "growth_pct": 270.44,
+          "num_analysts": 39
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": -0.73,
+          "avg": 0.33,
+          "high": 0.95,
+          "growth_pct": 103.87,
+          "num_analysts": 34
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 0.34,
+          "avg": 4.34,
+          "high": 13.49,
+          "growth_pct": 1228.94,
+          "num_analysts": 35
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "warn",
+      "summary": "현재 PER 546.67배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
+      "current_pe": 546.67,
+      "forward_pe": 45.02,
+      "historical_avg_pe": null,
+      "history": []
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "neutral",
+      "summary": "신규 상장 또는 적자 구간으로 PEG가 산출되지 않아 매출 성장률·Forward 멀티플 중심으로 보조 판단해야 합니다.",
+      "current_peg": null,
+      "dividend_yield_pct": 0.0,
+      "dividend_ttm_raw": "-",
+      "history": []
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $255.19 (현재가 대비 +94.5%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 70.0,
+        "average": 255.19,
+        "median": 247.5,
+        "high": 800.0,
+        "upside_pct": 94.5,
+        "num_analysts": 38
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.22,
+        "current_ratio": 3.08,
+        "fcf_margin_pct": null
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "fail",
+      "summary": "현재 주가($131.20)가 그레이엄 적정가($14.04) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 546.67,
+      "current_price": 131.2,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 420.51,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 14.04,
+        "upside_pct": -89.3,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 103.87
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 1228.94
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "neutral",
+      "summary": "ROE(N/A%)가 버핏 기준(15% 이상)에 미달합니다.",
+      "current_roe_pct": null,
+      "avg_roe_pct": -14.71,
+      "std_roe_pct": null,
+      "debt_to_equity": 0.22,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2025",
+          "roe": -14.71,
+          "debt_to_equity": 0.59
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "neutral",
+      "summary": "현재 ROIC N/A% (기간 평균 N/A%) → [데이터 부족]",
+      "current_roic_pct": null,
+      "avg_roic_pct": null,
+      "grade": "데이터 부족",
+      "history": []
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/spcx/",
+      "financials": "https://stockanalysis.com/stocks/spcx/financials/",
+      "ratios": "https://stockanalysis.com/stocks/spcx/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/spcx/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=SPCX",
+    "yahoo_finance": "https://finance.yahoo.com/quote/SPCX/"
+  },
+  "name_ko": null,
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "Space Exploration Technologies  (SPCX) — Industrials / Aerospace & Defense",
+    "business_overview": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch",
+    "recent_issues": [
+      {
+        "title": "스페이스X SPCX(SPACE EXPLORATION TECHNOLOGIES CORP) | 이익전망 - 초이스스탁US",
+        "detail": "출처: 초이스스탁US (Sun, 06 Dec 2026)"
+      },
+      {
+        "title": "스페이스 익스플로레이션 테크놀로지스(SPCX)는 미래 현금 흐름을 바탕으로 현재 주가를 정당화할 수 있을까? - Simply Wall St",
+        "detail": "출처: Simply Wall St (Fri, 04 Dec 2026)"
+      },
+      {
+        "title": "Space Exploration Technologies 주가가 오늘 하락하는 이유 - Investing.com 한국어",
+        "detail": "출처: Investing.com 한국어 (Thu, 22 Oct 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 80.5%로 압도적이며, 매도 의견 비중(4.9%)은 매우 낮습니다.",
+        "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 80.5%로 압도적이며, 매도 의견 비중(4.9%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC N/A% (기간 평균 N/A%) → [데이터 부족]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-12-07",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-12-04",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-06",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-26",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-10-22",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-20",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Why Elon Musk is calling off Tesla–SpaceX merger talks",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/why-elon-musk-is-calling-off-teslaspacex-merger-talks-141026507.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Winners and losers of the failed Tesla-SpaceX merger",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Tesla and SpaceX call off merger talks",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+        "publisher": "Investor's Business Daily",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Factbox-Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy. - The Motley Fool",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0p6ZGJqUjBRUG81WDBlT053UUxxQ1RHaldQQzRhSG9VWHFMb2ZBTUFVVndaZUdqQVRybTB3anVQeXVYQXBhbzF0bWI4dWI4eEljZVJrTlROWXdXN09sWUZfcU9BQ2JRYUVOOXl0bVJIQWhYMFpBTjlrdnVDa2xCNXRQVE9EYjZkRVVKdXRMRUZ1WHRvNjJ1ejlDMEFtTXY1Z1o4V2tlNnY4SFJHSjFsUlFyNGxiak1sVjlESlZjSFNfQ3JaQVk3ck9US29ua00?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "title": "SpaceX Stock: The 1 Thing Keeping Me From Buying - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFNpYkYwNlh4SkZTZWpLNmhNWGc5RDYtT2tEczA4U2p4amUwdVp6X3BHVjFPaGN3ampGSFlvU2haOVFqV2xmVTNsbmZLYjdZX1dKeFpuejFhU25lU1NhQXpyVUdqZExDcWlROTQ3b0VfZDBoZ3g3TV9sem1qVFJqcWx0Zl9KQkFNMGMwczFZMjdLTVdNdE5EZA?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "스페이스X SPCX(SPACE EXPLORATION TECHNOLOGIES CORP) | 이익전망 - 초이스스탁US",
+        "publisher": "초이스스탁US",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBneHh1Q2RCWUw0TF94b3BidHRjWHp4anNDbWZITFB4eXNDb0RmWnh2MHFwUVZSOGNnUWpDMnZxQ2NtTnFBMkd6ODlyeHlQbVlJYXFQWDgwNFV6RVd4Q1E?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "title": "스페이스 익스플로레이션 테크놀로지스(SPCX)는 미래 현금 흐름을 바탕으로 현재 주가를 정당화할 수 있을까? - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmhKMzRqQmZsRlNnT2N0ZDlKNXdhVEd6aGxIb3R6UkJGQjRqNEhSVEwtdmNzd05jNWktNS16ZjB1X3VYX3BtUy1TbUNtQzZMQU5DWTJNYnB4Q0pyVjFCQkx5V2o2UXBsQWxHWnVyZXhEa3F6aWlibHNWM1REUWIyR1hmZWt1MDg0ZVBycWR5c2FmOUo2TEtTWDdUTUUyOXVfZ05rN0VoTU9pamvSAbABQVVfeXFMT1dZVWloZEJxT3hxSUkzN1NGSmNkSWU0N3ROUkFsd18xeUFRbWs5ckhZd3RpLW1MMUJjT2ZYcDB6WkpmUGFmT1JkSGowUTE1cTBkcXdBai1UTk5vN29LdjdKb1ZaSm1VS19tLWJuMjhyN0x3NU9XN2FlUnU3Zl9XNm02enhXTzZFSlRaUm00U29NY1BpS2RzWnRjcHRkek5WVEtpS2I5aWNjYnoxUFVvZ08?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "title": "Space Exploration Technologies 주가가 오늘 하락하는 이유 - Investing.com 한국어",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uSU9MSF9LLTZDM19ob2lvRkxDdlBGVXQwbGJDV1dwX1JYUnM0ZmdYcmhjNzhETFk0Q0oyZm1mQTV1MkNpa0R2UW55SzVnb1BlSV8ta3pLMEdnTjdBTU1VeUtXOGNRTEFzSzNEZWRZT3d2WEtSaGJz?oc=5",
+        "date": "Thu, 22 Oct 2026"
+      },
+      {
+        "title": "[딥인사이트 리포트] 스페이스X IPO 이후 ETF가 움직인다 QQQ·ARKX·XOVR·우주산업 ETF 총정리 - 네이버 프리미엄콘텐츠",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVFhTGVyX2RzSnppZVptak9UVjI0UGJYbmJLV190Sk4wVkFwWC0tRHU4cGZOanJ4V0I4UmhTWVl3OFVzUzB4ejdFVFFMLTZYWE5mN05BTmFrM1NvdWotV1BEVmZSSU50dkNHaTEySFNXREVIOFZYb3pQMmtvUXM5a3IxZXdXZ1FzQjVQaVhNVW9fUQ?oc=5",
+        "date": "Tue, 16 Jun 2026"
+      },
+      {
+        "title": "스페이스X 주가, 상장 후 고점 대비 약 37% 하락: SPCX는 2027년에 200달러를 회복할 수 있을까? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbEJnelpsMDY0UndXODhwcGZaUUc1b1BZaVFfV0lBaGFtSnp1M09GZkdDLUZkSUZFS1hVTW9xVWxnV2FHYmdnZ0JFMGF1WWpDUVhHSnFQM2RBNDNXeDdBY2U2STNnN3RybzJkNnRtZmN6MExGcXdSQ0xqejViSk1YYWg4bnNKYk5xZW5peXNEOTl5SXpTdlMyUllpTGNZZGFPaGcyU0s3VGNVSEU2TVJ5OTE0c0Z5dThfbmhiOHZLOHg0MVo2RjVWRFVnWTVsc21oTlZ2RjBB?oc=5",
+        "date": "Sat, 28 Nov 2026"
+      },
+      {
+        "title": "드디어 상장한 스페이스X, 확인하고 가야 할 요인 [돈 되는 해외 주식] - 한경매거진",
+        "publisher": "한경매거진",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmaklxLS1DRWdhZkItWEo0bVcya2dyOG1PdDZaY1N0NWVSNEhSRWRVV2pxMTJnTGFQTWdfbU9oS1g5SW91M2k1TS1rcU5zaGxpYUlYeEdOTUlockswdUNBOXhQOXVTUHNaTEV1dg?oc=5",
+        "date": "Wed, 10 Jun 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 14:48 UTC",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}

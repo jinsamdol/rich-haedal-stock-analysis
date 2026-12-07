@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 08:26 UTC",
+  "updated_at": "2026-12-07 14:48 UTC",
   "reports": [
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "name_ko": null,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "currency": "USD",
+      "current_price": 131.2,
+      "market_cap_usd_b": 1781.84,
+      "generated_at": "2026-12-07 14:48 UTC",
+      "scorecard": {
+        "pass": 2,
+        "warn": 2,
+        "fail": 2,
+        "neutral": 3,
+        "total": 9
+      },
+      "pe": 546.67,
+      "forward_pe": 45.02,
+      "peg": null,
+      "roe_pct": null,
+      "roic_pct": null,
+      "target_price": 255.19,
+      "target_upside_pct": 94.5,
+      "graham_price": 14.04,
+      "one_liner": "Space Exploration Technologies  (SPCX) — Industrials / Aerospace & Defense",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "SNDK",
       "name": "Sandisk Corporation",

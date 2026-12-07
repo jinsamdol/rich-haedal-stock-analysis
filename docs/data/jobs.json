@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-07 08:26 UTC",
+  "updated_at": "2026-12-07 14:48 UTC",
   "jobs": [
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-07 14:48 UTC"
+    },
     {
       "ticker": "SNDK",
       "name": "샌디스크",
