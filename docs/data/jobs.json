@@ -23,6 +23,13 @@
       "updated_at": "2026-12-08 01:12 KST"
     },
     {
+      "ticker": "000660.KS",
+      "name": "SK하이닉스",
+      "status": "success",
+      "reason": "제출된 SK하이닉스 분석 리포트는 정량 지표와 정성적 분석 간의 모순이 없으며, 수집된 뉴스 및 출처 데이터와 일치하여 신뢰성이 높습니다.",
+      "updated_at": "2026-12-08 01:12 KST"
+    },
+    {
       "ticker": "ANT",
       "name": "앤스로픽",
       "status": "error",
@@ -91,13 +98,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 08:02 UTC"
-    },
-    {
-      "ticker": "000660.KS",
-      "name": "SK하이닉스",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 07:55 UTC"
     },
     {
       "ticker": "009150.KS",
