@@ -1,6 +1,6 @@
 {
   "ticker": "267260.KS",
-  "generated_at": "2026-12-07 15:06 UTC",
+  "generated_at": "2026-12-07 15:45 UTC",
   "profile": {
     "short_name": "HD HYUNDAI ELECTRIC",
     "long_name": "HD Hyundai Electric Co., Ltd.",
@@ -418,7 +418,7 @@
   },
   "name_ko": "HD현대일렉트릭",
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "generated_by": "자동 수집 모드 (Gemini API 일시 혼잡/타임아웃 — 재분석 시 자동 재시도)",
     "one_liner": "HD HYUNDAI ELECTRIC (267260.KS) — Industrials / Electrical Equipment & Parts",
     "business_overview": "HD Hyundai Electric Co., Ltd. manufactures and sells electrical equipment in South Korea, North America, rest of Asia, the Middle East, Europe, and internationally. The company offers power and distribution transformers, gas insulated and MV/LV switchgears, high-voltage and low-voltage motors, generator, and MV/LV circuit breakers. It also provides marine solutions, such as marine switchgears, distribution transformers, and rotating machines; battery energy storage system; greentric products com",
     "recent_issues": [
@@ -438,7 +438,7 @@
     "key_risks": [
       {
         "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "detail": "Gemini API가 일시적으로 혼잡하여 원문 링크만 수집되었습니다. 잠시 후 '재분석' 버튼을 누르면 한국어 리스크 분석이 자동 생성됩니다."
       }
     ],
     "growth_drivers": [
@@ -450,7 +450,7 @@
     "multiple_expansion": {
       "verdict": "중립 (실적 검증 필요)",
       "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "summary": "Gemini API 일시 혼잡으로 원문 기반 기본 요약만 표시되었습니다. 잠시 후 재분석하시면 시장 기대감·멀티플 확장 매력도 분석이 자동 생성됩니다.",
       "catalysts": [
         "최근 기준 매수/강력 매수 비중이 87.5%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
         "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다."
@@ -483,6 +483,12 @@
         "date": "Mon, 16 Nov 2026"
       },
       {
+        "title": "HD Hyundai Electric Co., Ltd. (267260.KS) valuation measures and financial statistics - Yahoo Finance Australia",
+        "publisher": "Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54aGt4VWxUaHVkTU4tWm9YUG5VZE85dlZIYkRyc2ZMNDFyZUctaE1YaHpldS1pRlJBb3hjdXNxN1Z3Q2NxMFdGWTVlWldrbm83R0tHSFRpWC1zc1dFOV8xNVFkUjFqUTJoODZxeA?oc=5",
+        "date": "Tue, 19 Jun 2018"
+      },
+      {
         "title": "Price performance - Yahoo Finance Singapore",
         "publisher": "Yahoo Finance Singapore",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05VlpFSUl0Y3NxYVE0RjI0UEV6d3QtZ1V5M0RRY05mLWM2QVoxc0RkTVhQamwxYUtOLXZnSEtlNURScEVqUnJaaWV3a3NiQzdkblpOZktZREhQNHc?oc=5",
@@ -493,12 +499,6 @@
         "publisher": "Yahoo Finance UK",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04aDNhNHQ1aXhhV2ROX2tla0JSbnhQNHNyZUFUSmE4ckxGMXMzcDBodENicjlCdHVCVWVsY1h5VXl6YmgtbjE0UXAwQnljZUkzbzhxZ1VTa3A?oc=5",
         "date": "Mon, 04 Jun 2018"
-      },
-      {
-        "title": "LS ELECTRIC Co., Ltd. (010120.KS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "publisher": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiWkVYdkt3b2ozUEx3WkpFQVg0WWJRdXpIX3JlRllrRFBMWDQ4UFhrUWx4UXBycDZ2a0VJYXl3TEVock5UWDRSYXVEVml3aDBJLWNLN2JrME0?oc=5",
-        "date": "Wed, 21 Feb 2018"
       }
     ],
     "news_ko": [
@@ -544,7 +544,7 @@
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 15:06 UTC",
+    "reviewed_at": "2026-12-07 15:45 UTC",
     "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
     "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
     "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
