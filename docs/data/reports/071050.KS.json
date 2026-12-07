@@ -1,0 +1,520 @@
+{
+  "ticker": "071050.KS",
+  "generated_at": "2026-12-08 01:27 KST",
+  "profile": {
+    "short_name": "KIH",
+    "long_name": "Korea Investment Holdings Co., Ltd.",
+    "exchange": "KSC",
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "website": "https://www.koreaholdings.com",
+    "currency": "KRW",
+    "current_price": 153000.0,
+    "market_cap_usd_b": 8934.71,
+    "week52_high": 300500.0,
+    "week52_low": 114000.0,
+    "beta": 1.38,
+    "summary_en": "Korea Investment Holdings Co., Ltd., through its subsidiaries, provides various financial products and services. The company offers securities, asset management, savings bank, credit finance, venture capital, private equity fund, brokerage, investment banking, and trading services, as well as other financial businesses. It is also involved in the trust business, collective investment, real estate trust, investment fund, and financial investment services. The company was formerly known as Dongwon Financial Holding Co., Ltd. and changed its name to Korea Investment Holdings Co., Ltd. in May 2005. Korea Investment Holdings Co., Ltd. was founded in 2003 and is headquartered in Seoul, South Korea."
+  },
+  "scorecard": {
+    "pass": 5,
+    "warn": 3,
+    "fail": 0,
+    "neutral": 1,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 5.23%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 5.23,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 12407532.0,
+          "revenue_growth_pct": -16.93,
+          "net_income_usd_m": 1764403.0,
+          "eps": 30208.0
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 19264904.0,
+          "revenue_growth_pct": 55.27,
+          "net_income_usd_m": 636850.0,
+          "eps": 10905.56
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 16789067.0,
+          "revenue_growth_pct": -12.85,
+          "net_income_usd_m": 706972.0,
+          "eps": 12106.35
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 14110608.0,
+          "revenue_growth_pct": -15.95,
+          "net_income_usd_m": 1039738.0,
+          "eps": 17804.72
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 15214149.0,
+          "revenue_growth_pct": 7.82,
+          "net_income_usd_m": 1824354.0,
+          "eps": 31240.67
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 27107757.0,
+          "revenue_growth_pct": 104.22,
+          "net_income_usd_m": 2346062.0,
+          "eps": 40174.52
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 100.0,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jun '26",
+          "strong_buy": 6,
+          "buy": 5,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        {
+          "month": "Jul '26",
+          "strong_buy": 6,
+          "buy": 5,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 6,
+          "buy": 5,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 7,
+          "buy": 5,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 7,
+          "buy": 5,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 7,
+          "buy": 5,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 12
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "warn",
+      "summary": "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다.",
+      "eps_spread_pct": 61.7,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 5271000.0,
+          "avg_usd_m": 5330714.29,
+          "high_usd_m": 5433000.0,
+          "growth_pct": 21.52,
+          "num_analysts": 7
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 3624000.0,
+          "avg_usd_m": 4705870.0,
+          "high_usd_m": 5692700.0,
+          "growth_pct": 16.66,
+          "num_analysts": 10
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 39769.0,
+          "avg": 42146.57,
+          "high": 43910.0,
+          "growth_pct": 21.62,
+          "num_analysts": 7
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 28549.0,
+          "avg": 37206.3,
+          "high": 51523.0,
+          "growth_pct": -11.72,
+          "num_analysts": 10
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 3.81배(Forward 4.11배)로 과거 평균(4.26배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 3.81,
+      "forward_pe": 4.11,
+      "historical_avg_pe": 4.26,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 2.62,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2022",
+          "pe": 4.8,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2023",
+          "pe": 4.92,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2024",
+          "pe": 3.91,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2025",
+          "pe": 5.06,
+          "forward_pe": null
+        },
+        {
+          "period": "Current",
+          "pe": 3.81,
+          "forward_pe": null
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.51로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.51,
+      "dividend_yield_pct": 5.68,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": null,
+          "dividend_yield": 7.77
+        },
+        {
+          "period": "FY 2022",
+          "peg": null,
+          "dividend_yield": 4.4
+        },
+        {
+          "period": "FY 2023",
+          "peg": null,
+          "dividend_yield": 4.45
+        },
+        {
+          "period": "FY 2024",
+          "peg": null,
+          "dividend_yield": 5.72
+        },
+        {
+          "period": "FY 2025",
+          "peg": null,
+          "dividend_yield": 5.49
+        },
+        {
+          "period": "Current",
+          "peg": null,
+          "dividend_yield": 5.68
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩263,000 (현재가 대비 +71.9%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 198000.0,
+        "average": 263000.0,
+        "median": 254500.0,
+        "high": 350000.0,
+        "upside_pct": 71.9,
+        "num_analysts": 12
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "주의",
+        "debt_to_equity": 6.8,
+        "current_ratio": null,
+        "fcf_margin_pct": null
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가(₩632,079)가 현재 주가(₩153,000) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 3.81,
+      "current_price": 153000.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 3.62,
+        "growth_used_pct": 3.62,
+        "capped": false,
+        "fair_per": 15.74,
+        "fair_price": 632078.74,
+        "upside_pct": 313.12,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 21.62
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": -11.72
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "표면 ROE(20.09%)가 자본총계 변동 또는 높은 부채비율(D/E 6.8)로 왜곡되어 있어 ROIC·현금흐름과 함께 판단해야 합니다.",
+      "current_roe_pct": 20.09,
+      "avg_roe_pct": 15.73,
+      "std_roe_pct": 6.75,
+      "debt_to_equity": 6.8,
+      "distorted": true,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 27.02,
+          "debt_to_equity": 5.81
+        },
+        {
+          "period": "FY 2022",
+          "roe": 8.46,
+          "debt_to_equity": 6.33
+        },
+        {
+          "period": "FY 2023",
+          "roe": 8.77,
+          "debt_to_equity": 7.0
+        },
+        {
+          "period": "FY 2024",
+          "roe": 11.51,
+          "debt_to_equity": 6.96
+        },
+        {
+          "period": "FY 2025",
+          "roe": 18.54,
+          "debt_to_equity": 6.71
+        },
+        {
+          "period": "Current",
+          "roe": 20.09,
+          "debt_to_equity": 6.8
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "neutral",
+      "summary": "현재 ROIC N/A% (기간 평균 N/A%) → [데이터 부족]",
+      "current_roic_pct": null,
+      "avg_roic_pct": null,
+      "grade": "데이터 부족",
+      "history": []
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/071050/",
+      "financials": "https://stockanalysis.com/quote/krx/071050/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/071050/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/071050/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/071050.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/071050.KS/"
+  },
+  "name_ko": "한국금융지주",
+  "qualitative": {
+    "one_liner": "압도적인 저평가 밸류에이션(PER 3.81배)과 다각화된 사업 포트폴리오를 기반으로 자본시장 회복 시 강한 멀티플 리레이팅이 기대되는 종합 금융지주사",
+    "business_overview": "한국금융지주는 한국투자증권, 자산운용, 저축은행, 벤처캐피탈(VC), 사모펀드(PE), 부동산신탁 등 금융투자업 전반을 영위하는 대표적인 종합금융그룹입니다. 위탁매매(브로커리지) 및 IB 수수료, 자산운용 및 트레이딩 수익, 이자이익 등 다각화된 포트폴리오를 통해 안정적인 수익 체계를 구축하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "가상자산 거래소 인수 추진설 등 신사업 확장 모멘텀",
+        "detail": "최근 대형 금융지주로서 가상자산 거래소 인수 검토 가능성 등 디지털 자산 생태계 진출 타당성이 제기되고 있습니다. 전통 IB 및 자산운용을 넘어 신규 디지털 금융 플랫폼 영역으로 외연을 확장할 경우 중장기 비이자 이익 다변화에 긍정적인 계기가 될 수 있습니다."
+      },
+      {
+        "title": "해외 대체투자 자산 손실 및 채권 시장 변동성 여파",
+        "detail": "금리 변동성에 따른 채권시장 스트레스와 글로벌 대체투자(SpaceX 등 PE/VC 투자 자산) 부문의 평가 손실 반영으로 단기 실적 변동성이 확대되었습니다. 다만 선제적 손실 인식이 마무리되면 시장 회복 시 빠른 실적 반등이 가능합니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "높은 재무 레버리지 및 부채비율 부담",
+        "detail": "증권 및 금융지주업 특성상 부채비율(D/E 약 6.8)이 높아 자본효율성(표면 ROE 20.09%)이 다소 왜곡되어 나타날 수 있습니다. 금리 변동성 확대나 신용 위험 발생 시 레버리지 효과가 역으로 작용하여 재무적 부담을 가중시킬 리스크가 존재합니다."
+      },
+      {
+        "title": "부동산 PF 및 우발채무 건전성 리스크",
+        "detail": "부동산 신탁 및 IB 부문의 부동산 PF 우발채무와 해외 대체투자 자산의 추가 평가 손실 리스크가 상존합니다. 금융당국의 충당금 적립 강화 기조에 따라 단기 비용 발생 가능성을 지속 관찰해야 합니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "극단적 저평가(PER 3.81배, PEG 0.51) 해소를 위한 밸류업 수혜",
+        "detail": "현재 PER 3.81배, PEG 0.51 수준으로 가치투자 공식(그레이엄 적정주가 ₩632,079) 및 목표주가(₩263,000) 대비 대폭 할인되어 있습니다. 정부의 기업 밸류업 프로그램 및 자사주/배당 정책 강화 시 강력한 주가 재평가 동인으로 작동할 것입니다."
+      },
+      {
+        "title": "초대형 IB 경쟁력과 비증권 계열사 시너지",
+        "detail": "국내 최상위권 IB 딜 수행 능력과 자산운용, 저축은행, VC 등 자회사 간의 통합 금융 솔루션 시너지를 통해 자본시장 회복기에 독보적인 수익 창출력을 발휘할 수 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "현재 PER 3.81배 수준의 극심한 저평가 구간에 위치해 있으나, 금융업종 특성상 높은 레버리지와 대체투자 자산 손실 우려로 인해 즉각적인 멀티플 프리미엄 부여는 신중해야 합니다. 대체투자 손실 일단락과 적극적인 주주환원 정책이 확인되는 시점에서 강력한 리레이팅이 전개될 전망입니다.",
+      "catalysts": [
+        "기업 밸류업 프로그램 연계 주주환원율(자사주 매입·소각 및 배당) 확대",
+        "가상자산 플랫폼 등 신규 디지털 금융 영역 진출을 통한 비이자 이익 동력 확보",
+        "금리 안정화에 따른 채권 평가이익 및 IB 수수료 수익 증가"
+      ],
+      "watch_out": "부동산 PF 부실화에 따른 대손충당금 급증 및 글로벌 대체투자 자산의 추가 대규모 평가손실 발생"
+    },
+    "investment_thesis": {
+      "short_term": "단기적으로는 대체투자 자산 손실 반영과 부동산 PF 충당금 이슈로 박스권 흐름을 보일 수 있으나, 극단적 저평가 밸류에이션이 강력한 주가 하방 경직성을 제공할 것입니다.",
+      "long_term": "중장기적으로는 100% 매수 의견을 보이는 애널리스트 컨센서스와 높은 상방 여력(+71.9%)에 부합하는 주가 정상화 및 밸류업 수혜가 지속될 것으로 기대됩니다.",
+      "strategy": "현 주가 수준에서의 분할 매수 전략이 유효하며, 분기별 대체투자 자산 평가 손익, 부동산 PF 충당금 적립 규모, 주주환원 정책 강도를 핵심 모니터링 지표로 설정해야 합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "Korea Investment Holdings Stock Is A Quiet Way To Play Korea Bond Market Stress",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/korea-investment-holdings-stock-quiet-031507927.html",
+        "date": "2026-11-12"
+      },
+      {
+        "title": "South Korea’s $8.5B securities giant reportedly eyeing crypto exchange takeover deal",
+        "publisher": "DLNews",
+        "url": "https://www.dlnews.com/articles/markets/south-korean-securities-giant-reportedly-eyeing-crypto-exchange-takeover/",
+        "date": "2026-04-06"
+      },
+      {
+        "title": "South Korea's Major Brokerages Face 72% Plunge in Q3 Net Profit on SpaceX Valuation Losses - finance.biggo.com",
+        "publisher": "finance.biggo.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Oc0VRY3JvSkRIMS1NZnpMVVNVT1NaNFlQUmN0QmExYjJkUmQtRk1EVjJUME5hNDFlNFZXcVVQU1diSV9KSXlkMTNFRFFyZFFPNTFERHBldDBHRm9YanB2enRhOWhHNDZiVmVyQmROTzV6NTNFN3c?oc=5",
+        "date": "Mon, 05 Oct 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "기업 실적 찬바람 온정 실천에 찬물 - 기호일보",
+        "publisher": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LQkRCWTlCRWs3Nzlpb1RWaWtPRVNXb0xTTldERkFxeHJrZExuMFFsNHhiUkZZYzJ5UGthbnlmYzJEek5QYTNZUE9fZ0E0SFhnSjZwTm9ZOFpRSk1UYWNyTXZoenc4N3hzQjNfRk9LNA?oc=5",
+        "date": "Thu, 26 Nov 2026"
+      },
+      {
+        "title": "수원시의회, 공항이전추진단 홍보 실적 등 저조 질타 이어져 - 기호일보",
+        "publisher": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mV2tiendGcTBrVmVhaXFrX1o3NmUzeTlqSk5tbnpaT3daWVk5OHhfX3lUdXVsUnJndm1BdHNiZTctSl9jVHB1ajN0bjNROVBUcUwzbGxveXM2aXBldnNzS04yWUZtMWxHMUtpNVNVYw?oc=5",
+        "date": "Thu, 26 Nov 2026"
+      },
+      {
+        "title": "경기 소비심리 두 달째 하락…외식·여행 지출전망도 낮아져 - 기호일보",
+        "publisher": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pODI5dEw0NTFvSmhCUDQ5RDFkT3V4Y0VGSmxtdkFNOXFEczlUUEFlbFRBQVcwbzFlNUxuNVVFaW9KYzM2Y05kRHo2M0ZuaDNOZnRWdTdMWHhBMWU0dG1NSEVGRy1VYXctdGRHYUxWTQ?oc=5",
+        "date": "Tue, 24 Nov 2026"
+      },
+      {
+        "title": "인천항 크루즈, 개항 이래 최대 실적… 연간 여객 목표 20만 명 조기 달성 - 기호일보",
+        "publisher": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GR0s5VHNCR28xVkJWVEw3cXVuOGhhX3R0YWFxTkw3UWxwemczY1pYLVJHME4tdEFTYmM3R1RMcFplM3BvM0dvSHhYQUlMamJ4LUhfRE56bWRuNXFWT3p4ckd4dVVvbzdldDczVENEcw?oc=5",
+        "date": "Thu, 12 Nov 2026"
+      },
+      {
+        "title": "평택시, 19일 평택 미래모빌리티 포럼 열고 미래 산업현장 전망 - 기호일보",
+        "publisher": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zbDR0dVhqV0doVGFLN2hUdHlxMTg4bm9ybHpLeUtERDFpMnBRLW5tRThIcG01NDhKQW5pWXFkOEZ2N3dTT1d2SDFDRmQwQ01xNHQ4UHhvUGloQmtUWm82Q1R3bkxrNHFOcGJDNzd2WQ?oc=5",
+        "date": "Wed, 11 Nov 2026"
+      },
+      {
+        "title": "[2026 국감 이슈] 인천공항공사 종부세 137억 원 증가 전망…2028년 612억 원 - 기호일보",
+        "publisher": "기호일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zNDFlQXhKMnVUQzJ6dll1QlFwU2d3VUVDMVpfbGFWS1dIamQ4RS1HczRiVHNkTklHRWk1RmF3R0Z2Rko2bUphRnpRc0c0Ym1JWXpFLVRTSlFyNXdoU1F3UnFZSlRQZG93ZzBhMldVQQ?oc=5",
+        "date": "Tue, 06 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "warn",
+    "reviewed_at": "2026-12-08 01:28 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "전반적인 밸류에이션 지표와 정성적 분석이 잘 구성되어 있으나, 높은 부채비율 및 대체투자 손실 등 금융지주사 특유의 리스크 요인을 고려하여 신중한 접근이 필요합니다.",
+    "source_verification": "제공된 뉴스 출처(SpaceX 평가 손실, 가상자산 거래소 인수 추진 등)가 리포트의 리스크 및 성장 동력 분석에 적절히 반영되어 있습니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "step8_roe",
+        "detail": "표면 ROE(20.09%)가 높은 부채비율(D/E 6.8)로 인해 왜곡되어 있어, 자본 효율성 분석 시 ROIC 및 현금흐름 지표와의 교차 검증이 필수적입니다."
+      },
+      {
+        "severity": "low",
+        "section": "recent_issues",
+        "detail": "해외 대체투자 자산 손실(SpaceX 평가 손실 등)과 부동산 PF 우발채무 리스크가 단기 실적에 미치는 영향을 지속 모니터링해야 합니다."
+      }
+    ]
+  }
+}

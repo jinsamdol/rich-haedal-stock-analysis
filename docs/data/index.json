@@ -2,6 +2,35 @@
   "updated_at": "2026-12-08 01:27 KST",
   "reports": [
     {
+      "ticker": "071050.KS",
+      "name": "KIH",
+      "name_ko": "한국금융지주",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "currency": "KRW",
+      "current_price": 153000.0,
+      "market_cap_usd_b": 8934.71,
+      "generated_at": "2026-12-08 01:27 KST",
+      "scorecard": {
+        "pass": 5,
+        "warn": 3,
+        "fail": 0,
+        "neutral": 1,
+        "total": 9
+      },
+      "pe": 3.81,
+      "forward_pe": 4.11,
+      "peg": 0.51,
+      "roe_pct": 20.09,
+      "roic_pct": null,
+      "target_price": 263000.0,
+      "target_upside_pct": 71.9,
+      "graham_price": 632078.74,
+      "one_liner": "압도적인 저평가 밸류에이션(PER 3.81배)과 다각화된 사업 포트폴리오를 기반으로 자본시장 회복 시 강한 멀티플 리레이팅이 기대되는 종합 금융지주사",
+      "notion_published": false,
+      "notion_url": null
+    },
+    {
       "ticker": "ANT",
       "name": "Anthropic, PBC",
       "name_ko": "앤스로픽",
