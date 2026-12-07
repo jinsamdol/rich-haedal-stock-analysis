@@ -239,9 +239,10 @@ def run_suite() -> None:
                 chartJsLoaded: typeof Chart !== 'undefined',
             }))()"""
         )
-        assert dash["cards"] == 2, f"Expected 2 cards, got {dash['cards']}"
-        assert dash["rows"] == 2, f"Expected 2 table rows, got {dash['rows']}"
-        assert "총 2개" in dash["countText"], dash["countText"]
+        expected_count = len(json.loads((DOCS_DIR / "data" / "index.json").read_text(encoding="utf-8")).get("reports", []))
+        assert dash["cards"] == expected_count, f"Expected {expected_count} cards, got {dash['cards']}"
+        assert dash["rows"] == expected_count, f"Expected {expected_count} table rows, got {dash['rows']}"
+        assert f"총 {expected_count}개" in dash["countText"], dash["countText"]
         assert not dash["overflowX"], "Dashboard horizontal overflow on 1280px"
         for bad in ("NaN", "undefined", "null", "$-"):
             assert bad not in dash["bodyText"], f"Dashboard text leak: {bad}"

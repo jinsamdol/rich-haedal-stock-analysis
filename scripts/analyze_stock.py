@@ -2,13 +2,14 @@
 Main CLI entrypoint for Rich Haedal Stock Analysis.
 Usage:
     python scripts/analyze_stock.py AVGO
-    python scripts/analyze_stock.py 앤스로픽 --publish-notion
+    python scripts/analyze_stock.py 모더나 --publish-notion
 """
 from __future__ import annotations
 
 import argparse
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -31,6 +32,8 @@ KOREAN_TICKER_MAP = {
     "anthropic": "ANT",
     "브로드컴": "AVGO",
     "broadcom": "AVGO",
+    "모더나": "MRNA",
+    "moderna": "MRNA",
     "마이크로소프트": "MSFT",
     "아마존": "AMZN",
     "엔비디아": "NVDA",
@@ -46,34 +49,115 @@ KOREAN_TICKER_MAP = {
     "일라이릴리": "LLY",
     "코스트코": "COST",
     "버크셔": "BRK-B",
+    "오라클": "ORCL",
+    "어도비": "ADBE",
+    "세일즈포스": "CRM",
+    "인텔": "INTC",
+    "퀄컴": "QCOM",
+    "마이크론": "MU",
+    "화이자": "PFE",
+    "존슨앤존슨": "JNJ",
+    "유나이티드헬스": "UNH",
+    "비자": "V",
+    "마스터카드": "MA",
+    "월마트": "WMT",
+    "코카콜라": "KO",
+    "스타벅스": "SBUX",
+    "나이키": "NKE",
+    "디즈니": "DIS",
+    "우버": "UBER",
+    "에어비앤비": "ABNB",
+    "코인베이스": "COIN",
+    "스노우플레이크": "SNOW",
+    "크라우드스트라이크": "CRWD",
+    "팔로알토": "PANW",
+    "아이온큐": "IONQ",
+    "노보노디스크": "NVO",
 }
 
+TICKER_RE = re.compile(r"^[A-Z0-9][A-Z0-9.\-]{0,9}$")
 
-def resolve_ticker(query: str) -> str:
-    """Resolve Korean/English company name or ticker to a US stock ticker."""
-    q = query.strip()
-    if q.lower() in KOREAN_TICKER_MAP:
-        return KOREAN_TICKER_MAP[q.lower()]
-    if q in KOREAN_TICKER_MAP:
-        return KOREAN_TICKER_MAP[q]
-    # If already looks like a clean ticker (1-5 uppercase ASCII letters)
-    if q.isascii() and 1 <= len(q) <= 6 and all(c.isalnum() or c in ".-" for c in q):
-        return q.upper()
-    # Fallback: Yahoo Finance search API
+
+def _yahoo_search_ticker(query: str) -> str | None:
     try:
         r = requests.get(
             "https://query1.finance.yahoo.com/v1/finance/search",
-            params={"q": q, "quotesCount": 5, "newsCount": 0},
+            params={"q": query, "quotesCount": 6, "newsCount": 0},
             headers={"User-Agent": "Mozilla/5.0"},
             timeout=10,
         )
         if r.status_code == 200:
             for item in r.json().get("quotes", []):
-                if item.get("quoteType") == "EQUITY" and item.get("symbol"):
-                    return str(item["symbol"]).upper()
+                sym = str(item.get("symbol") or "").upper()
+                if item.get("quoteType") == "EQUITY" and TICKER_RE.fullmatch(sym):
+                    return sym
     except Exception:
         pass
-    return q.upper()
+    return None
+
+
+def _korean_to_english_via_wikipedia(query: str) -> str | None:
+    """Resolve an arbitrary Korean company name to its English title via Korean Wikipedia langlinks."""
+    try:
+        r = requests.get(
+            "https://ko.wikipedia.org/w/api.php",
+            params={
+                "action": "query",
+                "generator": "search",
+                "gsrsearch": query,
+                "gsrlimit": 3,
+                "prop": "langlinks",
+                "lllang": "en",
+                "format": "json",
+            },
+            headers={"User-Agent": "RichHaedalStockAnalysis/1.0"},
+            timeout=10,
+        )
+        if r.status_code == 200:
+            pages = (r.json().get("query") or {}).get("pages") or {}
+            for page in pages.values():
+                lls = page.get("langlinks") or []
+                if lls and lls[0].get("*"):
+                    return str(lls[0]["*"]).strip()
+    except Exception:
+        pass
+    return None
+
+
+def resolve_ticker(query: str) -> str:
+    """Resolve Korean/English company name or ticker to a validated US stock ticker."""
+    q = query.strip()
+    if not q:
+        raise ValueError("Empty ticker/company query.")
+
+    if q in KOREAN_TICKER_MAP:
+        return KOREAN_TICKER_MAP[q]
+    if q.lower() in KOREAN_TICKER_MAP:
+        return KOREAN_TICKER_MAP[q.lower()]
+
+    # Already looks like a clean ASCII ticker (e.g. AVGO, BRK-B)
+    if q.isascii() and TICKER_RE.fullmatch(q.upper()) and " " not in q:
+        return q.upper()
+
+    # Try Yahoo Finance Search directly (handles English names like "Moderna" or "Broadcom")
+    direct = _yahoo_search_ticker(q)
+    if direct:
+        return direct
+
+    # If non-ASCII (e.g. Korean name not in map), translate via Korean Wikipedia -> English -> Yahoo Search
+    if not q.isascii():
+        en_name = _korean_to_english_via_wikipedia(q)
+        if en_name:
+            # Strip parenthetical disambiguation like "Moderna (company)"
+            en_clean = re.sub(r"\s*\([^)]*\)\s*", " ", en_name).strip()
+            found = _yahoo_search_ticker(en_clean)
+            if found:
+                print(f"[info] Resolved '{q}' -> '{en_clean}' -> {found}")
+                return found
+
+    raise ValueError(
+        f"'{q}'에 해당하는 상장 주식 티커를 찾지 못했습니다. 정확한 영문 티커(예: MRNA, AVGO, NVDA)로 입력해 주세요."
+    )
 
 
 def update_index(report: dict) -> None:
@@ -122,15 +206,26 @@ def update_index(report: dict) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Analyze a stock using the 9-step Haedal framework.")
-    parser.add_argument("query", help="Ticker or company name (e.g. AVGO, ANT, 앤스로픽)")
+    parser.add_argument("query", help="Ticker or company name (e.g. AVGO, ANT, 모더나)")
     parser.add_argument("--qual-file", help="Optional JSON file with curated qualitative analysis", default=None)
     parser.add_argument("--notion-url", help="Optional existing Notion URL to attach", default=None)
     parser.add_argument("--publish-notion", action="store_true", help="Publish report to Notion via API")
     args = parser.parse_args()
 
-    ticker = resolve_ticker(args.query)
+    try:
+        ticker = resolve_ticker(args.query)
+    except ValueError as exc:
+        print(f"[error] {exc}", file=sys.stderr)
+        sys.exit(1)
+
     print(f"[1/4] Collecting 9-step quantitative data for {ticker}...")
     quant = build_quant_report(ticker)
+
+    # Guard against saving completely empty/invalid ticker reports
+    prof = quant["profile"]
+    if prof.get("current_price") is None and prof.get("market_cap_usd_b") is None and not quant["steps"]["step1_revenue"]["history"]:
+        print(f"[error] No valid market/financial data found for ticker '{ticker}'. Aborting.", file=sys.stderr)
+        sys.exit(1)
 
     override_qual = None
     if args.qual_file:

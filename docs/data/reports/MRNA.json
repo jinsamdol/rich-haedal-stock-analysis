@@ -1,0 +1,576 @@
+{
+  "ticker": "MRNA",
+  "generated_at": "2026-12-07 01:03 UTC",
+  "profile": {
+    "short_name": "Moderna, Inc.",
+    "long_name": "Moderna, Inc.",
+    "exchange": "NMS",
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "website": "https://www.modernatx.com",
+    "currency": "USD",
+    "current_price": 253.34,
+    "market_cap_usd_b": 102.51,
+    "week52_high": 280.8,
+    "week52_low": 26.89,
+    "beta": 1.22,
+    "summary_en": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseases vaccines, such as lyme vaccines. It also provides oncology therapeutics, such as intismeran autogene, cancer antigen therapy, t-cell engager, and cell therapy enhancer; and rare disease products, including propionic and methylmalonic acidemia, and cystic fibrosis. It has strategic alliances and collaborations with Merck & Co., Inc; Vertex Pharmaceuticals Incorporated; Vertex Pharmaceuticals (Europe) Limited; immatics N.V.; Defense Advanced Research Projects Agency; Biomedical Advanced Research and Development Authority; Institute for Life Changing Medicines; The Bill & Melinda Gates Foundation; and OpenAI. The company was formerly known as Moderna Therapeutics, Inc. and changed its name to Moderna, Inc. in August 2018. Moderna, Inc. was founded in 2010 and is headquartered in Cambridge, Massachusetts."
+  },
+  "scorecard": {
+    "pass": 1,
+    "warn": 1,
+    "fail": 5,
+    "neutral": 2,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR -43.04%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": -43.04,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 18471.0,
+          "revenue_growth_pct": 2200.25,
+          "net_income_usd_m": 12202.0,
+          "eps": 28.29
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 19263.0,
+          "revenue_growth_pct": 4.29,
+          "net_income_usd_m": 8362.0,
+          "eps": 20.12
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 6848.0,
+          "revenue_growth_pct": -64.45,
+          "net_income_usd_m": -4714.0,
+          "eps": -12.34
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 3236.0,
+          "revenue_growth_pct": -52.74,
+          "net_income_usd_m": -3561.0,
+          "eps": -9.27
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 1944.0,
+          "revenue_growth_pct": -39.93,
+          "net_income_usd_m": -2822.0,
+          "eps": -7.25
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 2525.0,
+          "revenue_growth_pct": 13.13,
+          "net_income_usd_m": -2789.0,
+          "eps": -7.03
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "fail",
+      "summary": "애널리스트 매수 의견 비중이 낮거나 커버리지 데이터가 부족합니다.",
+      "latest_buy_share_pct": 17.4,
+      "latest_sell_share_pct": 17.4,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 2,
+          "buy": 2,
+          "hold": 16,
+          "sell": 2,
+          "strong_sell": 1,
+          "total": 23
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 4,
+          "buy": 1,
+          "hold": 17,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 23
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 4,
+          "buy": 1,
+          "hold": 15,
+          "sell": 1,
+          "strong_sell": 2,
+          "total": 23
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 3,
+          "buy": 1,
+          "hold": 15,
+          "sell": 2,
+          "strong_sell": 2,
+          "total": 23
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 3,
+          "buy": 1,
+          "hold": 16,
+          "sell": 1,
+          "strong_sell": 2,
+          "total": 23
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 3,
+          "buy": 1,
+          "hold": 15,
+          "sell": 1,
+          "strong_sell": 3,
+          "total": 23
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Deutsche Bank",
+          "rating": "Sell",
+          "action": "Downgrades",
+          "price_target": "$175",
+          "upside": "-30.92%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Bank of America Securities",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$260",
+          "upside": "+2.63%",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "firm": "Jefferies",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$215 → $200",
+          "upside": "-21.05%",
+          "date": "Nov 25, 2026"
+        },
+        {
+          "firm": "J.P. Morgan",
+          "rating": "Sell",
+          "action": "Maintains",
+          "price_target": "$77 → $102",
+          "upside": "-59.74%",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Hold",
+          "action": "Reiterates",
+          "price_target": "$95 → $200",
+          "upside": "-21.05%",
+          "date": "Nov 17, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 104.8%는 유의)",
+      "eps_spread_pct": 104.8,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 2127.7,
+          "avg_usd_m": 2412.66,
+          "high_usd_m": 3172.39,
+          "growth_pct": 24.11,
+          "num_analysts": 19
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 2097.0,
+          "avg_usd_m": 2695.62,
+          "high_usd_m": 3530.0,
+          "growth_pct": 11.73,
+          "num_analysts": 21
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": -9.06,
+          "avg": -7.24,
+          "high": -4.77,
+          "growth_pct": 0.21,
+          "num_analysts": 19
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": -6.66,
+          "avg": -4.33,
+          "high": -2.12,
+          "growth_pct": 40.23,
+          "num_analysts": 20
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "fail",
+      "summary": "순이익 적자 또는 데이터 부족으로 PER 산출이 어렵습니다.",
+      "current_pe": null,
+      "forward_pe": -62.52,
+      "historical_avg_pe": 8.34,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 8.44,
+          "forward_pe": 8.08
+        },
+        {
+          "period": "FY 2022",
+          "pe": 8.25,
+          "forward_pe": 37.04
+        },
+        {
+          "period": "FY 2023",
+          "pe": null,
+          "forward_pe": 31.94
+        },
+        {
+          "period": "FY 2024",
+          "pe": null,
+          "forward_pe": 31.94
+        },
+        {
+          "period": "FY 2025",
+          "pe": null,
+          "forward_pe": 31.94
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "neutral",
+      "summary": "신규 상장 또는 적자 구간으로 PEG가 산출되지 않아 매출 성장률·Forward 멀티플 중심으로 보조 판단해야 합니다.",
+      "current_peg": null,
+      "dividend_yield_pct": 0.0,
+      "dividend_ttm_raw": "-",
+      "history": []
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "fail",
+      "summary": "애널리스트 목표주가($166.37)가 현재가보다 낮거나 목표가 데이터가 부족합니다.",
+      "analyst_target": {
+        "low": 45.0,
+        "average": 166.37,
+        "median": 175.0,
+        "high": 305.0,
+        "upside_pct": -34.33,
+        "num_analysts": 19
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.62,
+        "current_ratio": 3.62,
+        "fcf_margin_pct": -23.1
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "neutral",
+      "summary": "양수 PER 또는 향후 EPS 성장률 추정치가 부족해 그레이엄 공식을 직접 적용하기 어렵습니다.",
+      "pe_basis_label": "N/A",
+      "pe_used": null,
+      "current_price": 253.34,
+      "method1_geom_avg": {
+        "available": false,
+        "growth_pct": 18.54,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 0.21
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 40.23
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": 30.12,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "fail",
+      "summary": "ROE(-34.5%)가 버핏 기준(15% 이상)에 미달합니다.",
+      "current_roe_pct": -34.5,
+      "avg_roe_pct": 12.6,
+      "std_roe_pct": 66.56,
+      "debt_to_equity": 0.62,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 146.08,
+          "debt_to_equity": 0.07
+        },
+        {
+          "period": "FY 2022",
+          "roe": 50.27,
+          "debt_to_equity": 0.06
+        },
+        {
+          "period": "FY 2023",
+          "roe": -28.59,
+          "debt_to_equity": 0.09
+        },
+        {
+          "period": "FY 2024",
+          "roe": -28.77,
+          "debt_to_equity": 0.07
+        },
+        {
+          "period": "FY 2025",
+          "roe": -28.87,
+          "debt_to_equity": 0.15
+        },
+        {
+          "period": "Current",
+          "roe": -34.5,
+          "debt_to_equity": 0.62
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "fail",
+      "summary": "현재 ROIC -35.62% (기간 평균 36.69%) → [매우 비효율적 (<5%)]",
+      "current_roic_pct": -35.62,
+      "avg_roic_pct": 36.69,
+      "grade": "매우 비효율적 (<5%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 335.4
+        },
+        {
+          "period": "FY 2022",
+          "roic": 111.51
+        },
+        {
+          "period": "FY 2023",
+          "roic": -50.12
+        },
+        {
+          "period": "FY 2024",
+          "roic": -70.98
+        },
+        {
+          "period": "FY 2025",
+          "roic": -70.03
+        },
+        {
+          "period": "Current",
+          "roic": -35.62
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/mrna/",
+      "financials": "https://stockanalysis.com/stocks/mrna/financials/",
+      "ratios": "https://stockanalysis.com/stocks/mrna/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/mrna/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=MRNA",
+    "yahoo_finance": "https://finance.yahoo.com/quote/MRNA/"
+  },
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "Moderna, Inc. (MRNA) — Healthcare / Biotechnology",
+    "business_overview": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseas",
+    "recent_issues": [
+      {
+        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 4.68%에 12월4일: 핵심 원인 공개 - TradingKey",
+        "detail": "출처: TradingKey (Fri, 04 Dec 2026)"
+      },
+      {
+        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 5.22%에 11월30일: 투자자가 알아야 할 정보 - TradingKey",
+        "detail": "출처: TradingKey (Mon, 30 Nov 2026)"
+      },
+      {
+        "title": "모더나, 3분기 흑자전환…연간 매출 성장률 전망 15~25%로 상향 - 데이터투자",
+        "detail": "출처: 데이터투자 (Fri, 06 Nov 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 104.8%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "애널리스트 매수 의견 비중이 낮거나 커버리지 데이터가 부족합니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 104.8%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "애널리스트 매수 의견 비중이 낮거나 커버리지 데이터가 부족합니다.",
+      "long_term": "현재 ROIC -35.62% (기간 평균 36.69%) → [매우 비효율적 (<5%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-16",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000208/mrna-20261109.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-13",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000205/mrna-20261113.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-11-06",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-06",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/mrna-20261106.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-30",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312526408289/d18337d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-01",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312526378505/d108896d8k.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "MRNA Q3 Earnings Beat on COVID Sales, Raises '26 Outlook, Stock Rises - Eastern Progress",
+        "publisher": "Eastern Progress",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOTl1aVdHcnJhaTRBcmd4bzZZSzhIbDBKWUt2TTJYY3pFYUVia3FwcklQX2lhNkV2aHhPcm9HYU94eGM5cXpXcmVodTZLWU05STRYeTlkekZDNnd2ZFBaX1YyRFJ3YkdyRVM1OUpmWTE1cHJBYmp1UDdSTmt5bFo4Ql9jSng3aUc1YzFzS0hiUWtlZ2c1dE5sd05HeHllNjgtY0ZCUUFuS2g0d05ELWJmbk5LOWtvZjA0bTZRVVBiQ0RpZWRTUUV0UU5nb2J3eXpJbGVxTEpzWGVhdnVDVGlVbEF3?oc=5",
+        "date": "Sun, 06 Dec 2026"
+      },
+      {
+        "title": "Moderna Inc (MRNA) Stock Price, Quote, News & History - Benzinga",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OdEJPb1hNeE9XV2hBNTNwMUZiemU5UVBYTmFtNEV0dTMzZGVmUjBEYTZLbDhfcmtjZU53OGxkLWhmTXgxNktFYjAwbw?oc=5",
+        "date": "Sat, 05 Dec 2026"
+      },
+      {
+        "title": "Moderna, Inc. (MRNA) Analyst/Investor Day - Slideshow (NASDAQ:MRNA) 2026-11-13 - Seeking Alpha",
+        "publisher": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmRHNnFkZWNhT2ltd3BwVWhlb2NOUzdYRFFDYjk0R0hndHdnckFwUVBTZE1XeU9iV3lZLXluN2dSWGF5bG82STFzVVdDUTNRUm1YOERWREdsR1Z5RWNaNl9HeFg3Yy10emFNNWdZMFlqeUptYVdnUEdWLVlXcEZmdWtkVFJHeVBaaU1zbm5mOHk1Zw?oc=5",
+        "date": "Fri, 13 Nov 2026"
+      },
+      {
+        "title": "Buy Moderna Stock Before Q3 Earnings? Here's What to Know - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVRBbms4X2h1ZjhEay1lUzFDUWhYOTVvY1R3cC1YRXI0UXRJRWZsc29jSkJ6WFE3NGdXdW10UkN1ZWo1MFZVSGNZaUVoaUF4Rlh1Q0lvSlRZdEFuYm9iYzBnTjhMX1hTSkYxSlJMNEV3Y0RPOVVma3p3S3A3c1E2WHFmbFVoVzBCTUh4cXBwOXJhWExwRVl5YUx3?oc=5",
+        "date": "Mon, 02 Nov 2026"
+      },
+      {
+        "title": "MRNA Stock Up 3% Since Q3 Earnings Release: How to Play the Stock? - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnhlZURPS3F2WUN4RTBsS0FlVnpyLWJ4cTNNRlA3a2VtUldwaEw4UW1xMHBxMXZhZV9wRnptREpJQTZfWDVPaGFSb1N3OEVULVMwZE1EMVRLTWhuSDFGaXNDR3V2cHRnTG9TNU13NUsxeE9hdzlnd2Uxckttb1hrSXYwaVpDejdjTFBHejdIQ2dZLWZsVXNvU0QtTTdTQ2JGblk0Yk5zRkRlSkVKbm5JcTVjVzBzNlJEWDBZ?oc=5",
+        "date": "Thu, 12 Nov 2026"
+      },
+      {
+        "title": "Moderna Lays Out Oncology-Driven Growth Plan at 2026 Analyst Day - Pharmaceutical Executive",
+        "publisher": "Pharmaceutical Executive",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORnhhSFlZd0k2a0txcEZzR0pqWXVkaXl5NU1oOXg1ekZNRElZWGxIYzhnUEQyNjJNWGd3bFUtSHVraXpZdWgwcTNYZkRkT1Y4YmZOSGdjaWlqcHR5QS1xZ3ZoRzFFX3U1RDFMNlJzLXM5LXBHaGd5M2Jxa1NNUDVmb19oc3hyd1VkajM0?oc=5",
+        "date": "Thu, 12 Nov 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 4.68%에 12월4일: 핵심 원인 공개 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaks3YnNqckFtdUFhWmg4WVlORkg3OVhtc2JrVElwY1htZkJDSU5FVnI4STBxZ3V5bWFFQ1lzTU1uRjFkRkdfRTFqUjZQLWU5QzlySkpTXzVWcnBFckN1eEFHQXJlWFBsc2puVk5DUkRWRk9weUVya3pkbUdXelprVHJnVGRtQXp3RHZaYlc4SQ?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "title": "Moderna Inc (MRNA) 주식 움직였습니다 상승 5.22%에 11월30일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnd3S2hiMnJtY1lwWmNVWVdILVVXZmg3MDVaNVJVTzFRT0V0QWl0MzBpQmJPejl2a3FndXFJc0VtVl9QNk1EdGJobldVeVhwVzRRTnB3UFRrby1COFFvVGQ2X2hLaElMck14MWwwM3BzbXE2WERNLVhRU3pNNTZpNC1SeVhsSGJnWnNLS19tWQ?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "title": "모더나, 3분기 흑자전환…연간 매출 성장률 전망 15~25%로 상향 - 데이터투자",
+        "publisher": "데이터투자",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXUjFYS1oxMnVyQldIeVpLM1ZkMERqT1drSmdUNUhUZFJNd0N3MDBiRjFZY1FwakFvZlR1M0V0QkwtaGNJTzUtQTJMSHZhcTloVEpqTk0xSlpVTWxIMmhwanhZT0cxMlBqZUVrX2p1eXh4Mmc?oc=5",
+        "date": "Fri, 06 Nov 2026"
+      },
+      {
+        "title": "MRNA|Moderna Inc|가격:253.340|Chg%:+7.380 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOODhUVmRpZnFxMkkydHN1R0xDT0p3VEhpMTFoaE1sZ1FRV1ZhM3p1Z3h2Wm9GRm04bjVxRWU4WVdvLVZRZ3d4MGdGakdzaFM5VUk4R1B2TmtOMW5IbUE?oc=5",
+        "date": "Fri, 06 Nov 2026"
+      },
+      {
+        "title": "[모닝 리포트] 알테오젠, mRNA 암 백신 시대에 키트루다SC 가치 부각 - 뉴스핌",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVWxWbE40cXd1RUtLVzBWYk94M1dRckpkYVdyaG9UY013WTBfZ3JlQU5JVmFmajhtRDBYYlkweWZDVGpqZFZlYkhFZVk5eXF4NnhzeHZjQUxZOEhY?oc=5",
+        "date": "Mon, 24 Aug 2026"
+      },
+      {
+        "title": "미국 mRNA 백신 생태계 - 브런치",
+        "publisher": "브런치",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RT01iMG5xQ3ppcmNUNnY1b0xKd3J4MlM5SFBRZFhtOWNFT0JGMy1UVW1oVGJMWnJHSWdvbkhaNWVfanRKc09BWA?oc=5",
+        "date": "Fri, 21 Aug 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null
+}
