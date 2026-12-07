@@ -1,0 +1,515 @@
+{
+  "ticker": "009150.KS",
+  "generated_at": "2026-12-07 03:54 UTC",
+  "profile": {
+    "short_name": "SamsungElecMech",
+    "long_name": "Samsung Electro-Mechanics Co., Ltd.",
+    "exchange": "KSC",
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "website": "https://www.samsungsem.com/global",
+    "currency": "KRW",
+    "current_price": 976000.0,
+    "market_cap_usd_b": 73734.11,
+    "week52_high": 2417000.0,
+    "week52_low": 249000.0,
+    "beta": 3.04,
+    "summary_en": "Samsung Electro-Mechanics Co., Ltd. manufactures and sells various electronic components in Korea, China, Southeast Asia, Japan, the Americas, and Europe. The company operates through three segments: Component, Package Solution, and Optics Solution. It offers multilayer ceramic capacitors, inductors, tantalums, and chip resistors; camera modules; package substrates; and semiconductor PKG boards. The company is also involved in the real estate and real estate software, as well as investment business. Its products are used in automotive, computer, display, mobile phone, network, server, solid-state drive, tablet, and wearable product applications. The company has a strategic partnership with NVIDIA for AI semiconductor supply chain and the expansion of AI infrastructure. The company was formerly known as Samsung Electronic Parts Co., Ltd. and changed its name to Samsung Electro-Mechanics Co., Ltd. in February 1987. The company was incorporated in 1973 and is headquartered in Suwon-si, South Korea."
+  },
+  "scorecard": {
+    "pass": 4,
+    "warn": 5,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 3.99%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 3.99,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 9675036.0,
+          "revenue_growth_pct": 24.79,
+          "net_income_usd_m": 892445.0,
+          "eps": 11813.07
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 9424552.0,
+          "revenue_growth_pct": -2.59,
+          "net_income_usd_m": 980552.0,
+          "eps": 12979.32
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 8892412.0,
+          "revenue_growth_pct": -5.65,
+          "net_income_usd_m": 422957.0,
+          "eps": 5598.57
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 10294103.0,
+          "revenue_growth_pct": 15.76,
+          "net_income_usd_m": 679130.0,
+          "eps": 8989.47
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 11314459.0,
+          "revenue_growth_pct": 9.91,
+          "net_income_usd_m": 706113.0,
+          "eps": 9346.64
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 13331741.0,
+          "revenue_growth_pct": 22.26,
+          "net_income_usd_m": 1256340.0,
+          "eps": 16629.86
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 96.3%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 96.3,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 16,
+          "buy": 10,
+          "hold": 0,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 16,
+          "buy": 10,
+          "hold": 0,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 16,
+          "buy": 10,
+          "hold": 0,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 16,
+          "buy": 10,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 16,
+          "buy": 10,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 16,
+          "buy": 10,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.1%는 유의)",
+      "eps_spread_pct": 57.1,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 14232000.0,
+          "avg_usd_m": 14466468.3,
+          "high_usd_m": 14875080.13,
+          "growth_pct": 27.86,
+          "num_analysts": 24
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 17444000.0,
+          "avg_usd_m": 19936252.14,
+          "high_usd_m": 23893633.41,
+          "growth_pct": 37.81,
+          "num_analysts": 26
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 20977.0,
+          "avg": 22665.6,
+          "high": 24348.0,
+          "growth_pct": 142.13,
+          "num_analysts": 16
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 35665.0,
+          "avg": 50911.67,
+          "high": 64738.0,
+          "growth_pct": 124.62,
+          "num_analysts": 17
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "warn",
+      "summary": "후행 PER(58.69배)은 다소 높으나, Forward PER(19.17배) 기준으로는 이익 성장에 따라 빠르게 낮아지는 구조입니다.",
+      "current_pe": 58.69,
+      "forward_pe": 19.17,
+      "historical_avg_pe": 18.66,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 16.42,
+          "forward_pe": 12.05
+        },
+        {
+          "period": "FY 2022",
+          "pe": 9.86,
+          "forward_pe": 12.93
+        },
+        {
+          "period": "FY 2023",
+          "pe": 26.81,
+          "forward_pe": 18.07
+        },
+        {
+          "period": "FY 2024",
+          "pe": 13.49,
+          "forward_pe": 14.48
+        },
+        {
+          "period": "FY 2025",
+          "pe": 26.72,
+          "forward_pe": 22.19
+        },
+        {
+          "period": "Current",
+          "pe": 58.69,
+          "forward_pe": 22.36
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.22로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.22,
+      "dividend_yield_pct": 0.24,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 0.93,
+          "dividend_yield": 1.08
+        },
+        {
+          "period": "FY 2022",
+          "peg": 0.7,
+          "dividend_yield": 1.64
+        },
+        {
+          "period": "FY 2023",
+          "peg": 22.33,
+          "dividend_yield": 0.77
+        },
+        {
+          "period": "FY 2024",
+          "peg": 0.42,
+          "dividend_yield": 1.48
+        },
+        {
+          "period": "FY 2025",
+          "peg": 1.54,
+          "dividend_yield": 0.94
+        },
+        {
+          "period": "Current",
+          "peg": 0.22,
+          "dividend_yield": 0.24
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩2,347,407 (현재가 대비 +140.5%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 1250000.0,
+        "average": 2347407.0,
+        "median": 2400000.0,
+        "high": 3000000.0,
+        "upside_pct": 140.51,
+        "num_analysts": 27
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.33,
+        "current_ratio": 1.7,
+        "fcf_margin_pct": -3.3
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "warn",
+      "summary": "현재 주가(₩976,000)가 보수적 그레이엄 적정가(₩972,840) (장기 성장률 보수적 상한 25% 적용)보다 소폭 높으나 허용 가능한 범위입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 58.69,
+      "current_price": 976000.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 133.21,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 972840.35,
+        "upside_pct": -0.32,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 142.13
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 124.62
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROE 12.99% (기간 평균 10.92%)로 양호하나, 부채 수준(D/E 0.33) 및 장기 지속성을 점검해야 합니다.",
+      "current_roe_pct": 12.99,
+      "avg_roe_pct": 10.92,
+      "std_roe_pct": 3.92,
+      "debt_to_equity": 0.33,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 16.86,
+          "debt_to_equity": 0.16
+        },
+        {
+          "period": "FY 2022",
+          "roe": 14.04,
+          "debt_to_equity": 0.2
+        },
+        {
+          "period": "FY 2023",
+          "roe": 6.07,
+          "debt_to_equity": 0.2
+        },
+        {
+          "period": "FY 2024",
+          "roe": 7.8,
+          "debt_to_equity": 0.18
+        },
+        {
+          "period": "FY 2025",
+          "roe": 7.78,
+          "debt_to_equity": 0.23
+        },
+        {
+          "period": "Current",
+          "roe": 12.99,
+          "debt_to_equity": 0.33
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 14.11% (기간 평균 11.29%) → [경쟁력 있는 기업 (10~15%)]",
+      "current_roic_pct": 14.11,
+      "avg_roic_pct": 11.29,
+      "grade": "경쟁력 있는 기업 (10~15%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 16.4
+        },
+        {
+          "period": "FY 2022",
+          "roic": 14.27
+        },
+        {
+          "period": "FY 2023",
+          "roic": 7.26
+        },
+        {
+          "period": "FY 2024",
+          "roic": 7.41
+        },
+        {
+          "period": "FY 2025",
+          "roic": 8.29
+        },
+        {
+          "period": "Current",
+          "roic": 14.11
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/009150/",
+      "financials": "https://stockanalysis.com/quote/krx/009150/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/009150/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/009150/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/009150.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/009150.KS/"
+  },
+  "name_ko": "삼성전기",
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "SamsungElecMech (009150.KS) — Technology / Electronic Components",
+    "business_overview": "Samsung Electro-Mechanics Co., Ltd. manufactures and sells various electronic components in Korea, China, Southeast Asia, Japan, the Americas, and Europe. The company operates through three segments: Component, Package Solution, and Optics Solution. It offers multilayer ceramic capacitors, inductors, tantalums, and chip resistors; camera modules; package substrates; and semiconductor PKG boards. The company is also involved in the real estate and real estate software, as well as investment busin",
+    "recent_issues": [
+      {
+        "title": "20배 급등 A주 탄생, 그 의미② MLCC 슈퍼사이클의 시작 - 네이버 프리미엄콘텐츠",
+        "detail": "출처: 네이버 프리미엄콘텐츠 (Thu, 11 Jun 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.1%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 96.3%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.1%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 96.3%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 14.11% (기간 평균 11.29%) → [경쟁력 있는 기업 (10~15%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "Hyulim Robot shares surge 30% on Samsung Electro-Mechanics supply agreement",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hyulim-robot-shares-surge-30-052936556.html",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "Nvidia gets more supplier capacity to meet AI demand",
+        "publisher": "Supply Chain Dive",
+        "url": "https://www.supplychaindive.com/news/nvidia-gets-more-supplier-capacity-to-meet-ai-demand/875238/",
+        "date": "2026-11-20"
+      },
+      {
+        "title": "Taiwan Stock Market Falls 6.2% to Cap Its Worst Week Since 1991 as KOSPI Closes Down 5.2% and Nikkei 225 Drops 5.1% in AI Chip Selloff",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/11/20/taiwan-stock-market-falls-6-2-to-cap-its-worst-week-since-1991-as-kospi-closes-down-5-2-and-nikkei-225-drops-5-1-in-ai-chip-selloff/",
+        "date": "2026-11-20"
+      },
+      {
+        "title": "Samsung Stocks Rise 2.31% in Seoul as Nvidia Beat Lifts Korean Chipmakers",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-rise-2-31-194552498.html",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "AI, data center demand drive Nvidia revenue to $115.8B in Q3",
+        "publisher": "Manufacturing Dive",
+        "url": "https://www.manufacturingdive.com/news/nvidia-revenue-reaches-1158b-q3-more-than-double-year-over-year/874956/",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "Nvidia’s Strong Earnings Let It Dodge the Jensen Huang Question, for Now",
+        "publisher": "Barrons.com",
+        "url": "https://www.barrons.com/articles/nvidias-earnings-strong-post-huang-a85c2252?siteid=yhoof2&yptr=yahoo",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "Samsung Electro-Mechanics Co., Ltd. (009150.KS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fT3NBVmxrcV9HeHlMNkotQ1hNdDJWOHZaZ0RWeFN5WGxPX19IdjMybXVJT1hyZkJJRDlTMFM5bHByNXhWN21GTWd5OU5BaHBFUVF2cUFBcDA?oc=5",
+        "date": "Sun, 04 Jun 2017"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "20배 급등 A주 탄생, 그 의미② MLCC 슈퍼사이클의 시작 - 네이버 프리미엄콘텐츠",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VWDBtRWp5YURMUUx4RDZBQTlYcEh0Vmx5UzFQbzU2QlY1cVF0WERocHk1Q0hqUVJYVHc3RUNIcGoxUTlnQlo3RzFhSF9nN2g3eTFJTnRhQVRlX3Q5QktEc1pFS01LZjMxVk1hRkFXanlKLVNVYi12TkZydw?oc=5",
+        "date": "Thu, 11 Jun 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 03:54 UTC",
+    "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}
