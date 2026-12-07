@@ -1,6 +1,6 @@
 {
   "ticker": "009150.KS",
-  "generated_at": "2026-12-07 03:54 UTC",
+  "generated_at": "2026-12-07 04:04 UTC",
   "profile": {
     "short_name": "SamsungElecMech",
     "long_name": "Samsung Electro-Mechanics Co., Ltd.",
@@ -9,8 +9,8 @@
     "industry": "Electronic Components",
     "website": "https://www.samsungsem.com/global",
     "currency": "KRW",
-    "current_price": 976000.0,
-    "market_cap_usd_b": 73734.11,
+    "current_price": 966000.0,
+    "market_cap_usd_b": 72978.64,
     "week52_high": 2417000.0,
     "week52_low": 249000.0,
     "beta": 3.04,
@@ -183,9 +183,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "warn",
-      "summary": "후행 PER(58.69배)은 다소 높으나, Forward PER(19.17배) 기준으로는 이익 성장에 따라 빠르게 낮아지는 구조입니다.",
+      "summary": "후행 PER(58.69배)은 다소 높으나, Forward PER(18.97배) 기준으로는 이익 성장에 따라 빠르게 낮아지는 구조입니다.",
       "current_pe": 58.69,
-      "forward_pe": 19.17,
+      "forward_pe": 18.97,
       "historical_avg_pe": 18.66,
       "history": [
         {
@@ -263,13 +263,13 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 ₩2,347,407 (현재가 대비 +140.5%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 ₩2,347,407 (현재가 대비 +143.0%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 1250000.0,
         "average": 2347407.0,
         "median": 2400000.0,
         "high": 3000000.0,
-        "upside_pct": 140.51,
+        "upside_pct": 143.0,
         "num_analysts": 27
       },
       "dcf": {
@@ -288,17 +288,17 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "warn",
-      "summary": "현재 주가(₩976,000)가 보수적 그레이엄 적정가(₩972,840) (장기 성장률 보수적 상한 25% 적용)보다 소폭 높으나 허용 가능한 범위입니다.",
+      "summary": "현재 주가(₩966,000)가 보수적 그레이엄 적정가(₩962,873) (장기 성장률 보수적 상한 25% 적용)보다 소폭 높으나 허용 가능한 범위입니다.",
       "pe_basis_label": "현재 PER(TTM)",
       "pe_used": 58.69,
-      "current_price": 976000.0,
+      "current_price": 966000.0,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 133.21,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 972840.35,
+        "fair_price": 962872.72,
         "upside_pct": -0.32,
         "inputs": [
           {
@@ -506,7 +506,7 @@
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 03:54 UTC",
+    "reviewed_at": "2026-12-07 04:04 UTC",
     "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
     "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
     "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",

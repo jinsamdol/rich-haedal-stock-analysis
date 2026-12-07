@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 03:54 UTC",
+  "updated_at": "2026-12-07 04:04 UTC",
   "reports": [
     {
       "ticker": "009150.KS",
@@ -8,9 +8,9 @@
       "sector": "Technology",
       "industry": "Electronic Components",
       "currency": "KRW",
-      "current_price": 976000.0,
-      "market_cap_usd_b": 73734.11,
-      "generated_at": "2026-12-07 03:54 UTC",
+      "current_price": 966000.0,
+      "market_cap_usd_b": 72978.64,
+      "generated_at": "2026-12-07 04:04 UTC",
       "scorecard": {
         "pass": 4,
         "warn": 5,
@@ -19,13 +19,13 @@
         "total": 9
       },
       "pe": 58.69,
-      "forward_pe": 19.17,
+      "forward_pe": 18.97,
       "peg": 0.22,
       "roe_pct": 12.99,
       "roic_pct": 14.11,
       "target_price": 2347407.0,
-      "target_upside_pct": 140.51,
-      "graham_price": 972840.35,
+      "target_upside_pct": 143.0,
+      "graham_price": 962872.72,
       "one_liner": "SamsungElecMech (009150.KS) — Technology / Electronic Components",
       "notion_published": false,
       "notion_url": null
