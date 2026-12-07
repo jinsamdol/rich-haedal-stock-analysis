@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 01:03 KST",
+  "updated_at": "2026-12-08 01:11 KST",
   "jobs": [
+    {
+      "ticker": "ANT",
+      "name": "앤스로픽",
+      "status": "error",
+      "reason": "배포 전 자동 검토(Gemini/규칙)에서 오류가 발견되어 차단됨: [step3_analyst_estimates] 애널리스트 추정치 부족 및 장래 성장성 약화로 fail 판정을 받았으나, 리포트 내 다른 섹션(성장 동력 등)에서는 폭발적 성장을 단정하고 있어 일관성이 결여됨.; [step9_roic] ROIC가 -26.56%로 매우 비효율적인 상태이나, 높은 밸류에이션(Forward PER 235.49배)을 정당화하는 논리적 근거가 취약함.; [key_risks] 개인 투자자 매수세 70% 급감 뉴스와 나스닥 100 편입 패시브 매",
+      "updated_at": "2026-12-08 01:11 KST"
+    },
     {
       "ticker": "SNDK",
       "name": "샌디스크",
