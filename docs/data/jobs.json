@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 01:13 KST",
+  "updated_at": "2026-12-08 01:22 KST",
   "jobs": [
+    {
+      "ticker": "064350.KS",
+      "name": "현대로템",
+      "status": "success",
+      "reason": "제출된 리포트는 정량적 지표와 정성적 분석 간의 모순이 없고, 수집된 뉴스 및 출처 데이터와 일치하여 전반적인 품질이 우수합니다.",
+      "updated_at": "2026-12-08 01:22 KST"
+    },
     {
       "ticker": "SNDK",
       "name": "샌디스크",
@@ -98,13 +105,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 08:02 UTC"
-    },
-    {
-      "ticker": "009150.KS",
-      "name": "삼성전기",
-      "status": "success",
-      "reason": "삼성전기(009150.KS) 리포트 수집 및 배포 완료",
-      "updated_at": "2026-12-07 04:03 UTC"
     }
   ]
 }

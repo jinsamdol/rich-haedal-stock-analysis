@@ -1,0 +1,576 @@
+{
+  "ticker": "064350.KS",
+  "generated_at": "2026-12-08 01:22 KST",
+  "profile": {
+    "short_name": "HYUNDAI ROTEM",
+    "long_name": "Hyundai Rotem Company",
+    "exchange": "KSC",
+    "sector": "Industrials",
+    "industry": "Railroads",
+    "website": "https://www.hyundai-rotem.co.kr",
+    "currency": "KRW",
+    "current_price": 69600.0,
+    "market_cap_usd_b": 7582.8,
+    "week52_high": 282000.0,
+    "week52_low": 56700.0,
+    "beta": 1.76,
+    "summary_en": "Hyundai Rotem Company manufactures and sells railway vehicles, defense systems, and plants and machinery in South Korea and internationally. The company provides railway solutions, such as high-speed trains, regional and intercity, commuter trains and metros, tram and LRVs, locomotives, and passengers cars; power mechanical, inspection, and system engineering; operation and maintenance; signaling; and hydrogen mobility services. It also offers defense solutions, including tanks, wheeled armored vehicles, and future weapon systems. In addition, the company provides logistic automation system, automotive conveyor system, port AGV, and boarding bridge and cargo handling system; hydrogen infrastructure solutions; press equipment, such as servo, mechanical, and stamping press; and steel plant, that includes blast furnace, and cranes, as well as iron making, steel making, rolling mill, and environment and supplement facilities. Hyundai Rotem Company was founded in 1977 and is headquartered in Changwon-si, South Korea."
+  },
+  "scorecard": {
+    "pass": 8,
+    "warn": 1,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 19.4%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 19.4,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 2872512.0,
+          "revenue_growth_pct": 3.13,
+          "net_income_usd_m": 66508.0,
+          "eps": 609.0
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 3163344.0,
+          "revenue_growth_pct": 10.13,
+          "net_income_usd_m": 197798.0,
+          "eps": 1812.29
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 3587382.0,
+          "revenue_growth_pct": 13.41,
+          "net_income_usd_m": 161028.0,
+          "eps": 1475.39
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 4376598.0,
+          "revenue_growth_pct": 22.0,
+          "net_income_usd_m": 406892.0,
+          "eps": 3728.09
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 5839032.0,
+          "revenue_growth_pct": 33.41,
+          "net_income_usd_m": 769948.0,
+          "eps": 7054.53
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 6309825.0,
+          "revenue_growth_pct": 11.6,
+          "net_income_usd_m": 785752.0,
+          "eps": 7199.33
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 94.7%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 94.7,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 11,
+          "buy": 8,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 20
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 10,
+          "buy": 8,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 19
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 10,
+          "buy": 8,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 19
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 10,
+          "buy": 7,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 18
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 11,
+          "buy": 7,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 19
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 11,
+          "buy": 7,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 19
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 77.7%는 유의)",
+      "eps_spread_pct": 77.7,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 6004287.29,
+          "avg_usd_m": 6405667.36,
+          "high_usd_m": 6648000.0,
+          "growth_pct": 9.7,
+          "num_analysts": 18
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 6337519.49,
+          "avg_usd_m": 7187964.48,
+          "high_usd_m": 8535000.0,
+          "growth_pct": 12.21,
+          "num_analysts": 19
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 6574.0,
+          "avg": 7217.77,
+          "high": 8024.0,
+          "growth_pct": 2.31,
+          "num_analysts": 17
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 5179.0,
+          "avg": 8137.3,
+          "high": 11498.0,
+          "growth_pct": 12.74,
+          "num_analysts": 18
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 9.67배(Forward 8.55배)로 과거 평균(21.56배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 9.67,
+      "forward_pe": 8.55,
+      "historical_avg_pe": 21.56,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 34.13,
+          "forward_pe": 33.45
+        },
+        {
+          "period": "FY 2022",
+          "pe": 15.67,
+          "forward_pe": 23.66
+        },
+        {
+          "period": "FY 2023",
+          "pe": 18.03,
+          "forward_pe": 13.89
+        },
+        {
+          "period": "FY 2024",
+          "pe": 13.33,
+          "forward_pe": 10.74
+        },
+        {
+          "period": "FY 2025",
+          "pe": 26.64,
+          "forward_pe": 17.91
+        },
+        {
+          "period": "Current",
+          "pe": 9.67,
+          "forward_pe": 9.27
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "warn",
+      "summary": "현재 PEG 1.47로 기준(≤ 1.0)을 상회하나, 피터 린치 매도 구간(> 2.0) 미만으로 프리미엄 정당화 여부를 함께 판단해야 합니다.",
+      "current_peg": 1.47,
+      "dividend_yield_pct": 0.86,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 0.42,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2022",
+          "peg": 0.42,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2023",
+          "peg": 0.21,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2024",
+          "peg": 0.42,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 0.45,
+          "dividend_yield": 0.32
+        },
+        {
+          "period": "Current",
+          "peg": 1.47,
+          "dividend_yield": 0.86
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩170,105 (현재가 대비 +144.4%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 95000.0,
+        "average": 170105.0,
+        "median": 160000.0,
+        "high": 320000.0,
+        "upside_pct": 144.4,
+        "num_analysts": 19
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 136449.0,
+        "assumptions": {
+          "fcf_ttm_usd_b": 823.84,
+          "growth_rate_used_pct": 3.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 3.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": 96.05
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.05,
+        "current_ratio": 1.39,
+        "fcf_margin_pct": 13.1
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가(₩167,702)가 현재 주가(₩69,600) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 9.67,
+      "current_price": 69600.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 7.4,
+        "growth_used_pct": 7.4,
+        "capped": false,
+        "fair_per": 23.3,
+        "fair_price": 167702.17,
+        "upside_pct": 140.95,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 2.31
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 12.74
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 24.79% (기간 평균 17.58%), 부채비율 0.05로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 24.79,
+      "avg_roe_pct": 17.58,
+      "std_roe_pct": 9.09,
+      "debt_to_equity": 0.05,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 3.93,
+          "debt_to_equity": 0.98
+        },
+        {
+          "period": "FY 2022",
+          "roe": 14.1,
+          "debt_to_equity": 0.78
+        },
+        {
+          "period": "FY 2023",
+          "roe": 9.99,
+          "debt_to_equity": 0.36
+        },
+        {
+          "period": "FY 2024",
+          "roe": 22.17,
+          "debt_to_equity": 0.18
+        },
+        {
+          "period": "FY 2025",
+          "roe": 30.51,
+          "debt_to_equity": 0.04
+        },
+        {
+          "period": "Current",
+          "roe": 24.79,
+          "debt_to_equity": 0.05
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 40.1% (기간 평균 22.15%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 40.1,
+      "avg_roic_pct": 22.15,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 3.87
+        },
+        {
+          "period": "FY 2022",
+          "roic": 7.51
+        },
+        {
+          "period": "FY 2023",
+          "roic": 12.14
+        },
+        {
+          "period": "FY 2024",
+          "roic": 25.34
+        },
+        {
+          "period": "FY 2025",
+          "roic": 43.92
+        },
+        {
+          "period": "Current",
+          "roic": 40.1
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/064350/",
+      "financials": "https://stockanalysis.com/quote/krx/064350/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/064350/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/064350/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/064350.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/064350.KS/"
+  },
+  "name_ko": "현대로템",
+  "qualitative": {
+    "one_liner": "K2 전차 해외 수주 모멘텀과 독보적 자본효율성(ROIC 40.1%)을 갖춘 현저히 저평가된 방산·철도 대장주",
+    "business_overview": "현대로템은 K2 전차 및 차륜형 장갑차 등 첨단 방산 시스템과 고속열차, 메트로 전동차, 수소 모빌리티 등 철도/플랜트 솔루션을 공급하는 글로벌 중공업 기업입니다. 폴란드 등 대규모 해외 방산 수출 본격화와 고부가가치 솔루션 비중 확대를 통해 연평균 19.4%의 안정적인 매출 성장과 강한 재무 건전성을 입증하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "2분기 실적 일시적 하회 및 동유럽 방산 마케팅 강화",
+        "detail": "2분기 영업이익이 전년 동기 대비 9.7% 감소하여 시장 전망치를 하회했으나, 동유럽 최대 방산전시회에서 폴란드형 K2 전차를 최초 공개하고 프랑스에서 첨단 방호체계를 선보이며 글로벌 수주 경쟁력을 계속 강화하고 있습니다."
+      },
+      {
+        "title": "루마니아 금융 지원 및 베트남 철도 기술 전수",
+        "detail": "무역보험공사(K-Sure)의 루마니아 대상 10억 달러 선제적 금융 지원으로 동유럽 방산 수주 기반이 한층 공고해졌으며, 베트남 타코그룹과의 철도기술 협력을 통해 아시아 철도 시장 인프라 지배력도 넓혀가고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "분기 실적 변동성 및 EPS 예측 편차",
+        "detail": "방산 수출 프로젝트의 인도 시점과 매출 인식 타이밍에 따라 분기 실적 변동성이 나타날 수 있으며, 차기 EPS 상·하단 편차가 77.7%로 커 단기 실적 발표 전후 주가 변동성이 확대될 리스크가 있습니다."
+      },
+      {
+        "title": "지정학적 변수 및 원자재 가격 상승",
+        "detail": "글로벌 국방 예산 집행 지연이나 국가 간 협상 차질 시 수주 일정이 연기될 수 있으며, 철도·플랜트 부문의 원자재 가격 상승이 마진율에 부담을 줄 가능성이 존재합니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "루마니아·폴란드 2차 등 해외 K2 전차 수주 확정 가시화",
+        "detail": "폴란드 2차 이행계약 체결 가시화와 루마니아 등 신규 동유럽 국가 대상 K2 전차 대규모 수주 기대감이 고마진 방산 매출 상승을 견인할 핵심 동력입니다."
+      },
+      {
+        "title": "극초음속 추진 기술 및 차세대 수소 모빌리티 신사업 expansion",
+        "detail": "극초음속 추진 기술 등 미래형 첨단 무기체계 R&D 진출과 수소 전동차 및 충전 인프라 등 친환경 미래 모빌리티 사업 확장을 통해 중장기 기업가치 제고 발판을 마련하고 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 12개월 Forward PER 8.55배는 과거 평균(21.56배) 대비 크게 할인된 상태이며, ROIC 40.1%와 ROE 24.8%에 달하는 초우량 수익성과 방산 수출 증가가 지속적인 밸류에이션 리레이팅(재평가)을 이끌 것입니다.",
+      "catalysts": [
+        "폴란드 2차 계약 및 루마니아 등 추가 K2 전차 수출 대형 계약 체결",
+        "고마진 방산 매출 비중 확대로 인한 대폭적인 수익성 개선 및 EPS 상향",
+        "극초음속 추진 및 수소 모빌리티 등 미래 신기술 모멘텀 구체화"
+      ],
+      "watch_out": "동유럽 방산 수출 이행 계약 체결 지연 및 인도 물량 차질로 인한 분기 실적 미달"
+    },
+    "investment_thesis": {
+      "short_term": "2분기 단기 실적 하회에 따른 주가 조정을 저가 매수 기회로 활용할 수 있으며, 동유럽 방산 수주 관련 낭보에 따른 빠른 주가 반등이 기대됩니다.",
+      "long_term": "그레이엄 적정가(16.7만원) 및 평균 목표가(17만원) 대비 현저한 저평가 구간으로, 초우량 ROIC와 극히 낮은 부채비율(0.05)을 바탕으로 한 장기 재평가 스토리가 유효합니다.",
+      "strategy": "목표주가 170,000원을 향한 분할 매수 관점으로 접근하고, 폴란드 2차 계약 최종 체결 여부와 해외 방산 인도 실적을 핵심 모니터링 지표로 활용하는 것을 추천합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "3 Global Stocks Estimated To Be Trading At Discounts Of Up To 49.6%",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-global-stocks-estimated-trading-093810129.html",
+        "date": "2026-05-27"
+      },
+      {
+        "title": "K-Sure provides $1 billion in pre-emptive financing to Romania",
+        "publisher": "United Press International",
+        "url": "https://www.upi.com/Top_News/World-News/2026/04/01/Ksure-financing-romania/2001775053306/",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "Asian Market Insights: 3 Stocks That May Be Trading Below Their Estimated Value",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/news/asian-market-insights-3-stocks-043833400.html",
+        "date": "2026-02-10"
+      },
+      {
+        "title": "3 Global Stocks Estimated To Be Up To 29.5% Below Intrinsic Value",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/news/3-global-stocks-estimated-29-093820531.html",
+        "date": "2026-02-09"
+      },
+      {
+        "title": "Hyundai Rotem Company (064350.KS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DaGZEZnlwdTVlYUphaUZFdnJfYkJVckxtQkNrVmZvS0txZ2ZHVHBWYkpITnVYTmJMYjI4UDJHWnF5WUZoOTM0VTFTVUY5aEtmUXl6RC1pUlE?oc=5",
+        "date": "Thu, 25 May 2017"
+      },
+      {
+        "title": "Hyundai Rotem Expands Aerospace Footprint with Hypersonic Propulsion Technology - finance.biggo.com",
+        "publisher": "finance.biggo.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EWnNaWDlIRl9BRGl2bGhYQ29xa2tPTFk5SGJSb050Ym5QYkk0WVN6VnFuOEpfc0dkNWRnV3NYT0tXT3I3QzFFbl9RTHRiWWxYcDcwdlluc0xRWU5UT2lmVTVxM2JEUWpFRE9WQnNoTDJIYUlQanc?oc=5",
+        "date": "Thu, 20 Aug 2026"
+      },
+      {
+        "title": "Hyundai Rotem Company (064350.KS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "publisher": "Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GamhqTUNfSk1PTlhza0FCQ1dLNjdtdmUzTkhwMGV5ZmlqbUVYQy1WLW1rUXlKbmN2Y1JGWS1KaEU2T3BncVJQUWVOb2JEMVByRzRzN09TS0s?oc=5",
+        "date": "Mon, 12 Jun 2017"
+      },
+      {
+        "title": "Escalating Hormuz Clashes, Confirmed 72.7 Trillion Won Defense Budget Send Defense Stocks Soaring; Hyundai Rotem Up 11% - BigGo Finance",
+        "publisher": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKRzQxQWxBdkRHNGFUV0RBMTZBbkhrbGVWQzVXSHJNaUFnQkpRWGFKS19mYXhlNFBTU0o2NTdFdUxFT3NNQmFHSjU2VDE4bmJDMFVDU0czZDlsNFVvZW91ckY1ZkJjREdTYWF2WVphSXZmbFVmMGc?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "현대로템, 2Q 영업익 전년비 9.7%↓…시장 전망치 하회 - 연합인포맥스",
+        "publisher": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMNFhfN1hFZmtDbU9XZlUwdUgzakZFZ2E5XzlTSi13eEhkZ1BUS21PdHB2ejJfUVFneXRWeXh4M2ZQV0ZRX2ZqT2pIWTNMMEFvTGNyOTBCUld1QlZ0MnNhYTJ6QmdwYmFvWnc3Y1lCYjI?oc=5",
+        "date": "Fri, 24 Jul 2026"
+      },
+      {
+        "title": "현대로템, 프랑스서 첨단 방호체계 기술 글로벌 첫 공개 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+        "publisher": "Hyundai Motor Group",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXBERlZ2ZUEzTy1XTGRjR0ljOElMZXZWSnhFSnd4NzF4c2x5VUFWbV81MnNFUEZUOFE2NU5DeTc4N2ZjeUhxTjNFZWFpUzAyWHRIam5aMnIydDlQMnJ4T3NhalozUFlac0hRQ28xOHlnREtNdUJrZndOX0p0NWRXLXFtZjdFemwxYTE2M3FfZ2VLMGM0N3MzOUxMTDBJa29TaVE?oc=5",
+        "date": "Mon, 15 Jun 2026"
+      },
+      {
+        "title": "[영상] 폴란드형 K2전차, 동유럽 최대 방산전시회서 처음 공개 - 연합뉴스",
+        "publisher": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xU0EzVnRJV25xOHJqajkxcFkwNmh2NDFZVzVtZkowaVBjd2tvMl9zVUdKM3hzOFhQOXc0X2NGS0dvYWtEQnJWYnZmWWhTbnFmc2NPNEpROXMzZWPSAWBBVV95cUxQUGpZa0RpaGNBUUQ1ZEE1cmZNT0pRZjhMNnNtV2plWlB2bklhY1JXNU1MX1RGMkl4ZVVKRWlFZWt5SFJCUDNjR3dMdGtETmJ5c09oQW1RREZqcE5xcjZDRXU?oc=5",
+        "date": "Wed, 09 Sep 2026"
+      },
+      {
+        "title": "한화시스템 수주공시 - 단일판매ㆍ공급계약체결 - 한국경제",
+        "publisher": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMXpkX2tFeHdIR01YUGJhY0JoWDZYSGpLZFprOFNlclZVMUJFTTNhSEp4MVprTE9iUnpVejVKRDFNR1d0Wjh3Y0F1cEUxNTVxS1BYRTljUHZqQQ?oc=5",
+        "date": "Fri, 11 Sep 2026"
+      },
+      {
+        "title": "현대로템, 현충일 맞아 현충원 참배… “첨단 기술로 국방력 강화 기여”( Hyundai Rotem Pays Respects at Seoul National Cemetery Ahead of Memorial Day) - 글로벌휴먼타임즈",
+        "publisher": "글로벌휴먼타임즈",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMnVoeEJKT3VHQ2NDR2Q0dThuZ3UwSzNvaDY2UXVBSlJLQjFpdFhNejhGcldYNktiUWJKOG51MjJOZ3JUckZxZkR5djFjSW5nVWJ0VGlobDUzT2swTkVGcEg5UlJQTlhybXMzWmw1ZzZLQQ?oc=5",
+        "date": "Fri, 05 Jun 2026"
+      },
+      {
+        "title": "[미르의 글로벌 레이더]현대로템, 베트남 타코그룹에 철도기술 전수…벤탄-투티엠 메트로전동차 현지 생산체계구축 - 미디어펜",
+        "publisher": "미디어펜",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yNmoxVXV4MUV5NnU3QV9SYVNZSm9tZ09CdzYtaER6RV9tVC0zVkY1WFZwbWdxeXAtWVFyM20wbkZmTnRCZnFsZFdrTDlXTjFXMDVJWNIBWEFVX3lxTE11eDRSSDhINW4tdVI5dlpGdFBWTm9QRk0zWlQ5R3pMMEhzYnJ0c2lVaGN4VllRdW83LWp1VnBaa09mMklSS0wzVmRWNEtKeFMydWo5UWt4ODg?oc=5",
+        "date": "Mon, 22 Jun 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-08 01:22 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "제출된 리포트는 정량적 지표와 정성적 분석 간의 모순이 없고, 수집된 뉴스 및 출처 데이터와 일치하여 전반적인 품질이 우수합니다.",
+    "source_verification": "매출 성장률, ROIC, PER 등 핵심 재무 지표가 제공된 펀더멘털 데이터와 정확히 부합하며, 방산 수주 및 실적 관련 뉴스 내용도 충실히 반영되었습니다.",
+    "issues": [
+      {
+        "severity": "low",
+        "section": "step5_peg_dividend",
+        "detail": "PEG 1.47로 기준치를 소폭 상회하나 프리미엄 정당화 여부에 대해 리포트 내에서 합리적으로 다루고 있어 배포에 무리가 없습니다."
+      }
+    ]
+  }
+}

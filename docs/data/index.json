@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:11 KST",
+  "updated_at": "2026-12-08 01:22 KST",
   "reports": [
+    {
+      "ticker": "064350.KS",
+      "name": "HYUNDAI ROTEM",
+      "name_ko": "현대로템",
+      "sector": "Industrials",
+      "industry": "Railroads",
+      "currency": "KRW",
+      "current_price": 69600.0,
+      "market_cap_usd_b": 7582.8,
+      "generated_at": "2026-12-08 01:22 KST",
+      "scorecard": {
+        "pass": 8,
+        "warn": 1,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 9.67,
+      "forward_pe": 8.55,
+      "peg": 1.47,
+      "roe_pct": 24.79,
+      "roic_pct": 40.1,
+      "target_price": 170105.0,
+      "target_upside_pct": 144.4,
+      "graham_price": 167702.17,
+      "one_liner": "K2 전차 해외 수주 모멘텀과 독보적 자본효율성(ROIC 40.1%)을 갖춘 현저히 저평가된 방산·철도 대장주",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "000660.KS",
       "name": "SK hynix",
