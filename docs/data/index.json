@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 14:49 UTC",
+  "updated_at": "2026-12-07 14:51 UTC",
   "reports": [
+    {
+      "ticker": "329180.KS",
+      "name": "HD HYUNDAI HEAVY INDUSTRIES",
+      "name_ko": "HD현대중공업",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "currency": "KRW",
+      "current_price": 252000.0,
+      "market_cap_usd_b": 26443.06,
+      "generated_at": "2026-12-07 14:51 UTC",
+      "scorecard": {
+        "pass": 8,
+        "warn": 1,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 10.56,
+      "forward_pe": 7.49,
+      "peg": 0.2,
+      "roe_pct": 29.25,
+      "roic_pct": 61.0,
+      "target_price": 610773.0,
+      "target_upside_pct": 142.37,
+      "graham_price": 1396022.73,
+      "one_liner": "HD HYUNDAI HEAVY INDUSTRIES (329180.KS) — Industrials / Aerospace & Defense",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "GEV",
       "name": "GE Vernova Inc.",
