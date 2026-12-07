@@ -1,0 +1,603 @@
+{
+  "ticker": "SNDK",
+  "generated_at": "2026-12-07 08:26 UTC",
+  "profile": {
+    "short_name": "Sandisk Corporation",
+    "long_name": "Sandisk Corporation",
+    "exchange": "NMS",
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "website": "https://www.sandisk.com",
+    "currency": "USD",
+    "current_price": 102.46,
+    "market_cap_usd_b": 116.63,
+    "week52_high": 294.3,
+    "week52_low": 24.94,
+    "beta": 6.22,
+    "summary_en": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California."
+  },
+  "scorecard": {
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 20.03%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 20.03,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 9754.0,
+          "revenue_growth_pct": 75.28,
+          "net_income_usd_m": 1064.0,
+          "eps": null
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 6086.0,
+          "revenue_growth_pct": -37.6,
+          "net_income_usd_m": -2143.0,
+          "eps": -1.85
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 6663.0,
+          "revenue_growth_pct": 9.48,
+          "net_income_usd_m": -672.0,
+          "eps": -0.58
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 7355.0,
+          "revenue_growth_pct": 10.39,
+          "net_income_usd_m": -1641.0,
+          "eps": -1.42
+        },
+        {
+          "period": "FY 2026",
+          "revenue_usd_m": 20248.0,
+          "revenue_growth_pct": 175.3,
+          "net_income_usd_m": 11433.0,
+          "eps": 9.22
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 28971.0,
+          "revenue_growth_pct": 272.38,
+          "net_income_usd_m": 19422.0,
+          "eps": 15.54
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 84.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 84.0,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 15,
+          "buy": 3,
+          "hold": 4,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 23
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 16,
+          "buy": 4,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 24
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 17,
+          "buy": 4,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 25
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 17,
+          "buy": 4,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 25
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 17,
+          "buy": 5,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 25
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 17,
+          "buy": 4,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 25
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Goldman Sachs",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$250 → $180",
+          "upside": "+75.68%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Rosenblatt Securities",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$300",
+          "upside": "+192.80%",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$218",
+          "upside": "+112.77%",
+          "date": "Nov 30, 2026"
+        },
+        {
+          "firm": "Barclays",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$288",
+          "upside": "+181.09%",
+          "date": "Nov 25, 2026"
+        },
+        {
+          "firm": "Jefferies",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$219",
+          "upside": "+113.50%",
+          "date": "Nov 24, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 39.8%는 유의)",
+      "eps_spread_pct": 39.8,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 47373.3,
+          "avg_usd_m": 49323.82,
+          "high_usd_m": 51421.8,
+          "growth_pct": 143.6,
+          "num_analysts": 20
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 49279.25,
+          "avg_usd_m": 60518.32,
+          "high_usd_m": 80249.2,
+          "growth_pct": 22.7,
+          "num_analysts": 20
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 27.35,
+          "avg": 28.4,
+          "high": 30.15,
+          "growth_pct": 220.51,
+          "num_analysts": 21
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 30.49,
+          "avg": 35.48,
+          "high": 44.61,
+          "growth_pct": 24.94,
+          "num_analysts": 20
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 6.57배(Forward 2.86배)로 과거 평균(22.6배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 6.57,
+      "forward_pe": 2.86,
+      "historical_avg_pe": 22.6,
+      "history": [
+        {
+          "period": "FY 2025",
+          "pe": null,
+          "forward_pe": 14.42
+        },
+        {
+          "period": "FY 2026",
+          "pe": 22.6,
+          "forward_pe": 9.91
+        },
+        {
+          "period": "Current",
+          "pe": 6.59,
+          "forward_pe": 3.35
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.05로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.05,
+      "dividend_yield_pct": 0.0,
+      "dividend_ttm_raw": "-",
+      "history": [
+        {
+          "period": "FY 2026",
+          "peg": 0.03,
+          "dividend_yield": null
+        },
+        {
+          "period": "Current",
+          "peg": 0.08,
+          "dividend_yield": null
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $236.00 (현재가 대비 +130.3%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 85.0,
+        "average": 236.0,
+        "median": 243.75,
+        "high": 375.0,
+        "upside_pct": 130.33,
+        "num_analysts": 24
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 382.5,
+        "assumptions": {
+          "fcf_ttm_usd_b": 11.24,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": 273.32
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.01,
+        "current_ratio": 2.58,
+        "fcf_margin_pct": 38.8
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($912.32) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($102.46) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 6.57,
+      "current_price": 102.46,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 100.11,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 912.32,
+        "upside_pct": 790.42,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 220.51
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 24.94
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 58.73,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 912.32,
+        "upside_pct": 790.42,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 141.17% (기간 평균 38.62%), 부채비율 0.01로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 141.17,
+      "avg_roe_pct": 38.62,
+      "std_roe_pct": 65.53,
+      "debt_to_equity": 0.01,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2023",
+          "roe": -17.55,
+          "debt_to_equity": 0.09
+        },
+        {
+          "period": "FY 2024",
+          "roe": -5.97,
+          "debt_to_equity": 0.09
+        },
+        {
+          "period": "FY 2025",
+          "roe": -16.17,
+          "debt_to_equity": 0.22
+        },
+        {
+          "period": "FY 2026",
+          "roe": 91.64,
+          "debt_to_equity": 0.01
+        },
+        {
+          "period": "Current",
+          "roe": 141.17,
+          "debt_to_equity": 0.01
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 162.71% (기간 평균 45.01%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 162.71,
+      "avg_roic_pct": 45.01,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": 12.0
+        },
+        {
+          "period": "FY 2023",
+          "roic": -10.05
+        },
+        {
+          "period": "FY 2024",
+          "roic": -3.71
+        },
+        {
+          "period": "FY 2025",
+          "roic": 4.71
+        },
+        {
+          "period": "FY 2026",
+          "roic": 104.4
+        },
+        {
+          "period": "Current",
+          "roic": 162.71
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/sndk/",
+      "financials": "https://stockanalysis.com/stocks/sndk/financials/",
+      "ratios": "https://stockanalysis.com/stocks/sndk/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/sndk/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=SNDK",
+    "yahoo_finance": "https://finance.yahoo.com/quote/SNDK/"
+  },
+  "name_ko": "샌디스크",
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "Sandisk Corporation (SNDK) — Technology / Computer Hardware",
+    "business_overview": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home ",
+    "recent_issues": [
+      {
+        "title": "SanDisk Corporation(SNDK) 실적 발표일 & 보고서 및 실적 뉴스 - TradingKey",
+        "detail": "출처: TradingKey (Thu, 29 Oct 2026)"
+      },
+      {
+        "title": "샌디스크(SNDK), 잘 나가더니 이중악재에 '휘청'...중국발 물량 폭탄에 '비명' - 코인리더스",
+        "detail": "출처: 코인리더스 (Fri, 17 Jul 2026)"
+      },
+      {
+        "title": "SanDisk Corporation (SNDK) 주식 움직였습니다 상승 3.25%에 10월7일: 어떤 신호인가요? - TradingKey",
+        "detail": "출처: TradingKey (Wed, 07 Oct 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 39.8%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 84.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 39.8%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 84.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 162.71% (기간 평균 45.01%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-19",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/sndk-20261119.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-18",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026074848/sndk-20261117.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-10-30",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-29",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndk-20261029.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-16",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026062267/sndk-20260910.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-11",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2023554/000119312526389293/d138343d8k.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+        "publisher": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "SanDisk Corp. (SNDK) is One of the 10 Stocks That Will Make You Rich in 2027",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-corp-sndk-one-10-005455099.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Is Sandisk Stock a Buy Right Now?",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Sandisk Sees Robust AI Demand as Hyperscaler Deals Support 80% Gross Margins",
+        "publisher": "MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/event-sandisk-sees-robust-ai-demand-as-hyperscaler-deals-support-80-gross-margins-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "SanDisk Corp. (SNDK) is One of the 10 Stocks That Will Make You Rich in 2027 - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3htcTBrUTZmTzlUdlZFRndUczZqdi05YVg3UmdFSjhsUHhpYkFZTEJFWHB5dkRITmxPdVdDSFdsbVBiVHlNblExSjZ1YVljMTZzT2lPR2xaT2YwRk14bnJSSXRJSy1qOEpJc0tWV3pYdjdmbWRmSENZWlZObzlkTW11ZEVkSGl4TXN4Sm5PNmJCc1E?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200 - 24/7 Wall St.",
+        "publisher": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeE5hSUFnSE8tVjNLcUJoRHZ5NVc0OTFzdGZmNTZHcUs1TTFzMEhweVNMN1pGQmFRdWt4Uk5YTGVkNXdxUTgtZk8xMUllQ2paUm1Uc2ZFb1p6a0hkQXlNeDZGMzlXQ2l1TkRUa1VlWllQTGFFOHM2U1VVSXh0Mm92SmczRTZOaFhlSjJZU1BzcVozWEZFd3QyRVBIclN2a2d3ZmxBNkI3MVJzN3ZPaElhLUk5SUNVQkpX?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "SanDisk Corporation(SNDK) 실적 발표일 & 보고서 및 실적 뉴스 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VcEdTSDhkMVBtWDZnaUp6TVFWYmN3ZFM5MktPZ1BEdndyN2dscDlLNEVJcVZLa3BHcFQ3ak1ESUcxaDliVldTangyN3E2QUdJMEEwbGlKWl9fc1hsVEJ4LWxyLVRjR0VVdFE?oc=5",
+        "date": "Thu, 29 Oct 2026"
+      },
+      {
+        "title": "샌디스크(SNDK), 잘 나가더니 이중악재에 '휘청'...중국발 물량 폭탄에 '비명' - 코인리더스",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yOVJMNHNzdXFvaGZYam02aWpYLUdpVW8zOG5vUDJqSmZ6TUdhUm1Ga2JnSktFV0pQUkFieWpHWk9TY09SOTNXaU53?oc=5",
+        "date": "Fri, 17 Jul 2026"
+      },
+      {
+        "title": "SanDisk Corporation (SNDK) 주식 움직였습니다 상승 3.25%에 10월7일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXE1ODBkNlNvZnA1MHp3aU43TThFZjh2b1ZldWxoQi1RUUNKN2V6RnJ2amxIZVQ0S2hUUkZWMGhMdFk4V1plMm5NYnY2XzQ0UlpXdFF3a1RzRHNwM3Z3ODhab210eVZidmpOdDNiM21LUmZ3OXZlQnJaWXlLSm1NdnRYRVhOVC1zYnFHQ000dw?oc=5",
+        "date": "Wed, 07 Oct 2026"
+      },
+      {
+        "title": "샌디스크(SNDK), 하루 만에 랠리 '급브레이크'...왜? - 코인리더스",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pRm1ES0VsMmtGMTJ5NF9iQzBwSF9aSjZzUEhZWm9yRlJTbG9fSlQ4TF9kWFJTS1RxeVB0XzNoX2Y4d2RrTnNKS25n?oc=5",
+        "date": "Thu, 23 Jul 2026"
+      },
+      {
+        "title": "SanDisk Corporation (SNDK) 주식 시작했습니다 상승 5.05%에 10월28일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaXBzUVBoeUd2WTFqRE8wM0cwdGVEcXYwWS1sYlZSc2ZQdVkyRllGMk81dGFCWEpZemoyWDZsc3I4MWRSRERDZy10WThGQkNnT2lPZlBITmFzUkF3V0ExeFQ0X2ltOEt6b0J3LUstM1pmcjd2OFVpcTV1dUhpLWZCS0xTSGdZb1BSYVRBbVpzRQ?oc=5",
+        "date": "Wed, 28 Oct 2026"
+      },
+      {
+        "title": "SanDisk Corporation (SNDK) 주식 움직였습니다 상승 3.17%에 10월27일: 변동을 뒷받침하는 사실 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGFaZ2E0U2FIQ0tLaVNCY0s0QkdEbEtRakcycHg4TnVtcDVtTzhpNVZYVktUSTFjeGk0NUU4cncxT1RzSGdZdk44YmRfRmlYbUpJdk9mMGE2TDBoVDNfaERNRTF4SVhFakNGdnRrc3dHNk9FSzdmWTY1LS1IdzRTZUdqd2VHUHlQQndRMFRTVQ?oc=5",
+        "date": "Tue, 27 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 08:26 UTC",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}

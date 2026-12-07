@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 08:25 UTC",
+  "updated_at": "2026-12-07 08:26 UTC",
   "reports": [
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "name_ko": "샌디스크",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "currency": "USD",
+      "current_price": 102.46,
+      "market_cap_usd_b": 116.63,
+      "generated_at": "2026-12-07 08:26 UTC",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 6.57,
+      "forward_pe": 2.86,
+      "peg": 0.05,
+      "roe_pct": 141.17,
+      "roic_pct": 162.71,
+      "target_price": 236.0,
+      "target_upside_pct": 130.33,
+      "graham_price": 912.32,
+      "one_liner": "Sandisk Corporation (SNDK) — Technology / Computer Hardware",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "BE",
       "name": "Bloom Energy Corporation",
