@@ -18,6 +18,9 @@ from urllib.parse import urlparse
 
 import requests
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fetch_qual import _call_gemini_json
+
 
 def _valid_http_url(url: Any) -> bool:
     if not isinstance(url, str) or not url.strip():
@@ -73,33 +76,6 @@ def run_rule_checks(report: dict[str, Any]) -> list[dict[str, str]]:
     return issues
 
 
-def _discover_gemini_flash_model(api_key: str) -> str | None:
-    try:
-        r = requests.get(
-            "https://generativelanguage.googleapis.com/v1beta/models",
-            headers={"x-goog-api-key": api_key},
-            timeout=15,
-        )
-        if r.status_code != 200:
-            return None
-        candidates = []
-        for m in r.json().get("models", []):
-            name = str(m.get("name") or "")
-            methods = m.get("supportedGenerationMethods") or []
-            if "generateContent" not in methods:
-                continue
-            short = name.replace("models/", "")
-            low = short.lower()
-            if "flash" in low and "tts" not in low and "image" not in low and "audio" not in low and "thinking" not in low:
-                candidates.append(short)
-        for pref in ("gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"):
-            if pref in candidates:
-                return pref
-        return sorted(candidates, reverse=True)[0] if candidates else None
-    except Exception:
-        return None
-
-
 def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]]) -> dict[str, Any] | None:
     """Ask Gemini API to audit factual consistency, source backing, and anomalies before deployment."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
@@ -107,7 +83,6 @@ def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]])
         return None
 
     model = os.getenv("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     prof = report.get("profile") or {}
     steps = report.get("steps") or {}
@@ -179,45 +154,19 @@ def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]])
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
     }
-    try:
-        r = requests.post(
-            url,
-            headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-            json=payload,
-            timeout=45,
-        )
-        if r.status_code == 404:
-            fallback_model = _discover_gemini_flash_model(api_key)
-            if fallback_model and fallback_model != model:
-                print(f"[info] Review model '{model}' returned 404; retrying with auto-discovered '{fallback_model}'")
-                model = fallback_model
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-                r = requests.post(
-                    url,
-                    headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-                    json=payload,
-                    timeout=45,
-                )
-        if r.status_code != 200:
-            print(f"[warn] Gemini review returned HTTP {r.status_code} (model={model})")
-            return None
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-        if text.startswith("```"):
-            text = text.strip("`").lstrip("json").strip()
-        parsed = json.loads(text)
-        st = str(parsed.get("status") or "warn").lower()
-        if st not in ("pass", "warn", "fail"):
-            st = "warn"
-        return {
-            "status": st,
-            "reviewer": f"Gemini API ({model}) + Rule Engine",
-            "summary": str(parsed.get("summary") or "").strip(),
-            "source_verification": str(parsed.get("source_verification") or "").strip(),
-            "issues": parsed.get("issues") if isinstance(parsed.get("issues"), list) else [],
-        }
-    except Exception as exc:
-        print(f"[warn] Gemini review failed: {type(exc).__name__}")
+    parsed, used_model = _call_gemini_json(api_key, model, payload, "Gemini review")
+    if not parsed:
         return None
+    st = str(parsed.get("status") or "warn").lower()
+    if st not in ("pass", "warn", "fail"):
+        st = "warn"
+    return {
+        "status": st,
+        "reviewer": f"Gemini API ({used_model}) + Rule Engine",
+        "summary": str(parsed.get("summary") or "").strip(),
+        "source_verification": str(parsed.get("source_verification") or "").strip(),
+        "issues": parsed.get("issues") if isinstance(parsed.get("issues"), list) else [],
+    }
 
 
 def review_report(report: dict[str, Any]) -> dict[str, Any]:

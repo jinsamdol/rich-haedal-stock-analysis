@@ -90,8 +90,8 @@ def fetch_google_news_rss(query: str, lang: str = "en", max_items: int = 6) -> l
         return []
 
 
-def _discover_gemini_flash_model(api_key: str) -> str | None:
-    """Auto-discover an available Gemini Flash model supporting generateContent."""
+def _discover_gemini_flash_models(api_key: str) -> list[str]:
+    """Auto-discover available Gemini Flash / Flash-Lite models supporting generateContent."""
     try:
         r = requests.get(
             "https://generativelanguage.googleapis.com/v1beta/models",
@@ -99,7 +99,7 @@ def _discover_gemini_flash_model(api_key: str) -> str | None:
             timeout=15,
         )
         if r.status_code != 200:
-            return None
+            return []
         candidates = []
         for m in r.json().get("models", []):
             name = str(m.get("name") or "")
@@ -110,13 +110,65 @@ def _discover_gemini_flash_model(api_key: str) -> str | None:
             low = short.lower()
             if "flash" in low and "tts" not in low and "image" not in low and "audio" not in low and "thinking" not in low:
                 candidates.append(short)
-        # Prefer stable flash-latest or highest versioned flash
-        for pref in ("gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"):
-            if pref in candidates:
-                return pref
-        return sorted(candidates, reverse=True)[0] if candidates else None
+        ordered = []
+        for pref in ("gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash"):
+            if pref in candidates and pref not in ordered:
+                ordered.append(pref)
+        for c in sorted(candidates, reverse=True):
+            if c not in ordered:
+                ordered.append(c)
+        return ordered
     except Exception:
-        return None
+        return []
+
+
+def _call_gemini_json(api_key: str, primary_model: str, payload: dict[str, Any], label: str) -> tuple[dict[str, Any] | None, str]:
+    """Call Gemini API with automatic retry and Flash/Flash-Lite model fallback on 404/429/503/timeout."""
+    import time
+
+    tried: list[str] = []
+    queue: list[str] = [primary_model]
+    if primary_model != "gemini-flash-lite-latest":
+        queue.append("gemini-flash-lite-latest")
+    discovered_loaded = False
+
+    while queue and len(tried) < 4:
+        model = queue.pop(0)
+        if model in tried:
+            continue
+        tried.append(model)
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            r = requests.post(
+                url,
+                headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                json=payload,
+                timeout=60,
+            )
+            if r.status_code == 200:
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+                if text.startswith("```"):
+                    text = text.strip("`").lstrip("json").strip()
+                return json.loads(text), model
+            print(f"[warn] {label} returned HTTP {r.status_code} (model={model})")
+            if r.status_code in (404, 429, 500, 503):
+                if not discovered_loaded:
+                    discovered_loaded = True
+                    for alt in _discover_gemini_flash_models(api_key):
+                        if alt not in tried and alt not in queue:
+                            queue.append(alt)
+                time.sleep(2)
+                continue
+            return None, model
+        except Exception as exc:
+            print(f"[warn] {label} failed ({type(exc).__name__}, model={model})")
+            if not discovered_loaded:
+                discovered_loaded = True
+                for alt in _discover_gemini_flash_models(api_key):
+                    if alt not in tried and alt not in queue:
+                        queue.append(alt)
+            time.sleep(2)
+    return None, primary_model
 
 
 def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_en: list[dict], news_ko: list[dict]) -> dict[str, Any] | None:
@@ -126,7 +178,6 @@ def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_
         return None
 
     model = os.getenv("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     profile = quant["profile"]
     steps = quant["steps"]
@@ -198,37 +249,11 @@ def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_
             "responseMimeType": "application/json",
         },
     }
-    try:
-        r = requests.post(
-            url,
-            headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-            json=payload,
-            timeout=45,
-        )
-        if r.status_code == 404:
-            fallback_model = _discover_gemini_flash_model(api_key)
-            if fallback_model and fallback_model != model:
-                print(f"[info] Model '{model}' returned 404; retrying with auto-discovered '{fallback_model}'")
-                model = fallback_model
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-                r = requests.post(
-                    url,
-                    headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-                    json=payload,
-                    timeout=45,
-                )
-        if r.status_code != 200:
-            print(f"[warn] Gemini API returned HTTP {r.status_code} (model={model})")
-            return None
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-        if text.startswith("```"):
-            text = text.strip("`").lstrip("json").strip()
-        parsed = json.loads(text)
-        parsed["generated_by"] = f"Gemini API ({model})"
+    parsed, used_model = _call_gemini_json(api_key, model, payload, "Gemini API")
+    if parsed:
+        parsed["generated_by"] = f"Gemini API ({used_model})"
         return parsed
-    except Exception as exc:
-        print(f"[warn] Gemini synthesis failed: {type(exc).__name__}")
-        return None
+    return None
 
 
 def build_qual_report(quant: dict[str, Any], override_qual: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -256,15 +281,21 @@ def build_qual_report(quant: dict[str, Any], override_qual: dict[str, Any] | Non
         if ai_qual:
             qual = ai_qual
         else:
+            has_key = bool(os.getenv("GEMINI_API_KEY", "").strip())
             qual = {
-                "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+                "generated_by": "자동 수집 모드 (Gemini API 일시 혼잡/타임아웃 — 재분석 시 자동 재시도)" if has_key else "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
                 "one_liner": f"{name} ({tk}) — {quant['profile']['sector']} / {quant['profile']['industry']}",
                 "business_overview": quant["profile"]["summary_en"][:500] or "기업 개요 원문은 아래 공식 홈페이지 및 SEC 공시를 참고해 주세요.",
                 "recent_issues": [
                     {"title": n["title"], "detail": f"출처: {n['publisher']} ({n['date']})"} for n in (news_ko[:3] or dedup_en[:3])
                 ],
                 "key_risks": [
-                    {"title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요", "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."}
+                    {
+                        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+                        "detail": "Gemini API가 일시적으로 혼잡하여 원문 링크만 수집되었습니다. 잠시 후 '재분석' 버튼을 누르면 한국어 리스크 분석이 자동 생성됩니다."
+                        if has_key
+                        else "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다.",
+                    }
                 ],
                 "growth_drivers": [
                     {"title": "향후 실적 컨센서스 및 IR 자료 참고", "detail": quant["steps"]["step3_analyst_estimates"]["summary"]}
@@ -272,7 +303,9 @@ def build_qual_report(quant: dict[str, Any], override_qual: dict[str, Any] | Non
                 "multiple_expansion": {
                     "verdict": "중립 (실적 검증 필요)",
                     "score": "보통",
-                    "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+                    "summary": "Gemini API 일시 혼잡으로 원문 기반 기본 요약만 표시되었습니다. 잠시 후 재분석하시면 시장 기대감·멀티플 확장 매력도 분석이 자동 생성됩니다."
+                    if has_key
+                    else "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
                     "catalysts": [quant["steps"]["step2_analyst_ratings"]["summary"], quant["steps"]["step3_analyst_estimates"]["summary"]],
                     "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성",
                 },
