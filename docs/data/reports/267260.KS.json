@@ -1,0 +1,553 @@
+{
+  "ticker": "267260.KS",
+  "generated_at": "2026-12-07 14:52 UTC",
+  "profile": {
+    "short_name": "HD HYUNDAI ELECTRIC",
+    "long_name": "HD Hyundai Electric Co., Ltd.",
+    "exchange": "KSC",
+    "sector": "Industrials",
+    "industry": "Electrical Equipment & Parts",
+    "website": "https://www.hd-hyundaielectric.com",
+    "currency": "KRW",
+    "current_price": 556000.0,
+    "market_cap_usd_b": 20011.94,
+    "week52_high": 1430000.0,
+    "week52_low": 346000.0,
+    "beta": 1.38,
+    "summary_en": "HD Hyundai Electric Co., Ltd. manufactures and sells electrical equipment in South Korea, North America, rest of Asia, the Middle East, Europe, and internationally. The company offers power and distribution transformers, gas insulated and MV/LV switchgears, high-voltage and low-voltage motors, generator, and MV/LV circuit breakers. It also provides marine solutions, such as marine switchgears, distribution transformers, and rotating machines; battery energy storage system; greentric products comprising SF6-Free GIS, natural ester/synthetic oil-immersed power transformer, engine mounted generators, permanent magnet shaft generators, IE4LV motors, and dry air eco switchgears under the GREENTRIC brand. In addition, the company operates industrial IoT-based application platform; and provides energy solution, and assets management solution. The company was formerly known as Hyundai Electric & Energy Systems Co., Ltd. and changed its name to HD Hyundai Electric Co., Ltd. in March 2023. HD Hyundai Electric Co., Ltd. was founded in 1977 and is headquartered in Seongnam-si, South Korea."
+  },
+  "scorecard": {
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 22.59%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 22.59,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 1805992.0,
+          "revenue_growth_pct": -0.3,
+          "net_income_usd_m": -33687.0,
+          "eps": -935.93
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 2104499.0,
+          "revenue_growth_pct": 16.53,
+          "net_income_usd_m": 162486.0,
+          "eps": 4514.42
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 2702799.0,
+          "revenue_growth_pct": 28.43,
+          "net_income_usd_m": 259153.0,
+          "eps": 7200.15
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 3322349.0,
+          "revenue_growth_pct": 22.92,
+          "net_income_usd_m": 501567.0,
+          "eps": 13935.24
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 4079498.0,
+          "revenue_growth_pct": 22.79,
+          "net_income_usd_m": 732605.0,
+          "eps": 20354.28
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 4521355.0,
+          "revenue_growth_pct": 21.15,
+          "net_income_usd_m": 842973.0,
+          "eps": 23420.67
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 87.5%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 87.5,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 11,
+          "buy": 9,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 21
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 11,
+          "buy": 9,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 22
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 11,
+          "buy": 9,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 22
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 13,
+          "buy": 9,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 24
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 14,
+          "buy": 7,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 24
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 14,
+          "buy": 7,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 24
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다.",
+      "eps_spread_pct": 26.5,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 4523000.0,
+          "avg_usd_m": 4633244.58,
+          "high_usd_m": 4827957.81,
+          "growth_pct": 13.57,
+          "num_analysts": 23
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 5244000.0,
+          "avg_usd_m": 5531357.93,
+          "high_usd_m": 5990000.0,
+          "growth_pct": 19.38,
+          "num_analysts": 24
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 22654.31,
+          "avg": 24235.54,
+          "high": 25974.03,
+          "growth_pct": 19.07,
+          "num_analysts": 21
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 28468.0,
+          "avg": 31716.5,
+          "high": 36879.0,
+          "growth_pct": 30.87,
+          "num_analysts": 24
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 23.74배(Forward 17.53배)로 성장주 기준 과도하지 않은 멀티플입니다.",
+      "current_pe": 23.74,
+      "forward_pe": 17.53,
+      "historical_avg_pe": 21.57,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": null,
+          "forward_pe": 10.39
+        },
+        {
+          "period": "FY 2022",
+          "pe": 9.41,
+          "forward_pe": 10.67
+        },
+        {
+          "period": "FY 2023",
+          "pe": 11.42,
+          "forward_pe": 12.25
+        },
+        {
+          "period": "FY 2024",
+          "pe": 27.41,
+          "forward_pe": 21.47
+        },
+        {
+          "period": "FY 2025",
+          "pe": 38.03,
+          "forward_pe": 28.66
+        },
+        {
+          "period": "Current",
+          "pe": 23.74,
+          "forward_pe": 18.54
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.77로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.77,
+      "dividend_yield_pct": 0.94,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 1.88,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2022",
+          "peg": 1.88,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2023",
+          "peg": 1.88,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2024",
+          "peg": 0.42,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 0.92,
+          "dividend_yield": 0.92
+        },
+        {
+          "period": "Current",
+          "peg": 0.77,
+          "dividend_yield": 0.94
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩810,599 (현재가 대비 +45.8%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 510000.0,
+        "average": 810599.0,
+        "median": 790000.0,
+        "high": 1300000.0,
+        "upside_pct": 45.79,
+        "num_analysts": 24
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 300601.36,
+        "assumptions": {
+          "fcf_ttm_usd_b": 333.01,
+          "growth_rate_used_pct": 19.1,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 19.1% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -45.94
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.08,
+        "current_ratio": 1.29,
+        "fcf_margin_pct": 7.4
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가(₩1,362,130)가 현재 주가(₩556,000) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 23.74,
+      "current_price": 556000.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 24.83,
+        "growth_used_pct": 24.83,
+        "capped": false,
+        "fair_per": 58.16,
+        "fair_price": 1362129.74,
+        "upside_pct": 144.99,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 19.07
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 30.87
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 41.21% (기간 평균 27.62%), 부채비율 0.08로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 41.21,
+      "avg_roe_pct": 27.62,
+      "std_roe_pct": 16.34,
+      "debt_to_equity": 0.08,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": -5.08,
+          "debt_to_equity": 0.86
+        },
+        {
+          "period": "FY 2022",
+          "roe": 21.93,
+          "debt_to_equity": 0.72
+        },
+        {
+          "period": "FY 2023",
+          "roe": 27.48,
+          "debt_to_equity": 0.7
+        },
+        {
+          "period": "FY 2024",
+          "roe": 38.87,
+          "debt_to_equity": 0.23
+        },
+        {
+          "period": "FY 2025",
+          "roe": 41.34,
+          "debt_to_equity": 0.13
+        },
+        {
+          "period": "Current",
+          "roe": 41.21,
+          "debt_to_equity": 0.08
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 61.11% (기간 평균 31.42%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 61.11,
+      "avg_roic_pct": 31.42,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 1.14
+        },
+        {
+          "period": "FY 2022",
+          "roic": 12.91
+        },
+        {
+          "period": "FY 2023",
+          "roic": 18.42
+        },
+        {
+          "period": "FY 2024",
+          "roic": 35.91
+        },
+        {
+          "period": "FY 2025",
+          "roic": 59.04
+        },
+        {
+          "period": "Current",
+          "roic": 61.11
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/267260/",
+      "financials": "https://stockanalysis.com/quote/krx/267260/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/267260/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/267260/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/267260.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/267260.KS/"
+  },
+  "name_ko": "HD현대일렉트릭",
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "HD HYUNDAI ELECTRIC (267260.KS) — Industrials / Electrical Equipment & Parts",
+    "business_overview": "HD Hyundai Electric Co., Ltd. manufactures and sells electrical equipment in South Korea, North America, rest of Asia, the Middle East, Europe, and internationally. The company offers power and distribution transformers, gas insulated and MV/LV switchgears, high-voltage and low-voltage motors, generator, and MV/LV circuit breakers. It also provides marine solutions, such as marine switchgears, distribution transformers, and rotating machines; battery energy storage system; greentric products com",
+    "recent_issues": [
+      {
+        "title": "키움증권 \"HD현대일렉트릭 변압기 증설효과 내년 하반기 본격화, 2028년까지 실적 급증 전망\" - 비즈니스포스트",
+        "detail": "출처: 비즈니스포스트 (Thu, 03 Dec 2026)"
+      },
+      {
+        "title": "[모닝리포트] 2026년 12월 3일: 하이브, 에스엠, JYP Ent., HD현대일렉트릭, LS ELECTRIC, 엘앤에프, 포스코퓨처엠, 에코프로비엠, 효성중공업, 크래프톤 - 네이버 프리미엄콘텐츠",
+        "detail": "출처: 네이버 프리미엄콘텐츠 (Wed, 02 Dec 2026)"
+      },
+      {
+        "title": "美서 수주 쏟아지는데 주가는 반토막…HD현대일렉트릭, 회복 가능성은? - 한국경제",
+        "detail": "출처: 한국경제 (Fri, 02 Oct 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 87.5%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다."
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 87.5%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 61.11% (기간 평균 31.42%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "HD Hyundai Electric Co., Ltd. (267260.KS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BR1pYRnhONnhneFlLRUlZQnlNVTU4eFhtckNfaFJTNy1JWldOTXFQOGdSM2NfZl81VlNjczh3bjBCQWNLVTdRU3dnMHJPbDlhbjhjdFdNWXg?oc=5",
+        "date": "Wed, 22 Apr 2020"
+      },
+      {
+        "title": "HD Hyundai Electric Co., Ltd. (267260.KS) stock price, news, quote and history - Yahoo Finance UK",
+        "publisher": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85UWNOamNlNXhJajR1SEZiTGJXY1lsQ1ZOTFhCTURqcWl1SWY4RktZaDZuanJrYmhUT1ZNbXdUd3h0NC1tb3BaM09ESzRBckxtTWYtOTZzeGo?oc=5",
+        "date": "Thu, 26 Dec 2019"
+      },
+      {
+        "title": "HD Hyundai Targets North American Clean Energy Market with 24.4% High-Efficiency Solar Modules - BigGo Finance",
+        "publisher": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11LVZEN2RrRTUtNXliM2ZkTk96b09OX21XVHIwLVFvalcwY2ZrTlNJUTctOGNxMG5hcl9jeTVKRk9YMEFQY25GUmtveDhXWDFHZ1A0djJrYVg5WEN4SE9zRm9wSDFLcGtkVWVab0ZVREtTQTZEQ0E?oc=5",
+        "date": "Mon, 16 Nov 2026"
+      },
+      {
+        "title": "HD Hyundai Electric Co., Ltd. (267260.KS) valuation measures and financial statistics - Yahoo Finance Australia",
+        "publisher": "Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54aGt4VWxUaHVkTU4tWm9YUG5VZE85dlZIYkRyc2ZMNDFyZUctaE1YaHpldS1pRlJBb3hjdXNxN1Z3Q2NxMFdGWTVlWldrbm83R0tHSFRpWC1zc1dFOV8xNVFkUjFqUTJoODZxeA?oc=5",
+        "date": "Tue, 19 Jun 2018"
+      },
+      {
+        "title": "Price performance - Yahoo Finance Singapore",
+        "publisher": "Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05VlpFSUl0Y3NxYVE0RjI0UEV6d3QtZ1V5M0RRY05mLWM2QVoxc0RkTVhQamwxYUtOLXZnSEtlNURScEVqUnJaaWV3a3NiQzdkblpOZktZREhQNHc?oc=5",
+        "date": "Sun, 23 Nov 2025"
+      },
+      {
+        "title": "HD Construction Equipment Co., Ltd. (267270.KS) stock price, news, quote and history - Yahoo Finance UK",
+        "publisher": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04aDNhNHQ1aXhhV2ROX2tla0JSbnhQNHNyZUFUSmE4ckxGMXMzcDBodENicjlCdHVCVWVsY1h5VXl6YmgtbjE0UXAwQnljZUkzbzhxZ1VTa3A?oc=5",
+        "date": "Mon, 04 Jun 2018"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "키움증권 \"HD현대일렉트릭 변압기 증설효과 내년 하반기 본격화, 2028년까지 실적 급증 전망\" - 비즈니스포스트",
+        "publisher": "비즈니스포스트",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80SnVEUnNBUFNTVm1QcG5EQTVwX1FSbXRPMzFLVThGLWpVZWt5Wl9SV0FiYUk5bUZfR0tfWUw3dkVUNkk5RlN3WFJCUUp1aUtmMFo5N0RkNkhOWFRkUnRNbWhkS04zY3pHRkg4eVcxMzJYQWM?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "[모닝리포트] 2026년 12월 3일: 하이브, 에스엠, JYP Ent., HD현대일렉트릭, LS ELECTRIC, 엘앤에프, 포스코퓨처엠, 에코프로비엠, 효성중공업, 크래프톤 - 네이버 프리미엄콘텐츠",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yTkpqcFoxZkQ2NVpERkVaV2IwYTVvMm51U01BRnpiTVVUMW9kc2VIckw2Z2o4SU5TVXNHLVdhRjNiRi1YaVJhSGQyeWs0NUxCM1dEYkVVamlyQlByMXpMNHRMSTEyTGlRdkVtSUxUR1hBTUtqNWFSOA?oc=5",
+        "date": "Wed, 02 Dec 2026"
+      },
+      {
+        "title": "美서 수주 쏟아지는데 주가는 반토막…HD현대일렉트릭, 회복 가능성은? - 한국경제",
+        "publisher": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jNUdQRjZ3eXNyWFduS1JlWmlxRkVBSzRwNWxYTGVfaDFoOWV4ZjQtNlZ3WlE3dVc3WmlwdEVMTU8tVmNLM3c4TFVuRWRJalRHUm5ucWFpd0VsZw?oc=5",
+        "date": "Fri, 02 Oct 2026"
+      },
+      {
+        "title": "[AI 전력호황①] 구조조정→성장축…HD현대일렉트릭의 반전 - 뷰어스",
+        "publisher": "뷰어스",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oSG9lM0lWaUlkZlJxdXp4dmE0R20tSU05UlBFRjBzNEVfaDhZWWNZOG8xMVdHNFhfU040QWhIT0J5TUtIanhORzFfN2lMUjdlSFJIZF9HaHE?oc=5",
+        "date": "Tue, 06 Oct 2026"
+      },
+      {
+        "title": "“목표주가 내릴게요, 87%만 오르는걸로”…HD현대일렉 그래도 사라는데 [오늘 나온 보고서] - 매일경제 마켓",
+        "publisher": "매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43bE1lZF9QaWdSODVnZlo0Yk1fYkpIdmNXS3ZZdENYRDh6Y3BYWGdiYS11Q0kzblQxbmZ4UERjbXYtVVlHazQydUNtY1pjWUYtVXc?oc=5",
+        "date": "Wed, 28 Oct 2026"
+      },
+      {
+        "title": "HD현대일렉트릭 3분기 영업이익 2,845억원…15.1% 증가 - 연합뉴스TV",
+        "publisher": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRU0xLOHlubzBaR3hqLWNjMDhBUUtIeFFGcGZyUUV0NmdkS1lsZmtZeGtjXzg1dXRpTUN6Ymw3WFRqVktqbHR0TzQwOXdwN0V6SmZLZGtDRV8wdWdiRFJ0T0l0Rm5pejQ?oc=5",
+        "date": "Tue, 27 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 14:52 UTC",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}

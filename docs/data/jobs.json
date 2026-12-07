@@ -2,6 +2,13 @@
   "updated_at": "2026-12-07 14:52 UTC",
   "jobs": [
     {
+      "ticker": "267260.KS",
+      "name": "HD현대일렉트릭",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-07 14:52 UTC"
+    },
+    {
       "ticker": "329180.KS",
       "name": "HD현대중공업",
       "status": "success",
