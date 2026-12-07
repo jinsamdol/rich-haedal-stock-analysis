@@ -63,9 +63,14 @@ function fmtPrice(v, currency = "USD") {
   return n < 0 ? `-$${abs}` : `$${abs}`;
 }
 
-function fmtBillions(usdMillions, digits = 1) {
-  if (!isFiniteNum(usdMillions)) return "N/A";
-  const n = Number(usdMillions) / 1000;
+function fmtBillions(millions, currency = "USD", digits = 1) {
+  if (!isFiniteNum(millions)) return "N/A";
+  if (String(currency || "USD").toUpperCase() === "KRW") {
+    const t = Number(millions) / 1e6;
+    const abs = Math.abs(t).toLocaleString("ko-KR", { maximumFractionDigits: digits });
+    return t < 0 ? `-${abs}조원` : `${abs}조원`;
+  }
+  const n = Number(millions) / 1000;
   const abs = Math.abs(n).toLocaleString("en-US", { maximumFractionDigits: digits });
   return n < 0 ? `-$${abs}B` : `$${abs}B`;
 }
@@ -507,10 +512,10 @@ function renderReportDetail(r) {
               ${
                 hasEstRows
                   ? `${revEst
-                      .map((e) => `<tr><td>매출 ${escHtml(e?.period || "")}</td><td>${fmtBillions(e?.low_usd_m)}</td><td><strong>${fmtBillions(e?.avg_usd_m)}</strong></td><td>${fmtBillions(e?.high_usd_m)}</td><td>${fmtSigned(e?.growth_pct)}</td></tr>`)
+                      .map((e) => `<tr><td>매출 ${escHtml(e?.period || "")}</td><td>${fmtBillions(e?.low_usd_m, p.currency)}</td><td><strong>${fmtBillions(e?.avg_usd_m, p.currency)}</strong></td><td>${fmtBillions(e?.high_usd_m, p.currency)}</td><td>${fmtSigned(e?.growth_pct)}</td></tr>`)
                       .join("")}
                      ${epsEst
-                      .map((e) => `<tr><td>EPS ${escHtml(e?.period || "")}</td><td>${fmtPrice(e?.low)}</td><td><strong>${fmtPrice(e?.avg)}</strong></td><td>${fmtPrice(e?.high)}</td><td>${fmtSigned(e?.growth_pct)}</td></tr>`)
+                      .map((e) => `<tr><td>EPS ${escHtml(e?.period || "")}</td><td>${fmtPrice(e?.low, p.currency)}</td><td><strong>${fmtPrice(e?.avg, p.currency)}</strong></td><td>${fmtPrice(e?.high, p.currency)}</td><td>${fmtSigned(e?.growth_pct)}</td></tr>`)
                       .join("")}`
                   : `<tr><td colspan="5" class="muted">애널리스트 추정 실적 데이터가 없습니다.</td></tr>`
               }
@@ -540,7 +545,7 @@ function renderReportDetail(r) {
         <div class="summary-callout ${statusMeta(s6.status).callout}">${escHtml(s6.summary || "-")}</div>
         <div class="chart-box"><canvas id="chartStep6"></canvas></div>
         <div class="formula-box">
-          <strong>자체 DCF 모델:</strong> ${dcf.available && isFiniteNum(dcf.fair_value) ? `적정주가 <code>${fmtPrice(dcf.fair_value)}</code> (${fmtSigned(dcf.upside_pct)})` : "산출 불가"}<br/>
+          <strong>자체 DCF 모델:</strong> ${dcf.available && isFiniteNum(dcf.fair_value) ? `적정주가 <code>${fmtPrice(dcf.fair_value, p.currency)}</code> (${fmtSigned(dcf.upside_pct)})` : "산출 불가"}<br/>
           <span class="muted small">${escHtml(dcf.note || "")}</span><br/>
           <strong>재무안정성 등급:</strong> <code>${escHtml(fh.grade || "N/A")}</code> (부채비율 D/E ${fmtNum(fh.debt_to_equity)} · 유동비율 ${fmtNum(fh.current_ratio)} · FCF 마진 ${fmtNum(fh.fcf_margin_pct, "%", 1)})
         </div>
@@ -556,8 +561,12 @@ function renderReportDetail(r) {
           <strong>방법① 애널리스트 향후 EPS 성장률 기하평균</strong><br/>
           ${
             m1.available && isFiniteNum(m1.fair_price)
-              ? `기대성장률 <code>${fmtNum(m1.growth_pct, "%", 2)}</code> → 적정 PER = 8.5 + 2 × ${fmtNum(m1.growth_pct, "", 2)} = <strong>${fmtNum(m1.fair_per, "배", 2)}</strong><br/>
-                 적정 주가 = (${fmtNum(m1.fair_per, "", 2)} / ${fmtNum(s7.pe_used, "", 2)}) × ${fmtPrice(s7.current_price)} = <code>${fmtPrice(m1.fair_price)}</code> (${fmtSigned(m1.upside_pct)})`
+              ? (() => {
+                  const gUsed = isFiniteNum(m1.growth_used_pct) ? m1.growth_used_pct : m1.growth_pct;
+                  const capTag = m1.capped ? ` <span class="muted small">(보수적 상한 ${fmtNum(gUsed, "%", 1)} 적용)</span>` : "";
+                  return `기대성장률 <code>${fmtNum(m1.growth_pct, "%", 2)}</code>${capTag} → 적정 PER = 8.5 + 2 × ${fmtNum(gUsed, "", 2)} = <strong>${fmtNum(m1.fair_per, "배", 2)}</strong><br/>
+                 적정 주가 = (${fmtNum(m1.fair_per, "", 2)} / ${fmtNum(s7.pe_used, "", 2)}) × ${fmtPrice(s7.current_price, p.currency)} = <code>${fmtPrice(m1.fair_price, p.currency)}</code> (${fmtSigned(m1.upside_pct)})`;
+                })()
               : `<span class="muted">양수 PER 또는 향후 EPS 성장률 데이터 부족으로 산출 불가</span>`
           }
         </div>
@@ -565,8 +574,12 @@ function renderReportDetail(r) {
           <strong>방법② Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)</strong><br/>
           ${
             m2.available && isFiniteNum(m2.fair_price)
-              ? `기대성장률 <code>${fmtNum(m2.growth_pct, "%", 2)}</code> → 적정 PER = 8.5 + 2 × ${fmtNum(m2.growth_pct, "", 2)} = <strong>${fmtNum(m2.fair_per, "배", 2)}</strong><br/>
-                 적정 주가 = (${fmtNum(m2.fair_per, "", 2)} / ${fmtNum(s7.pe_used, "", 2)}) × ${fmtPrice(s7.current_price)} = <code>${fmtPrice(m2.fair_price)}</code> (${fmtSigned(m2.upside_pct)})`
+              ? (() => {
+                  const gUsed = isFiniteNum(m2.growth_used_pct) ? m2.growth_used_pct : m2.growth_pct;
+                  const capTag = m2.capped ? ` <span class="muted small">(보수적 상한 ${fmtNum(gUsed, "%", 1)} 적용)</span>` : "";
+                  return `기대성장률 <code>${fmtNum(m2.growth_pct, "%", 2)}</code>${capTag} → 적정 PER = 8.5 + 2 × ${fmtNum(gUsed, "", 2)} = <strong>${fmtNum(m2.fair_per, "배", 2)}</strong><br/>
+                 적정 주가 = (${fmtNum(m2.fair_per, "", 2)} / ${fmtNum(s7.pe_used, "", 2)}) × ${fmtPrice(s7.current_price, p.currency)} = <code>${fmtPrice(m2.fair_price, p.currency)}</code> (${fmtSigned(m2.upside_pct)})`;
+                })()
               : `<span class="muted">Finviz 5년 EPS 성장률 미제공 (신규 상장 등)</span>`
           }
         </div>
@@ -705,6 +718,10 @@ function renderChart(canvasId, hasData, emptyMessage, configBuilder) {
 
 function drawDetailCharts(r) {
   const st = r.steps || {};
+  const isKrw = String(r.profile?.currency || "USD").toUpperCase() === "KRW";
+  const revDivisor = isKrw ? 1e6 : 1000;
+  const revUnit = isKrw ? "조원" : "$B";
+  const priceLabel = isKrw ? "주가 (₩)" : "주가 ($)";
   const commonOpts = { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: "bottom" } } };
 
   const inc = Array.isArray(st.step1_revenue?.history) ? st.step1_revenue.history : [];
@@ -718,8 +735,8 @@ function drawDetailCharts(r) {
         datasets: [
           {
             type: "bar",
-            label: "매출 ($B)",
-            data: inc.map((d) => (isFiniteNum(d?.revenue_usd_m) ? +(Number(d.revenue_usd_m) / 1000).toFixed(2) : null)),
+            label: `매출 (${revUnit})`,
+            data: inc.map((d) => (isFiniteNum(d?.revenue_usd_m) ? +(Number(d.revenue_usd_m) / revDivisor).toFixed(2) : null)),
             backgroundColor: "#3b82f6",
             yAxisID: "y",
           },
@@ -737,7 +754,7 @@ function drawDetailCharts(r) {
       options: {
         ...commonOpts,
         scales: {
-          y: { position: "left", title: { display: true, text: "$B" } },
+          y: { position: "left", title: { display: true, text: revUnit } },
           y1: { position: "right", grid: { drawOnChartArea: false }, title: { display: true, text: "%" } },
         },
       },
@@ -841,7 +858,7 @@ function drawDetailCharts(r) {
       type: "bar",
       data: {
         labels: fvEntries.map((e) => e.label),
-        datasets: [{ label: "주가 ($)", data: fvEntries.map((e) => Number(e.value)), backgroundColor: fvEntries.map((e) => e.color) }],
+        datasets: [{ label: priceLabel, data: fvEntries.map((e) => Number(e.value)), backgroundColor: fvEntries.map((e) => e.color) }],
       },
       options: { ...commonOpts, plugins: { legend: { display: false } } },
     })

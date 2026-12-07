@@ -1,6 +1,6 @@
 {
   "ticker": "AVGO",
-  "generated_at": "2026-12-06 18:35 UTC",
+  "generated_at": "2026-12-07 02:27 UTC",
   "profile": {
     "short_name": "Broadcom Inc.",
     "long_name": "Broadcom Inc.",
@@ -304,7 +304,7 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "월가 애널리스트 평균 목표주가 $519.17 (현재가 대비 +63.7%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $519.17 (현재가 대비 +63.7%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 398.47,
         "average": 519.17,
@@ -335,16 +335,18 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가($1077.89)가 현재 주가($317.18) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가($458.26) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($317.18) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
       "pe_used": 40.49,
       "current_price": 317.18,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 68.11,
-        "fair_per": 144.72,
-        "fair_price": 1133.67,
-        "upside_pct": 257.42,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 458.26,
+        "upside_pct": 44.48,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -360,9 +362,11 @@
       "method2_finviz_5y": {
         "available": true,
         "growth_pct": 64.55,
-        "fair_per": 137.6,
-        "fair_price": 1077.89,
-        "upside_pct": 239.84,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 458.26,
+        "upside_pct": 44.48,
         "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
       }
     },
@@ -453,6 +457,7 @@
     "finviz": "https://finviz.com/quote.ashx?t=AVGO",
     "yahoo_finance": "https://finance.yahoo.com/quote/AVGO/"
   },
+  "name_ko": "브로드컴",
   "qualitative": {
     "generated_by": "IR 공시 · 월가 증권사 리포트(GS/BofA/JPM/Citi) · 웹 리서치 종합",
     "one_liner": "맞춤형 AI 반도체(ASIC/XPU)와 초고속 네트워크 칩, 고마진 VMware 소프트웨어를 결합한 AI 인프라 핵심 수혜주",

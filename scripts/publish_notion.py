@@ -95,6 +95,19 @@ def publish_to_notion(report: dict[str, Any]) -> str | None:
     steps = report["steps"]
     qual = report["qualitative"]
 
+    cur = str(prof.get("currency") or "USD").upper()
+
+    def _pfmt(v: Any) -> str:
+        if v is None:
+            return "N/A"
+        return f"₩{round(float(v)):,}" if cur == "KRW" else f"${float(v):,.2f}"
+
+    mcap_b = prof.get("market_cap_usd_b")
+    mcap_str = (
+        f"{mcap_b / 1000:,.1f}조원" if (mcap_b is not None and cur == "KRW")
+        else (f"${mcap_b:,.1f}B" if mcap_b is not None else "N/A")
+    )
+
     gen_at = str(report.get("generated_at", ""))
     m_ym = re.match(r"^(\d{4})-(\d{2})", gen_at)
     ym_tag = f"[{m_ym.group(1)[2:]}.{m_ym.group(2)}] " if m_ym else ""
@@ -103,7 +116,7 @@ def publish_to_notion(report: dict[str, Any]) -> str | None:
     blocks: list[dict[str, Any]] = [
         _callout(
             f"{qual.get('one_liner', '')}\n"
-            f"현재가: ${prof['current_price']} | 시가총액: ${prof['market_cap_usd_b']}B | "
+            f"현재가: {_pfmt(prof.get('current_price'))} | 시가총액: {mcap_str} | "
             f"9단계 통과: {sc['pass']}충족 / {sc['warn']}유의 / {sc['fail']}불충족 ({report['generated_at']})",
             emoji="📊",
         ),
@@ -122,9 +135,11 @@ def publish_to_notion(report: dict[str, Any]) -> str | None:
             m1 = st["method1_geom_avg"]
             m2 = st["method2_finviz_5y"]
             if m1.get("available"):
-                blocks.append(_bullet(f"기대성장률 {m1['growth_pct']}% → 적정 PER {m1['fair_per']}배 → 적정 주가 ${m1['fair_price']} ({m1['upside_pct']:+.1f}%)", "방법① 기하평균"))
+                cap_s = f" (상한 {m1['growth_used_pct']}% 적용)" if m1.get("capped") else ""
+                blocks.append(_bullet(f"기대성장률 {m1['growth_pct']}%{cap_s} → 적정 PER {m1['fair_per']}배 → 적정 주가 {_pfmt(m1['fair_price'])} ({m1['upside_pct']:+.1f}%)", "방법① 기하평균"))
             if m2.get("available"):
-                blocks.append(_bullet(f"기대성장률 {m2['growth_pct']}% → 적정 PER {m2['fair_per']}배 → 적정 주가 ${m2['fair_price']} ({m2['upside_pct']:+.1f}%)", "방법② Finviz 5Y"))
+                cap_s = f" (상한 {m2['growth_used_pct']}% 적용)" if m2.get("capped") else ""
+                blocks.append(_bullet(f"기대성장률 {m2['growth_pct']}%{cap_s} → 적정 PER {m2['fair_per']}배 → 적정 주가 {_pfmt(m2['fair_price'])} ({m2['upside_pct']:+.1f}%)", "방법② Finviz 5Y"))
 
     blocks.append(_h2("정성 분석 (IR · 증권사 리포트 종합)"))
     blocks.append(_p(qual.get("business_overview", "")))

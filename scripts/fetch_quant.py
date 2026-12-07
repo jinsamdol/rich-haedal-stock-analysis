@@ -26,7 +26,7 @@ def parse_number(val: Any) -> float | None:
     s = str(val).strip()
     if not s or s in {"-", "—", "N/A", "n/a", "Pro", "Upgrade", "None", "nan"}:
         return None
-    s = s.replace(",", "").replace("$", "").replace("€", "").replace("£", "").replace("+", "").strip()
+    s = s.replace(",", "").replace("$", "").replace("€", "").replace("£", "").replace("₩", "").replace("¥", "").replace("+", "").strip()
     if s.endswith("%"):
         try:
             return float(s[:-1].strip())
@@ -51,6 +51,15 @@ def safe_round(val: float | None, digits: int = 2) -> float | None:
     if val is None or (isinstance(val, float) and (math.isnan(val) or math.isinf(val))):
         return None
     return round(float(val), digits)
+
+
+def _fmt_price(val: float | None, currency: str = "USD") -> str:
+    if val is None:
+        return "N/A"
+    cur = (currency or "USD").upper()
+    if cur == "KRW":
+        return f"-₩{round(abs(val)):,}" if val < 0 else f"₩{round(val):,}"
+    return f"-${abs(val):,.2f}" if val < 0 else f"${val:,.2f}"
 
 
 def _fetch_html(session: c_requests.Session, url: str) -> BeautifulSoup | None:
@@ -549,12 +558,13 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
     if len(growths) >= 3 and pos_years >= len(growths) - 1 and (rev_cagr or 0) >= 8:
         s1_status = "pass"
         s1_summary = f"최근 {len(annual_inc)}개년 연평균 매출 성장률(CAGR) {rev_cagr}%로 안정적인 성장 흐름을 유지하고 있습니다."
-    elif len(growths) >= 1 and pos_years >= max(1, len(growths) // 2):
+    elif len(growths) >= 1 and pos_years >= max(1, len(growths) // 2) and (rev_cagr is None or rev_cagr > 0):
         s1_status = "warn"
         s1_summary = f"매출 성장세는 확인되나(CAGR {rev_cagr if rev_cagr is not None else 'N/A'}%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다."
     else:
         s1_status = "fail"
-        s1_summary = "최근 매출 성장 흐름이 불안정하거나 충분한 연간 실적 데이터가 확보되지 않았습니다."
+        cagr_txt = f" (CAGR {rev_cagr}%)" if rev_cagr is not None else ""
+        s1_summary = f"최근 매출 성장 흐름이 감소 또는 불안정하거나{cagr_txt} 충분한 연간 실적 데이터가 확보되지 않았습니다."
 
     # ---------------- STEP 2: 애널리스트 매수/매도 의견 추이 ----------------
     ratings = sa["analyst_ratings_monthly"] or yfd["recs_fallback"]
@@ -649,10 +659,16 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
     pt_high = pt.get("high") or yfd["target_high"]
     pt_upside = safe_round(((pt_avg / current_price) - 1) * 100, 2) if (pt_avg and current_price) else pt.get("avg_upside_pct")
 
+    currency = yfd["currency"] or "USD"
     dcf_growth_input = fv["eps_next_5y_pct"] or (eps_est[0]["growth_pct"] if eps_est and eps_est[0].get("growth_pct") else None) or rev_cagr
+    dcf_shares = yfd["shares_outstanding"]
+    if yfd["market_cap"] and current_price and current_price > 0:
+        implied_shares = yfd["market_cap"] / current_price
+        if not dcf_shares or implied_shares > dcf_shares * 1.05:
+            dcf_shares = implied_shares
     dcf = compute_simple_dcf(
         fcf=yfd["free_cash_flow"],
-        shares=yfd["shares_outstanding"],
+        shares=dcf_shares,
         total_cash=yfd["total_cash"],
         total_debt=yfd["total_debt"],
         growth_pct=dcf_growth_input,
@@ -670,15 +686,16 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
     else:
         fin_health = "주의"
 
+    pt_avg_fmt = _fmt_price(pt_avg, currency)
     if pt_upside is not None and pt_upside >= 10:
         s6_status = "pass"
-        s6_summary = f"월가 애널리스트 평균 목표주가 ${pt_avg} (현재가 대비 {pt_upside:+.1f}%)로 상승 여력이 확인됩니다."
+        s6_summary = f"애널리스트 평균 목표주가 {pt_avg_fmt} (현재가 대비 {pt_upside:+.1f}%)로 상승 여력이 확인됩니다."
     elif pt_upside is not None and pt_upside >= -5:
         s6_status = "warn"
-        s6_summary = f"월가 평균 목표주가 ${pt_avg} (현재가 대비 {pt_upside:+.1f}%)로 적정가 부근에서 거래 중입니다."
+        s6_summary = f"애널리스트 평균 목표주가 {pt_avg_fmt} (현재가 대비 {pt_upside:+.1f}%)로 적정가 부근에서 거래 중입니다."
     else:
         s6_status = "fail" if pt_upside is not None else "neutral"
-        s6_summary = f"애널리스트 목표주가(${pt_avg})가 현재가보다 낮거나 목표가 데이터가 부족합니다."
+        s6_summary = f"애널리스트 목표주가({pt_avg_fmt})가 현재가보다 낮거나 목표가 데이터가 부족합니다."
 
     # ---------------- STEP 7: 벤저민 그레이엄 적정 주가 공식 ----------------
     # Method 1: Forward EPS growth geometric mean (StockAnalysis + yfinance)
@@ -706,16 +723,21 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
     pe_for_graham = trailing_pe if (trailing_pe and trailing_pe > 0) else (forward_pe if (forward_pe and forward_pe > 0) else None)
     pe_basis_label = "현재 PER(TTM)" if (trailing_pe and trailing_pe > 0) else ("Forward PER" if pe_for_graham else "N/A")
 
+    GRAHAM_MAX_GROWTH_PCT = 25.0
+
     def _calc_graham(g_pct: float | None) -> dict[str, Any]:
         if g_pct is None or pe_for_graham is None or current_price is None or g_pct <= 0:
-            return {"available": False, "growth_pct": g_pct, "fair_per": None, "fair_price": None, "upside_pct": None}
-        # Note: if growth is unusually high (>40%), also record a conservative capped (25%) reference
-        fair_per = safe_round(8.5 + 2.0 * g_pct, 2)
+            return {"available": False, "growth_pct": g_pct, "growth_used_pct": None, "capped": False, "fair_per": None, "fair_price": None, "upside_pct": None}
+        capped = g_pct > GRAHAM_MAX_GROWTH_PCT
+        g_used = GRAHAM_MAX_GROWTH_PCT if capped else g_pct
+        fair_per = safe_round(8.5 + 2.0 * g_used, 2)
         fair_price = safe_round((fair_per / pe_for_graham) * current_price, 2)
         upside = safe_round(((fair_price / current_price) - 1.0) * 100.0, 2)
         return {
             "available": True,
             "growth_pct": g_pct,
+            "growth_used_pct": safe_round(g_used, 2),
+            "capped": capped,
             "fair_per": fair_per,
             "fair_price": fair_price,
             "upside_pct": upside,
@@ -724,17 +746,21 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
     graham_m1 = _calc_graham(geom_growth)
     graham_m2 = _calc_graham(fv["eps_next_5y_pct"])
 
-    best_graham_price = graham_m2["fair_price"] or graham_m1["fair_price"]
+    best_graham = graham_m2 if graham_m2.get("fair_price") else graham_m1
+    best_graham_price = best_graham.get("fair_price")
+    cap_note = f" (장기 성장률 보수적 상한 {GRAHAM_MAX_GROWTH_PCT:.0f}% 적용)" if best_graham.get("capped") else ""
     if best_graham_price and current_price:
+        g_fmt = _fmt_price(best_graham_price, currency)
+        c_fmt = _fmt_price(current_price, currency)
         if current_price <= best_graham_price:
             s7_status = "pass"
-            s7_summary = f"그레이엄 적정 주가(${best_graham_price})가 현재 주가(${current_price}) 이상으로 가치투자 공식 기준 저평가 구간입니다."
+            s7_summary = f"그레이엄 적정 주가({g_fmt}){cap_note}가 현재 주가({c_fmt}) 이상으로 가치투자 공식 기준 저평가 구간입니다."
         elif current_price <= best_graham_price * 1.15:
             s7_status = "warn"
-            s7_summary = f"현재 주가(${current_price})가 보수적 그레이엄 적정가(${best_graham_price})보다 소폭 높으나 허용 가능한 범위입니다."
+            s7_summary = f"현재 주가({c_fmt})가 보수적 그레이엄 적정가({g_fmt}){cap_note}보다 소폭 높으나 허용 가능한 범위입니다."
         else:
             s7_status = "fail"
-            s7_summary = f"현재 주가(${current_price})가 그레이엄 적정가(${best_graham_price})를 크게 상회합니다."
+            s7_summary = f"현재 주가({c_fmt})가 그레이엄 적정가({g_fmt}){cap_note}를 크게 상회합니다."
     else:
         s7_status = "neutral"
         s7_summary = "양수 PER 또는 향후 EPS 성장률 추정치가 부족해 그레이엄 공식을 직접 적용하기 어렵습니다."

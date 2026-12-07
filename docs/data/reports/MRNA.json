@@ -1,6 +1,6 @@
 {
   "ticker": "MRNA",
-  "generated_at": "2026-12-07 01:03 UTC",
+  "generated_at": "2026-12-07 02:28 UTC",
   "profile": {
     "short_name": "Moderna, Inc.",
     "long_name": "Moderna, Inc.",
@@ -18,16 +18,16 @@
   },
   "scorecard": {
     "pass": 1,
-    "warn": 1,
-    "fail": 5,
+    "warn": 0,
+    "fail": 6,
     "neutral": 2,
     "total": 9
   },
   "steps": {
     "step1_revenue": {
       "title": "1. 매출 성장·안정성",
-      "status": "warn",
-      "summary": "매출 성장세는 확인되나(CAGR -43.04%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "status": "fail",
+      "summary": "최근 매출 성장 흐름이 감소 또는 불안정하거나 (CAGR -43.04%) 충분한 연간 실적 데이터가 확보되지 않았습니다.",
       "cagr_pct": -43.04,
       "history": [
         {
@@ -300,6 +300,8 @@
       "method1_geom_avg": {
         "available": false,
         "growth_pct": 18.54,
+        "growth_used_pct": null,
+        "capped": false,
         "fair_per": null,
         "fair_price": null,
         "upside_pct": null,
@@ -318,6 +320,8 @@
       "method2_finviz_5y": {
         "available": false,
         "growth_pct": 30.12,
+        "growth_used_pct": null,
+        "capped": false,
         "fair_per": null,
         "fair_price": null,
         "upside_pct": null,
@@ -411,6 +415,7 @@
     "finviz": "https://finviz.com/quote.ashx?t=MRNA",
     "yahoo_finance": "https://finance.yahoo.com/quote/MRNA/"
   },
+  "name_ko": "모더나",
   "qualitative": {
     "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
     "one_liner": "Moderna, Inc. (MRNA) — Healthcare / Biotechnology",

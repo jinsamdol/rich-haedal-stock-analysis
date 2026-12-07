@@ -1,6 +1,6 @@
 {
   "ticker": "005930.KS",
-  "generated_at": "2026-12-07 01:56 UTC",
+  "generated_at": "2026-12-07 02:28 UTC",
   "profile": {
     "short_name": "SamsungElec",
     "long_name": "Samsung Electronics Co., Ltd.",
@@ -9,8 +9,8 @@
     "industry": "Consumer Electronics",
     "website": "https://www.samsung.com",
     "currency": "KRW",
-    "current_price": 187400.0,
-    "market_cap_usd_b": 1220335.23,
+    "current_price": 187900.0,
+    "market_cap_usd_b": 1223591.09,
     "week52_high": 374500.0,
     "week52_low": 102700.0,
     "beta": 1.62,
@@ -183,9 +183,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 5.88배(Forward 2.44배)로 과거 평균(16.81배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 5.88,
-      "forward_pe": 2.44,
+      "summary": "현재 PER 5.92배(Forward 2.45배)로 과거 평균(16.81배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 5.92,
+      "forward_pe": 2.45,
       "historical_avg_pe": 16.81,
       "history": [
         {
@@ -215,7 +215,7 @@
         },
         {
           "period": "Current",
-          "pe": 5.88,
+          "pe": 5.92,
           "forward_pe": 2.65
         }
       ]
@@ -225,7 +225,7 @@
       "status": "pass",
       "summary": "현재 PEG 0.02로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
       "current_peg": 0.02,
-      "dividend_yield_pct": 2.85,
+      "dividend_yield_pct": 2.83,
       "dividend_ttm_raw": null,
       "history": [
         {
@@ -256,25 +256,25 @@
         {
           "period": "Current",
           "peg": 0.02,
-          "dividend_yield": 2.85
+          "dividend_yield": 2.83
         }
       ]
     },
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "월가 애널리스트 평균 목표주가 $444472.22 (현재가 대비 +137.2%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 ₩444,472 (현재가 대비 +136.6%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 213000.0,
-        "average": 444472.22,
+        "average": 444472.0,
         "median": 440000.0,
         "high": 690000.0,
-        "upside_pct": 137.18,
+        "upside_pct": 136.55,
         "num_analysts": 36
       },
       "dcf": {
         "available": true,
-        "fair_value": 827255.52,
+        "fair_value": 725324.75,
         "assumptions": {
           "fcf_ttm_usd_b": 118200.39,
           "growth_rate_used_pct": 25.0,
@@ -282,7 +282,7 @@
           "terminal_growth_pct": 3.0
         },
         "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
-        "upside_pct": 341.44
+        "upside_pct": 286.02
       },
       "financial_health": {
         "grade": "강함",
@@ -294,16 +294,18 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가($15634514.29)가 현재 주가($187400.0) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가(₩1,856,782) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩187,900) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 5.88,
-      "current_price": 187400.0,
+      "pe_used": 5.92,
+      "current_price": 187900.0,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 241.03,
-        "fair_per": 490.56,
-        "fair_price": 15634514.29,
-        "upside_pct": 8242.86,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 1856782.09,
+        "upside_pct": 888.18,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -319,6 +321,8 @@
       "method2_finviz_5y": {
         "available": false,
         "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
         "fair_per": null,
         "fair_price": null,
         "upside_pct": null,
@@ -412,6 +416,7 @@
     "finviz": "https://finance.yahoo.com/quote/005930.KS/",
     "yahoo_finance": "https://finance.yahoo.com/quote/005930.KS/"
   },
+  "name_ko": "삼성전자",
   "qualitative": {
     "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
     "one_liner": "SamsungElec (005930.KS) — Technology / Consumer Electronics",
