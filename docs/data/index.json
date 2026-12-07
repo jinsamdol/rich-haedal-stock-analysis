@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-07 00:52 UTC",
+  "updated_at": "2026-12-07 01:19 UTC",
   "reports": [
+    {
+      "ticker": "삼성전자",
+      "name": "삼성전자",
+      "sector": "N/A",
+      "industry": "N/A",
+      "current_price": null,
+      "market_cap_usd_b": null,
+      "generated_at": "2026-12-07 01:19 UTC",
+      "scorecard": {
+        "pass": 0,
+        "warn": 0,
+        "fail": 2,
+        "neutral": 7,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe_pct": null,
+      "roic_pct": null,
+      "target_price": null,
+      "target_upside_pct": null,
+      "graham_price": null,
+      "one_liner": "삼성전자 (삼성전자) — N/A / N/A",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "모더나",
       "name": "모더나",
