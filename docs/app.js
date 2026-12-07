@@ -70,6 +70,16 @@ function fmtBillions(usdMillions, digits = 1) {
   return n < 0 ? `-$${abs}B` : `$${abs}B`;
 }
 
+function getDisplayName(ticker, fallbackName = "", explicitKo = "") {
+  if (explicitKo && String(explicitKo).trim()) return String(explicitKo).trim();
+  const tkUp = String(ticker || "").toUpperCase();
+  const hit = STATE.symbols.find((s) => s.ticker === tkUp);
+  if (hit && hit.nameKo) return hit.nameKo.split(" ")[0];
+  if (fallbackName && String(fallbackName).trim()) return String(fallbackName).trim();
+  if (hit && hit.nameEn) return hit.nameEn;
+  return tkUp;
+}
+
 function fmtYyMm(dateStr) {
   const m = String(dateStr || "").match(/^(\d{4})-(\d{2})/);
   return m ? `${m[1].slice(2)}.${m[2]}` : "";
@@ -209,6 +219,7 @@ function renderDashboard() {
       const tk = String(r.ticker || "");
       const tkEsc = escHtml(tk);
       const tkHash = encodeURIComponent(tk);
+      const displayName = getDisplayName(tk, r.name, r.name_ko);
       const ym = fmtYyMm(r.generated_at);
       const ymPrefix = ym ? `[${escHtml(ym)}] ` : "";
       const notionHref = safeNotionUrl(r.notion_url);
@@ -221,8 +232,8 @@ function renderDashboard() {
       <article class="report-card">
         <div class="rc-top">
           <div>
-            <div class="rc-ticker">${ymPrefix}${tkEsc} <span class="badge ${scoreBadgeCls}">${sc.pass}/${sc.total} 충족</span></div>
-            <div class="rc-name">${escHtml(r.name || tk)} · ${escHtml(r.sector || "-")}</div>
+            <div class="rc-ticker">${ymPrefix}${escHtml(displayName)} <span class="badge ${scoreBadgeCls}">${sc.pass}/${sc.total} 충족</span></div>
+            <div class="rc-name">${tkEsc}${r.name && r.name !== displayName ? ` · ${escHtml(r.name)}` : ""} · ${escHtml(r.sector || "-")}</div>
           </div>
           <div class="rc-price">
             <strong>${fmtPrice(r.current_price, r.currency)}</strong>
@@ -253,16 +264,17 @@ function renderDashboard() {
       const tk = String(r.ticker || "");
       const tkEsc = escHtml(tk);
       const tkHash = encodeURIComponent(tk);
+      const displayName = getDisplayName(tk, r.name, r.name_ko);
       const neutralPart = sc.neutral > 0 ? ` / ${sc.neutral}참고` : "";
       return `
       <tr>
-        <td><a href="#/report/${tkHash}"><strong>${tkEsc}</strong></a> <span class="muted small">${escHtml(r.name || "")}</span></td>
-        <td><strong>${fmtPrice(r.current_price)}</strong></td>
+        <td><a href="#/report/${tkHash}"><strong>${escHtml(displayName)}</strong></a> <span class="muted small">${tkEsc}</span></td>
+        <td><strong>${fmtPrice(r.current_price, r.currency)}</strong></td>
         <td><span class="badge ${scoreBadgeCls}">${sc.pass}충족 / ${sc.warn}유의 / ${sc.fail}불충족${neutralPart}</span></td>
         <td>${fmtNum(r.pe, "x", 1)} / ${fmtNum(r.forward_pe, "x", 1)}</td>
         <td>${fmtNum(r.peg, "", 2)}</td>
-        <td>${fmtPrice(r.target_price)} <span class="muted">(${fmtSigned(r.target_upside_pct)})</span></td>
-        <td>${fmtPrice(r.graham_price)}</td>
+        <td>${fmtPrice(r.target_price, r.currency)} <span class="muted">(${fmtSigned(r.target_upside_pct)})</span></td>
+        <td>${fmtPrice(r.graham_price, r.currency)}</td>
         <td>${fmtNum(r.roe_pct, "%", 1)}</td>
         <td>${fmtNum(r.roic_pct, "%", 1)}</td>
         <td>
@@ -415,11 +427,11 @@ function renderReportDetail(r) {
     <div class="detail-hero">
       <div class="detail-hero-top">
         <div>
-          <h1>${ymPrefix}${tkEsc} · ${escHtml(p.long_name || p.short_name || r.ticker || "")}</h1>
+          <h1>${ymPrefix}${escHtml(getDisplayName(r.ticker, p.long_name || p.short_name, r.name_ko || p.name_ko))} (${tkEsc})</h1>
           <div class="muted">${subtitleParts}</div>
         </div>
         <div style="text-align:right;">
-          <div style="font-size:1.8rem;font-weight:800;">${fmtPrice(p.current_price)}</div>
+          <div style="font-size:1.8rem;font-weight:800;">${fmtPrice(p.current_price, p.currency)}</div>
           <div>
             <span class="badge badge-pass">충족 ${sc.pass}</span>
             <span class="badge badge-warn">유의 ${sc.warn}</span>
@@ -430,12 +442,12 @@ function renderReportDetail(r) {
       </div>
       ${q.one_liner ? `<div class="rc-oneliner" style="margin-top:16px;font-weight:600;">💡 ${escHtml(q.one_liner)}</div>` : ""}
       <div class="hero-kpis">
-        <div class="kpi-box"><span>시가총액</span><strong>${isFiniteNum(p.market_cap_usd_b) ? `$${fmtNum(p.market_cap_usd_b, "B", 1)}` : "N/A"}</strong></div>
+        <div class="kpi-box"><span>시가총액</span><strong>${isFiniteNum(p.market_cap_usd_b) ? (p.currency === "KRW" ? `${fmtNum(p.market_cap_usd_b / 1000, "조원", 1)}` : `$${fmtNum(p.market_cap_usd_b, "B", 1)}`) : "N/A"}</strong></div>
         <div class="kpi-box"><span>현재 PER / Forward</span><strong>${fmtNum(s4.current_pe, "x", 1)} / ${fmtNum(s4.forward_pe, "x", 1)}</strong></div>
         <div class="kpi-box"><span>PEG Ratio</span><strong>${fmtNum(s5.current_peg, "", 2)}</strong></div>
-        <div class="kpi-box"><span>월가 평균 목표주가</span><strong>${fmtPrice(pt.average)} (${fmtSigned(pt.upside_pct)})</strong></div>
+        <div class="kpi-box"><span>월가 평균 목표주가</span><strong>${fmtPrice(pt.average, p.currency)} (${fmtSigned(pt.upside_pct)})</strong></div>
         <div class="kpi-box"><span>ROE / ROIC</span><strong>${fmtNum(s8.current_roe_pct, "%", 1)} / ${fmtNum(s9.current_roic_pct, "%", 1)}</strong></div>
-        <div class="kpi-box"><span>52주 최저 ~ 최고</span><strong>${fmtPrice(p.week52_low)} ~ ${fmtPrice(p.week52_high)}</strong></div>
+        <div class="kpi-box"><span>52주 최저 ~ 최고</span><strong>${fmtPrice(p.week52_low, p.currency)} ~ ${fmtPrice(p.week52_high, p.currency)}</strong></div>
       </div>
     </div>
 
@@ -1266,6 +1278,8 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("hashchange", handleRoute);
-  loadSymbols();
-  loadIndex().then(handleRoute);
+  Promise.all([loadSymbols(), loadIndex()]).then(() => {
+    renderDashboard();
+    handleRoute();
+  });
 });

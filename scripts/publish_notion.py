@@ -98,7 +98,8 @@ def publish_to_notion(report: dict[str, Any]) -> str | None:
     gen_at = str(report.get("generated_at", ""))
     m_ym = re.match(r"^(\d{4})-(\d{2})", gen_at)
     ym_tag = f"[{m_ym.group(1)[2:]}.{m_ym.group(2)}] " if m_ym else ""
-    title = f"{ym_tag}{tk} ({prof['short_name']}) — 9단계 종목 분석 리포트"
+    display_name = report.get("name_ko") or prof.get("short_name") or tk
+    title = f"{ym_tag}{display_name} ({tk}) — 9단계 종목 분석 리포트"
     blocks: list[dict[str, Any]] = [
         _callout(
             f"{qual.get('one_liner', '')}\n"

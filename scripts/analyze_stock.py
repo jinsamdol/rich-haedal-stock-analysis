@@ -160,6 +160,20 @@ def resolve_ticker(query: str) -> str:
     )
 
 
+def lookup_korean_name(ticker: str) -> str | None:
+    sym_path = DATA_DIR / "symbols.json"
+    if not sym_path.exists():
+        return None
+    try:
+        tk_up = ticker.upper()
+        for row in json.loads(sym_path.read_text(encoding="utf-8")).get("symbols", []):
+            if str(row[0]).upper() == tk_up and len(row) >= 3 and row[2]:
+                return str(row[2]).split(" ")[0].strip()
+    except Exception:
+        return None
+    return None
+
+
 def update_index(report: dict) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -177,6 +191,7 @@ def update_index(report: dict) -> None:
     entry = {
         "ticker": tk,
         "name": prof["short_name"],
+        "name_ko": report.get("name_ko"),
         "sector": prof["sector"],
         "industry": prof["industry"],
         "currency": prof.get("currency", "USD"),
@@ -238,6 +253,7 @@ def main() -> None:
     expose_notion_url = os.getenv("EXPOSE_NOTION_URL", "false").strip().lower() == "true"
     report = {
         **quant,
+        "name_ko": lookup_korean_name(ticker),
         "qualitative": qual,
         "notion_published": bool(args.notion_url),
         "notion_url": args.notion_url if expose_notion_url else None,

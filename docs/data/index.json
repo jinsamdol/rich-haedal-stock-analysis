@@ -4,6 +4,7 @@
     {
       "ticker": "005930.KS",
       "name": "SamsungElec",
+      "name_ko": "삼성전자",
       "sector": "Technology",
       "industry": "Consumer Electronics",
       "currency": "KRW",
@@ -32,6 +33,7 @@
     {
       "ticker": "MRNA",
       "name": "Moderna, Inc.",
+      "name_ko": "모더나",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "current_price": 253.34,
@@ -59,6 +61,7 @@
     {
       "ticker": "ANT",
       "name": "Anthropic, PBC",
+      "name_ko": "앤스로픽",
       "sector": "Technology",
       "industry": "Software - Application",
       "current_price": 126.0,
@@ -86,6 +89,7 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
+      "name_ko": "브로드컴",
       "sector": "Technology",
       "industry": "Semiconductors",
       "current_price": 317.18,
