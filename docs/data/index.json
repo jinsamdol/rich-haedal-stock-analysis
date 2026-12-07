@@ -31,6 +31,35 @@
       "notion_url": null
     },
     {
+      "ticker": "033780.KS",
+      "name": "KT&G",
+      "name_ko": "KT&G",
+      "sector": "Consumer Defensive",
+      "industry": "Tobacco",
+      "currency": "KRW",
+      "current_price": 170000.0,
+      "market_cap_usd_b": 17310.72,
+      "generated_at": "2026-12-08 01:22 KST",
+      "scorecard": {
+        "pass": 6,
+        "warn": 3,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 15.72,
+      "forward_pe": 12.42,
+      "peg": 0.88,
+      "roe_pct": 12.13,
+      "roic_pct": 11.66,
+      "target_price": 240118.0,
+      "target_upside_pct": 41.25,
+      "graham_price": 431055.98,
+      "one_liner": "해외 NGP 모멘텀과 5조 원 규모 주주환원 정책이 이끄는 밸류에이션 재평가 유망주",
+      "notion_published": false,
+      "notion_url": null
+    },
+    {
       "ticker": "064350.KS",
       "name": "HYUNDAI ROTEM",
       "name_ko": "현대로템",

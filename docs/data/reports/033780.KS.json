@@ -1,0 +1,533 @@
+{
+  "ticker": "033780.KS",
+  "generated_at": "2026-12-08 01:22 KST",
+  "profile": {
+    "short_name": "KT&G",
+    "long_name": "KT&G Corporation",
+    "exchange": "KSC",
+    "sector": "Consumer Defensive",
+    "industry": "Tobacco",
+    "website": "https://www.ktng.com",
+    "currency": "KRW",
+    "current_price": 170000.0,
+    "market_cap_usd_b": 17310.72,
+    "week52_high": 201000.0,
+    "week52_low": 139000.0,
+    "beta": 0.17,
+    "summary_en": "KT&G Corporation, together with its subsidiaries, engages in the production, distribution, and sale of tobacco products in South Korea, Europe, and internationally. It provides reconstituent tobacco sheets, red ginseng, red ginseng products, other health foods, food and beverage products, health functional food products, and cosmetic and related products. The company also offers leaf tobacco cultivation support services; and develops, manufactures, and distributes drugs, bio-pharmaceuticals, over-the-counter medicines, and medical supplies and equipment. In addition, it engages in trading, real estate, leasing, and housing businesses. Further, the company engages in hotel development and management activities. The company was formerly known as Korea Tobacco and Ginseng Corporation and changed its name to KT&G Corporation in December 2002. KT&G Corporation was founded in 1987 and is headquartered in Daejeon, South Korea."
+  },
+  "scorecard": {
+    "pass": 6,
+    "warn": 3,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 5.92%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 5.92,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 5228352.0,
+          "revenue_growth_pct": 3.42,
+          "net_income_usd_m": 977259.0,
+          "eps": 7898.24
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 5851406.0,
+          "revenue_growth_pct": 11.92,
+          "net_income_usd_m": 1015785.0,
+          "eps": 8489.11
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 5862608.0,
+          "revenue_growth_pct": 0.19,
+          "net_income_usd_m": 902662.0,
+          "eps": 7842.68
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 5908792.0,
+          "revenue_growth_pct": 0.79,
+          "net_income_usd_m": 1165727.0,
+          "eps": 10455.12
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 6579707.0,
+          "revenue_growth_pct": 11.36,
+          "net_income_usd_m": 1090072.0,
+          "eps": 10220.47
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 7024130.0,
+          "revenue_growth_pct": 9.37,
+          "net_income_usd_m": 1122787.0,
+          "eps": 10812.38
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 100.0,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jun '26",
+          "strong_buy": 12,
+          "buy": 6,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 18
+        },
+        {
+          "month": "Jul '26",
+          "strong_buy": 12,
+          "buy": 6,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 18
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 12,
+          "buy": 5,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 17
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 12,
+          "buy": 4,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 16
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 12,
+          "buy": 4,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 16
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 13,
+          "buy": 4,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 17
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 39.5%는 유의)",
+      "eps_spread_pct": 39.5,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 6870300.0,
+          "avg_usd_m": 6969778.15,
+          "high_usd_m": 7333000.0,
+          "growth_pct": 68.13,
+          "num_analysts": 17
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 7072700.0,
+          "avg_usd_m": 7298855.04,
+          "high_usd_m": 7700593.4,
+          "growth_pct": 4.72,
+          "num_analysts": 17
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 8859.0,
+          "avg": 10766.89,
+          "high": 14281.2,
+          "growth_pct": 5.27,
+          "num_analysts": 15
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 11397.0,
+          "avg": 13687.16,
+          "high": 16803.5,
+          "growth_pct": 27.12,
+          "num_analysts": 16
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 15.72배(Forward 12.42배)로 성장주 기준 과도하지 않은 멀티플입니다.",
+      "current_pe": 15.72,
+      "forward_pe": 12.42,
+      "historical_avg_pe": 10.96,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 10.03,
+          "forward_pe": 9.72
+        },
+        {
+          "period": "FY 2022",
+          "pe": 10.47,
+          "forward_pe": 10.6
+        },
+        {
+          "period": "FY 2023",
+          "pe": 10.86,
+          "forward_pe": 11.29
+        },
+        {
+          "period": "FY 2024",
+          "pe": 9.91,
+          "forward_pe": 12.24
+        },
+        {
+          "period": "FY 2025",
+          "pe": 13.53,
+          "forward_pe": 12.78
+        },
+        {
+          "period": "Current",
+          "pe": 15.72,
+          "forward_pe": 11.34
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.88로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.88,
+      "dividend_yield_pct": 3.53,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 3.25,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2022",
+          "peg": 3.25,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2023",
+          "peg": 3.98,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2024",
+          "peg": 1.15,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 1.22,
+          "dividend_yield": 4.22
+        },
+        {
+          "period": "Current",
+          "peg": 0.88,
+          "dividend_yield": 3.53
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩240,118 (현재가 대비 +41.2%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 217000.0,
+        "average": 240118.0,
+        "median": 240000.0,
+        "high": 280000.0,
+        "upside_pct": 41.25,
+        "num_analysts": 17
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 103467.98,
+        "assumptions": {
+          "fcf_ttm_usd_b": 614.25,
+          "growth_rate_used_pct": 5.3,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 5.3% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -39.14
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.21,
+        "current_ratio": 2.22,
+        "fcf_margin_pct": 8.7
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가(₩431,056)가 현재 주가(₩170,000) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 15.72,
+      "current_price": 170000.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 15.68,
+        "growth_used_pct": 15.68,
+        "capped": false,
+        "fair_per": 39.86,
+        "fair_price": 431055.98,
+        "upside_pct": 153.56,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 5.27
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 27.12
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROE 12.13% (기간 평균 11.43%)로 양호하나, 부채 수준(D/E 0.21) 및 장기 지속성을 점검해야 합니다.",
+      "current_roe_pct": 12.13,
+      "avg_roe_pct": 11.43,
+      "std_roe_pct": 0.85,
+      "debt_to_equity": 0.21,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 11.19,
+          "debt_to_equity": 0.02
+        },
+        {
+          "period": "FY 2022",
+          "roe": 10.92,
+          "debt_to_equity": 0.02
+        },
+        {
+          "period": "FY 2023",
+          "roe": 9.97,
+          "debt_to_equity": 0.07
+        },
+        {
+          "period": "FY 2024",
+          "roe": 12.57,
+          "debt_to_equity": 0.16
+        },
+        {
+          "period": "FY 2025",
+          "roe": 11.8,
+          "debt_to_equity": 0.2
+        },
+        {
+          "period": "Current",
+          "roe": 12.13,
+          "debt_to_equity": 0.21
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 11.66% (기간 평균 11.67%) → [경쟁력 있는 기업 (10~15%)]",
+      "current_roic_pct": 11.66,
+      "avg_roic_pct": 11.67,
+      "grade": "경쟁력 있는 기업 (10~15%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 13.92
+        },
+        {
+          "period": "FY 2022",
+          "roic": 12.35
+        },
+        {
+          "period": "FY 2023",
+          "roic": 11.01
+        },
+        {
+          "period": "FY 2024",
+          "roic": 10.31
+        },
+        {
+          "period": "FY 2025",
+          "roic": 10.76
+        },
+        {
+          "period": "Current",
+          "roic": 11.66
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/033780/",
+      "financials": "https://stockanalysis.com/quote/krx/033780/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/033780/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/033780/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/033780.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/033780.KS/"
+  },
+  "name_ko": "KT&G",
+  "qualitative": {
+    "one_liner": "해외 NGP 모멘텀과 5조 원 규모 주주환원 정책이 이끄는 밸류에이션 재평가 유망주",
+    "business_overview": "KT&G는 국내외 궐련 담배 및 차세대 전자담배(NGP) 사업을 영위하는 대표적인 소비재 기업입니다. 정관장 브랜드를 필두로 한 홍삼 및 건강기능식품(KGC인삼공사), 제약 및 부동산 개발·임대 사업까지 다각화된 사업 포트폴리오를 보유하여 안정적인 현금 흐름을 창출합니다.",
+    "recent_issues": [
+      {
+        "title": "역대 최대 실적 경신 및 NGP(전자담배) 모멘텀",
+        "detail": "해외 사업 부문의 수익성 개선과 NGP 제품군의 견조한 판매 성장에 힘입어 역대 최고 분기 및 반기 매출과 영업이익을 달성했습니다. 국내 시장 지배력 유지와 글로벌 유통망 확대가 실적 성장을 강하게 견인하고 있습니다."
+      },
+      {
+        "title": "4개년 5조 원 규모 주주환원 및 자사주 소각",
+        "detail": "중장기 5조 원 규모의 주주환원 계획과 함께 3,600억 원 규모의 자사주 매입·소각 및 중간배당 증액(주당 2,000원)을 확정했습니다. 증시 변동성 속에서도 강력한 주주친화 정책이 주가 하방을 지지하며 52주 신고가 경신을 이끌었습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "글로벌 담배 규제 및 세제 변화 불확실성",
+        "detail": "각국 정부의 전자담배 포함 담배 규제 강화 및 제세금 인상 움직임은 장기적인 수요 둔화 요인으로 작용할 수 있습니다. 특히 주요 해외 수출 국가의 인허가 이슈나 규제 신설 시 단기 수익성에 영향을 줄 수 있습니다."
+      },
+      {
+        "title": "비담배 사업 부문(건기식·부동산) 경기 변동성",
+        "detail": "내수 소비 둔화에 따른 홍삼 제품(KGC) 및 제약·부동산 사업의 실적 기여도 약화 가능성이 존재합니다. 포트폴리오 다각화에도 불구하고 특정 사업 부문의 실적 둔화는 전체 이익 개선 폭을 일부 제한할 수 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "해외 궐련 및 NGP 글로벌 시장 영토 확장",
+        "detail": "중동, 동남아, 유라시아 등 해외 시장에서의 궐련 가격 인상과 더불어 필립모리스(PMI) 파트너십 기반의 NGP 해외 유통 확장이 매출 성장을 이끌고 있습니다. 고마진 해외 NGP 비중 확대는 지속적인 영업이익률 상승의 핵심 동력입니다."
+      },
+      {
+        "title": "주주가치 제고를 통한 ROE 및 EPS 개선 순환 구조",
+        "detail": "대규모 자사주 소각과 배당 성향 확대는 주당순이익(EPS)과 자기자본이익률(ROE)을 동시에 끌어올립니다. 자본 효율화 정책이 본격화됨에 따라 밸류에이션 멀티플 상향(Re-rating)이 정당화되고 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 Forward PER 12.42배 및 PEG 0.88 수준으로, 가치투자 기준 저평가 구간에 위치해 있습니다. 견조한 실적 성장세와 대규모 주주환원(배당 및 자사주 소각)이 결합되어 멀티플 확장 여력이 충분합니다.",
+      "catalysts": [
+        "해외 NGP(차세대 전자담배) 고마진 매출 비중 지속 확대",
+        "5조 원 규모 중장기 주주환원 정책의 차질 없는 이행",
+        "그레이엄 적정가치 대비 현저히 저평가된 밸류에이션 메리트"
+      ],
+      "watch_out": "해외 핵심 시장의 기습적인 전자담배 규제 강화 또는 글로벌 파트너십 유통 차질 발생 시 디레이팅 위험"
+    },
+    "investment_thesis": {
+      "short_term": "역대 최대 실적 모멘텀과 대규모 자사주 소각 및 배당 증액 호재가 주가를 강력하게 뒷받침하는 구간입니다.",
+      "long_term": "글로벌 NGP 시장 침투율 상승과 자본 효율성 개선(ROE 상승)이 정착되면서 장기 안정성과 주주가치 극대화를 동시에 누릴 수 있습니다.",
+      "strategy": "목표주가 대비 상승 여력이 양호하므로 조정 시 분할 매수 전략이 유효하며, 해외 NGP 매출 성장률과 자사주 소각 이행 현황을 모니터링해야 합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "KT&G Corp (XKRX:033780) (Q2 2026) Earnings Call Highlights: Record H1 Results and Raised ...",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/kt-g-corp-xkrx-033780-150023707.html",
+        "date": "2026-08-06"
+      },
+      {
+        "title": "KT&G Corp (XKRX:033780) Q4 2025 Earnings Call Highlights: Record Revenue Amidst Profit ...",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/news/kt-g-corp-xkrx-033780-130105268.html",
+        "date": "2026-02-05"
+      },
+      {
+        "title": "Altria Expands Beyond Nicotine: Is MO's Strategy Worth Watching?",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/news/altria-expands-beyond-nicotine-mos-131800691.html",
+        "date": "2026-01-27"
+      },
+      {
+        "title": "KT&G Corporation (033780.KS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkSjNWdFNtSGpma1lGVEJBQldfU1dlS1B1cFRhaFB0dzl4aW1hV0szcWxiSjlobG1QcURVZmI5RmllUTFsNDdnT2xrc2tTeDJzei1rZTFJdnM?oc=5",
+        "date": "Tue, 01 Dec 2026"
+      },
+      {
+        "title": "KT&G Posts Record Quarterly Revenue and Operating Profit in Q3, Unveils Four-Year KRW 5 Trillion Shareholder Return Plan with Potential for More - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVjI5WERTaERrd0RnazhxWTYwVW80cGUyRVBfRHhfY1JYbXJuTDR4SzNTUXhQOHlndHdNNFhwSmVZMkh0d3RjaExZSFRoN0dqSmRlYU1LcnVkWTVXU0R5X2dnWlNNdG1DUUU3SWhzeEkzaUxIUi1kVUllVUhQY3Y3UnlsQVRkcHlaRFBjOXV1QzJSWlFDTWFB?oc=5",
+        "date": "Thu, 05 Nov 2026"
+      },
+      {
+        "title": "South Korea's KT&G to Buy Back and Retire ₩360 Billion (approximately $265.6 Million) in Treasury Shares; Stock Rebounds - finance.biggo.com",
+        "publisher": "finance.biggo.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82ZlJielFxdFNES0hGSVlGRjlGTms2TWV4aTZlQ2E4a2lNTnhKckhpOVNHR2RKNzZ3U3psTzhaZ1NCcjFrb09UOGswdXFSU09BRFN4NW9WSU9BMWJJN0VXbEVQZnd2TGx0bTVRRnhVS3ZJLWtFY0E?oc=5",
+        "date": "Tue, 22 Sep 2026"
+      },
+      {
+        "title": "KT&G Delivers Strong Q2 Results Driven by Global Business Profit Growth & NGP Momentum, Raises Interim Dividend to KRW 2,000 - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFFZbkpISWRmRFF1dlQwaEJhZmY4ZnBYUG1mS0xyRTlDdmNjR2h1WktvWXBENXdBb0poQW5Fb2ZLM0QwdWtDOGd3bk1DMDJ2VUZjNEo5UHlCam91M3lscEhCdUM4dS1ScFhzamNYam01aFNyc2hCOFRud3R1VzNfZUZRV0RMVHduYl9lSmNIUm9uZw?oc=5",
+        "date": "Thu, 06 Aug 2026"
+      },
+      {
+        "title": "South Korea's KT&G Hits 52-Week High as KOSPI Plunges, Buoyed by Record Earnings and $3.7 Billion Shareholder Return Plan - BigGo Finance",
+        "publisher": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92Z09oSVBmT1V1UnRTV3pOQkpxOTRja0FEcG1PVUFkbDFrSm45VFprXzZwNkZHazdmLUJPQVRRcGpocGVaWHJqQ3g2V25yWnAzRGlwR0RCS3Y0VWszMlpfVkVieVZ5Sk5fZTZzX2d1SUN3ekN1dlE?oc=5",
+        "date": "Thu, 05 Nov 2026"
+      }
+    ],
+    "news_ko": []
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-08 01:22 KST",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}
