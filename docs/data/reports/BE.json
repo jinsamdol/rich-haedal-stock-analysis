@@ -1,0 +1,612 @@
+{
+  "ticker": "BE",
+  "generated_at": "2026-12-07 08:25 UTC",
+  "profile": {
+    "short_name": "Bloom Energy Corporation",
+    "long_name": "Bloom Energy Corporation",
+    "exchange": "NYQ",
+    "sector": "Industrials",
+    "industry": "Electrical Equipment & Parts",
+    "website": "https://www.bloomenergy.com",
+    "currency": "USD",
+    "current_price": 215.51,
+    "market_cap_usd_b": 63.72,
+    "week52_high": 351.28,
+    "week52_low": 75.7,
+    "beta": 3.74,
+    "summary_en": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales channels to utilities, data centers, retail, healthcare, education, telecom, manufacturing, and other industries. The company was formerly known as Ion America Corp. and changed its name to Bloom Energy Corporation in 2006. Bloom Energy Corporation was incorporated in 2001 and is headquartered in San Jose, California."
+  },
+  "scorecard": {
+    "pass": 4,
+    "warn": 4,
+    "fail": 1,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 20.12%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 20.12,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 972.18,
+          "revenue_growth_pct": 22.4,
+          "net_income_usd_m": -164.45,
+          "eps": -0.95
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 1199.0,
+          "revenue_growth_pct": 23.34,
+          "net_income_usd_m": -301.41,
+          "eps": -1.62
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 1333.0,
+          "revenue_growth_pct": 11.2,
+          "net_income_usd_m": -302.12,
+          "eps": -1.42
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 1474.0,
+          "revenue_growth_pct": 10.53,
+          "net_income_usd_m": -29.23,
+          "eps": -0.13
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 2024.0,
+          "revenue_growth_pct": 37.33,
+          "net_income_usd_m": -88.43,
+          "eps": -0.37
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 3830.0,
+          "revenue_growth_pct": 110.59,
+          "net_income_usd_m": 518.31,
+          "eps": 1.72
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "warn",
+      "summary": "매수/강력 매수 비중은 58.6%이나, 보유(Hold) 또는 매도(6.9%) 의견 추이를 주시할 필요가 있습니다.",
+      "latest_buy_share_pct": 58.6,
+      "latest_sell_share_pct": 6.9,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 10,
+          "buy": 5,
+          "hold": 12,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 29
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 10,
+          "buy": 5,
+          "hold": 12,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 29
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 10,
+          "buy": 5,
+          "hold": 12,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 29
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 10,
+          "buy": 5,
+          "hold": 12,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 29
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 11,
+          "buy": 6,
+          "hold": 11,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 29
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 11,
+          "buy": 6,
+          "hold": 10,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 29
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Roth MKM",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$230",
+          "upside": "+6.72%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Bernstein",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$306",
+          "upside": "+41.99%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Jefferies",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$242 → $227",
+          "upside": "+5.33%",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$335",
+          "upside": "+55.45%",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "firm": "Citi",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$284",
+          "upside": "+31.78%",
+          "date": "Dec 1, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 84.2%는 유의)",
+      "eps_spread_pct": 84.2,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 4412.0,
+          "avg_usd_m": 4525.94,
+          "high_usd_m": 4637.0,
+          "growth_pct": 123.61,
+          "num_analysts": 25
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 5820.1,
+          "avg_usd_m": 7231.33,
+          "high_usd_m": 8861.65,
+          "growth_pct": 59.78,
+          "num_analysts": 27
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 2.98,
+          "avg": 3.27,
+          "high": 3.57,
+          "growth_pct": 330.08,
+          "num_analysts": 22
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 2.96,
+          "avg": 5.38,
+          "high": 7.49,
+          "growth_pct": 64.75,
+          "num_analysts": 26
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "warn",
+      "summary": "현재 PER 133.45배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
+      "current_pe": 133.45,
+      "forward_pe": 40.01,
+      "historical_avg_pe": null,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": null,
+          "forward_pe": 172.94
+        },
+        {
+          "period": "FY 2022",
+          "pe": null,
+          "forward_pe": 295.98
+        },
+        {
+          "period": "FY 2023",
+          "pe": null,
+          "forward_pe": 52.39
+        },
+        {
+          "period": "FY 2024",
+          "pe": null,
+          "forward_pe": 51.84
+        },
+        {
+          "period": "FY 2025",
+          "pe": null,
+          "forward_pe": 101.0
+        },
+        {
+          "period": "Current",
+          "pe": null,
+          "forward_pe": 44.2
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.32로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.32,
+      "dividend_yield_pct": 0.0,
+      "dividend_ttm_raw": "-",
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 1.5,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2022",
+          "peg": 11.84,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2023",
+          "peg": 36.2,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2024",
+          "peg": 36.2,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 1.82,
+          "dividend_yield": null
+        },
+        {
+          "period": "Current",
+          "peg": 0.48,
+          "dividend_yield": null
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $278.73 (현재가 대비 +29.3%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 102.0,
+        "average": 278.73,
+        "median": 290.5,
+        "high": 380.0,
+        "upside_pct": 29.34,
+        "num_analysts": 26
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "보통",
+        "debt_to_equity": 1.44,
+        "current_ratio": 3.67,
+        "fcf_margin_pct": -0.0
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "fail",
+      "summary": "현재 주가($215.51)가 그레이엄 적정가($94.47) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 133.45,
+      "current_price": 215.51,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 166.19,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 94.47,
+        "upside_pct": -56.16,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 330.08
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 64.75
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 124.04,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 94.47,
+        "upside_pct": -56.16,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROE 40.09% (기간 평균 -44.17%)로 양호하나, 부채 수준(D/E 1.44) 및 장기 지속성을 점검해야 합니다.",
+      "current_roe_pct": 40.09,
+      "avg_roe_pct": -44.17,
+      "std_roe_pct": 55.72,
+      "debt_to_equity": 1.44,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": -111.0,
+          "debt_to_equity": 5.44
+        },
+        {
+          "period": "FY 2022",
+          "roe": -107.57,
+          "debt_to_equity": 2.72
+        },
+        {
+          "period": "FY 2023",
+          "roe": -68.47,
+          "debt_to_equity": 2.8
+        },
+        {
+          "period": "FY 2024",
+          "roe": -4.92,
+          "debt_to_equity": 2.62
+        },
+        {
+          "period": "FY 2025",
+          "roe": -12.65,
+          "debt_to_equity": 3.78
+        },
+        {
+          "period": "Current",
+          "roe": 39.61,
+          "debt_to_equity": 1.42
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 11.15% (기간 평균 11.15%) → [경쟁력 있는 기업 (10~15%)]",
+      "current_roic_pct": 11.15,
+      "avg_roic_pct": 11.15,
+      "grade": "경쟁력 있는 기업 (10~15%)",
+      "history": []
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/be/",
+      "financials": "https://stockanalysis.com/stocks/be/financials/",
+      "ratios": "https://stockanalysis.com/stocks/be/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/be/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=BE",
+    "yahoo_finance": "https://finance.yahoo.com/quote/BE/"
+  },
+  "name_ko": null,
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "Bloom Energy Corporation (BE) — Industrials / Electrical Equipment & Parts",
+    "business_overview": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales",
+    "recent_issues": [
+      {
+        "title": "블룸 에너지 3분기 매출 138% 증가…연간 실적 전망 상향 - 데이터투자",
+        "detail": "출처: 데이터투자 (Fri, 23 Oct 2026)"
+      },
+      {
+        "title": "BE|Bloom Energy Corp|가격:215.510|Chg%:-11.670 - TradingKey",
+        "detail": "출처: TradingKey (Thu, 22 Oct 2026)"
+      },
+      {
+        "title": "애널리스트, 낸시 펠로시 최근 주식 매수 40% 수익 전망 - BeInCrypto",
+        "detail": "출처: BeInCrypto (Mon, 24 Aug 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 84.2%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "매수/강력 매수 비중은 58.6%이나, 보유(Hold) 또는 매도(6.9%) 의견 추이를 주시할 필요가 있습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 84.2%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "매수/강력 매수 비중은 58.6%이나, 보유(Hold) 또는 매도(6.9%) 의견 추이를 주시할 필요가 있습니다.",
+      "long_term": "현재 ROIC 11.15% (기간 평균 11.15%) → [경쟁력 있는 기업 (10~15%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [
+      {
+        "form": "10-Q",
+        "date": "2026-10-22",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-22",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/be-20261022.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-07-28",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050247/be-20260630.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-28",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050150/be-20260728.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-09",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026047734/be-20260709.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-06-17",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526274388/d100413d8k.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+        "publisher": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/bloom-energy-makes-the-power-vertiv-protects-it-which-part-of-the-ai-data-center-power-stack-has-more-to-gain/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Why FuelCell Energy Stock Surged 28.6% This Week",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/coverage/market-movers/2026/12/06/why-fuelcell-energy-stock-surged-28-6-this-week/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Dear FuelCell Energy Stock Fans, Mark Your Calendars for December 17",
+        "publisher": "Barchart",
+        "url": "https://www.barchart.com/story/news/9161818/dear-fuelcell-energy-stock-fans-mark-your-calendars-for-december-17",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/06/bloom-energy-vs-constellation-energy-which-energy-stock-is-a-better-buy/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "BLOOM ENERGY CORP (BE.NE) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+        "publisher": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kSzBkMXlUNGdybnJwMHNHTWV0YU9HT0NDVzNka0xHZ2M1WTlJbUlMelJjUXpINUFDV1VSQ09pMEtpc1NCTFRyaG51NGd3cTE2QXRJRDNSRlJiWkU2am9Z?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "Bloom Energy Corporation Stock 12‑Month Price Target Cut to $286.19, Implies 27% Upside - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUjVITUxqV2Jqa0pjUmRZT2Zydzl1RTdxbC1JeHVZcnZMZGlMeVZLQ3ZVX1JiSHpZbHFyN19JNkJGNHYtNGMwTFJRWEFqUU1kd0o0aV9NRE9faWp6aFJkREdxZWt4N0JVbmdtSGFMSGs4SUV6cWJxaHY4ZmJZQnhrMkJHNEpwU19lUEtFQVFBdUFkTFhvOFRvMlV2cGZuc045WlJQY0JvZkR2b1R6cnRRMmo4TG9Ha0VteUxPMWpYV01SN1JwT2xLUnR3c01VMDdUa0FmWTNXRzF5LWRhT05v?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "블룸 에너지 3분기 매출 138% 증가…연간 실적 전망 상향 - 데이터투자",
+        "publisher": "데이터투자",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2N0NtZDQxSEFIbTdQa04xRzJ5Wk1tVTE0c1lUdEpoVnkyRG9aejVucnVIb3AxWnQ0eTFwRWJsclVZX2xvUEwweGhGd2dHVFpmcm43VG96ZWREVjdTQkVteVZFUkc5NWxucXdCMDJ3RUZQZEE?oc=5",
+        "date": "Fri, 23 Oct 2026"
+      },
+      {
+        "title": "BE|Bloom Energy Corp|가격:215.510|Chg%:-11.670 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bHBVaVZyOVQ5ejVjZTdMaWtqalJQX1FNd0pIX3ZNa2M0ckROVjB2T3BzdU9OQkg1YnpQSE55WG0waEVzZjdKNk1FMjlLT2pwLWFxcm5tZXdjOVE?oc=5",
+        "date": "Thu, 22 Oct 2026"
+      },
+      {
+        "title": "애널리스트, 낸시 펠로시 최근 주식 매수 40% 수익 전망 - BeInCrypto",
+        "publisher": "BeInCrypto",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4blNIOVFhcjBpS2JSWGFXdXNUYzVxZUVwOGxHbVlnVUUtU1d1VVZFQVRDQ2haTU1pNHg2X01PajNSZnh1RnYtU3ljN1RVX0hKalp0ZTBpdmJGNkphTVI2UUhHaGFmT3Y0dGpFZ2FRNmMyekwy?oc=5",
+        "date": "Mon, 24 Aug 2026"
+      },
+      {
+        "title": "Bloom Energy Stock Just Posted Its First $1 Billion Quarter. Here’s What Analysts and Numbers Show - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXpzQzgxX2tvSDdqRXRpMW5kMnhDQWZVVUhSY1cxbFRkOTNQbGFKaGhybk5xdkFCdlF4S3ZyV1hlS0g3anF3aUFJWWRyX0ttdnJZVU9rejZmTV9xOWNFWjgxdi1YR0NJRnJ1WW5KVEdtOUVqNHJMSWtDLVZEdHZHN3JDek1hb2NSWEZCcDdnbzJWOW9adnNRTTg2YWJHd044OUVaLVhoTUR3QjRCb0NURkFOeC1lSzNveVc4al9YS2ZRZw?oc=5",
+        "date": "Thu, 06 Aug 2026"
+      },
+      {
+        "title": "블룸 에너지, 2분기 매출 10억 달러 돌파 '역대 최대'…연간 전망치 상향 - 데이터투자",
+        "publisher": "데이터투자",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVlJ2Ympha052WF9MM19hTEJFOUswZmZBejgya09hUnVSMy1VdE9FOU1qYXRHTUJ3aTZtbUZDczFlQ1NGbnV0VVcyZ3pCZ0IyM0U1c2EweDliY0dFeXhoMVlNTjYtanFkMGhfbTRxbmszLTA?oc=5",
+        "date": "Wed, 29 Jul 2026"
+      },
+      {
+        "title": "씽크풀 : 비나텍(126340)저점을 줄때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략. - ThinkPool",
+        "publisher": "ThinkPool",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPR0JFQWhDcnFwRDFBUFVadEYzUUNUZjVyMzJkMVMxV0QtQk5JclJMRnpfS2xzSWNNc3JFTm9rRExMOER4U3d2dTVSN2RHbnFpUy1UQmFUTmN1dTZE?oc=5",
+        "date": "Tue, 07 Jul 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 08:25 UTC",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}
