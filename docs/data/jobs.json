@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-07 07:55 UTC",
+  "updated_at": "2026-12-07 08:02 UTC",
   "jobs": [
+    {
+      "ticker": "278470.KS",
+      "name": "에이피알",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-07 08:02 UTC"
+    },
     {
       "ticker": "000660.KS",
       "name": "SK하이닉스",

@@ -1,0 +1,498 @@
+{
+  "ticker": "278470.KS",
+  "generated_at": "2026-12-07 08:01 UTC",
+  "profile": {
+    "short_name": "APR",
+    "long_name": "APR Co., Ltd.",
+    "exchange": "KSC",
+    "sector": "Consumer Defensive",
+    "industry": "Household & Personal Products",
+    "website": "https://www.apr-in.com",
+    "currency": "KRW",
+    "current_price": 303500.0,
+    "market_cap_usd_b": 11362.48,
+    "week52_high": 475000.0,
+    "week52_low": 210000.0,
+    "beta": 1.33,
+    "summary_en": "APR Co., Ltd. manufactures and sells cosmetic products for men and women. The company also offers medical cosmetics and diet products. In addition, it provides electronic beauty products; and clothes through its online store. Additionally, the company operates an instant photo booth. It sells its products under the APRILSKIN, medicube, GLAM.D Bio, Forment, and NDY brand names. APR Co., Ltd. was founded in 2014 and is based in Seoul, South Korea."
+  },
+  "scorecard": {
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 55.81%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 55.81,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 259146.0,
+          "revenue_growth_pct": 17.83,
+          "net_income_usd_m": 11399.0,
+          "eps": 324.2
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 397698.0,
+          "revenue_growth_pct": 53.46,
+          "net_income_usd_m": 28963.0,
+          "eps": 814.4
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 523809.0,
+          "revenue_growth_pct": 31.71,
+          "net_income_usd_m": 81546.0,
+          "eps": 2219.18
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 722754.0,
+          "revenue_growth_pct": 37.98,
+          "net_income_usd_m": 107590.0,
+          "eps": 2819.0
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 1527345.0,
+          "revenue_growth_pct": 111.32,
+          "net_income_usd_m": 289655.0,
+          "eps": 7718.0
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 2681638.0,
+          "revenue_growth_pct": 119.1,
+          "net_income_usd_m": 467752.0,
+          "eps": 12474.36
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 100.0,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 18,
+          "buy": 10,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 18,
+          "buy": 10,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 28
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 17,
+          "buy": 10,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 17,
+          "buy": 10,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 27
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 17,
+          "buy": 9,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 17,
+          "buy": 9,
+          "hold": 0,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        }
+      ],
+      "recent_actions": []
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 47.6%는 유의)",
+      "eps_spread_pct": 47.6,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 2966000.0,
+          "avg_usd_m": 3097158.59,
+          "high_usd_m": 3271700.0,
+          "growth_pct": 102.78,
+          "num_analysts": 26
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 3436000.0,
+          "avg_usd_m": 4261249.11,
+          "high_usd_m": 5134500.0,
+          "growth_pct": 37.59,
+          "num_analysts": 26
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 13139.3,
+          "avg": 14435.02,
+          "high": 15376.71,
+          "growth_pct": 87.03,
+          "num_analysts": 23
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 15622.6,
+          "avg": 20688.36,
+          "high": 25463.0,
+          "growth_pct": 43.32,
+          "num_analysts": 25
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 24.33배(Forward 14.67배)로 과거 평균(23.58배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 24.33,
+      "forward_pe": 14.67,
+      "historical_avg_pe": 23.58,
+      "history": [
+        {
+          "period": "FY 2024",
+          "pe": 17.31,
+          "forward_pe": 14.89
+        },
+        {
+          "period": "FY 2025",
+          "pe": 29.85,
+          "forward_pe": 25.7
+        },
+        {
+          "period": "Current",
+          "pe": 24.33,
+          "forward_pe": 16.11
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.36로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.36,
+      "dividend_yield_pct": 1.68,
+      "dividend_ttm_raw": null,
+      "history": [
+        {
+          "period": "FY 2024",
+          "peg": 0.83,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 0.44,
+          "dividend_yield": 2.2
+        },
+        {
+          "period": "Current",
+          "peg": 0.36,
+          "dividend_yield": 1.68
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 ₩466,346 (현재가 대비 +53.7%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 330000.0,
+        "average": 466346.0,
+        "median": 470000.0,
+        "high": 600000.0,
+        "upside_pct": 53.66,
+        "num_analysts": 26
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 115035.17,
+        "assumptions": {
+          "fcf_ttm_usd_b": 115.07,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -62.1
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.37,
+        "current_ratio": 2.3,
+        "fcf_margin_pct": 4.3
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가(₩729,747) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩303,500) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 24.33,
+      "current_price": 303500.0,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 63.72,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 729747.23,
+        "upside_pct": 140.44,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 87.03
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 43.32
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": false,
+        "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
+        "fair_per": null,
+        "fair_price": null,
+        "upside_pct": null,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 92.38% (기간 평균 53.08%), 부채비율 0.37로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 92.38,
+      "avg_roe_pct": 53.08,
+      "std_roe_pct": 24.64,
+      "debt_to_equity": 0.37,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 19.37,
+          "debt_to_equity": 0.44
+        },
+        {
+          "period": "FY 2022",
+          "roe": 35.05,
+          "debt_to_equity": 0.35
+        },
+        {
+          "period": "FY 2023",
+          "roe": 55.06,
+          "debt_to_equity": 0.11
+        },
+        {
+          "period": "FY 2024",
+          "roe": 41.34,
+          "debt_to_equity": 0.34
+        },
+        {
+          "period": "FY 2025",
+          "roe": 75.3,
+          "debt_to_equity": 0.23
+        },
+        {
+          "period": "Current",
+          "roe": 92.38,
+          "debt_to_equity": 0.37
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 86.77% (기간 평균 66.74%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 86.77,
+      "avg_roic_pct": 66.74,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 23.08
+        },
+        {
+          "period": "FY 2022",
+          "roic": 42.37
+        },
+        {
+          "period": "FY 2023",
+          "roic": 98.93
+        },
+        {
+          "period": "FY 2024",
+          "roic": 49.37
+        },
+        {
+          "period": "FY 2025",
+          "roic": 99.94
+        },
+        {
+          "period": "Current",
+          "roic": 86.77
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/quote/krx/278470/",
+      "financials": "https://stockanalysis.com/quote/krx/278470/financials/",
+      "ratios": "https://stockanalysis.com/quote/krx/278470/financials/ratios/",
+      "forecast": "https://stockanalysis.com/quote/krx/278470/forecast/"
+    },
+    "finviz": "https://finance.yahoo.com/quote/278470.KS/",
+    "yahoo_finance": "https://finance.yahoo.com/quote/278470.KS/"
+  },
+  "name_ko": "에이피알",
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "APR (278470.KS) — Consumer Defensive / Household & Personal Products",
+    "business_overview": "APR Co., Ltd. manufactures and sells cosmetic products for men and women. The company also offers medical cosmetics and diet products. In addition, it provides electronic beauty products; and clothes through its online store. Additionally, the company operates an instant photo booth. It sells its products under the APRILSKIN, medicube, GLAM.D Bio, Forment, and NDY brand names. APR Co., Ltd. was founded in 2014 and is based in Seoul, South Korea.",
+    "recent_issues": [
+      {
+        "title": "The 10 Beauty Brands That Won Black Friday on TikTok Shop",
+        "detail": "출처: WWD (2026-11-30)"
+      },
+      {
+        "title": "APR Co Ltd (XKRX:278470) (Q2 2026) Earnings Call Highlights: Record Revenue Surges 134% as ...",
+        "detail": "출처: GuruFocus.com (2026-08-05)"
+      },
+      {
+        "title": "APR Co Ltd (XKRX:278470) Q1 2026 Earnings Call Highlights: Record Revenue and Strategic ...",
+        "detail": "출처: GuruFocus.com (2026-05-08)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 47.6%는 유의)"
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 47.6%는 유의)"
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 86.77% (기간 평균 66.74%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "The 10 Beauty Brands That Won Black Friday on TikTok Shop",
+        "publisher": "WWD",
+        "url": "https://wwd.com/beauty-industry-news/beauty-features/tiktok-shop-sale-holiday-2026-beauty-medicube-top-brands-1239469943/",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "APR Co Ltd (XKRX:278470) (Q2 2026) Earnings Call Highlights: Record Revenue Surges 134% as ...",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apr-co-ltd-xkrx-278470-090026203.html",
+        "date": "2026-08-05"
+      },
+      {
+        "title": "APR Co Ltd (XKRX:278470) Q1 2026 Earnings Call Highlights: Record Revenue and Strategic ...",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apr-co-ltd-xkrx-278470-070114925.html",
+        "date": "2026-05-08"
+      },
+      {
+        "title": "APR Targets 3,200 Walmart Stores As Medicube Retail Push Accelerates",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apr-targets-3-200-walmart-184934117.html",
+        "date": "2026-05-07"
+      },
+      {
+        "title": "Asian Growth Stocks Insiders Favor With Up To 58% Revenue Growth",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asian-growth-stocks-insiders-favor-223814174.html",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "APR Reports All-Time High Quarterly Results in Q1 2026 -- Revenue of KRW 593.4B (up 123.0% YoY), OP of KRW 152.3B (up 173.7% YoY) - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnZPWWRPSk9nMEdVNU03QTZWdGd1SC0xaW92cVJWdEVYYURDdGFNeDRHMFFzR245MlZORUZhc3RZb0J0R0hRRjFzY1dUR2M4QmZoVEtzUHNRdGdIRWpqajEwZE8yNHc4ZkJ4b2xhU2NLUWQ1ajA3UmYxOUduc2p2Zm45c0kwNl8tYnVQczJLdjRfWkJkOGRRb0VsdE8?oc=5",
+        "date": "Thu, 07 May 2026"
+      },
+      {
+        "title": "APR Co., Ltd. (278470.KS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "publisher": "Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSE1sRldkR3BDX3FyQk5FOVlLazRxOVFVRUFuX2JiN3ZSRUU2ck5mTm9wdUhYX0thOG9QWFEyZzF4WVRmd1NQUy1LUDBXQ2szRl9Zd3IwVnU?oc=5",
+        "date": "Tue, 12 Mar 2024"
+      },
+      {
+        "title": "278470 Stock Price and Chart — KRX:278470 - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdFhZSUtrbnJERXJuX0dWZ3JkV0J5VVdOQ3Q0dW9Mb2FsRDI0UF9xTlowa3N4ZTNEb3FFUDhtbzVaNll2b0ZRT29ZVG05ZDNhQllycWwwNXhVR00?oc=5",
+        "date": "Sun, 25 Feb 2024"
+      }
+    ],
+    "news_ko": []
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 08:01 UTC",
+    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
+}

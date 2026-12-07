@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 07:55 UTC",
+  "updated_at": "2026-12-07 08:01 UTC",
   "reports": [
+    {
+      "ticker": "278470.KS",
+      "name": "APR",
+      "name_ko": "에이피알",
+      "sector": "Consumer Defensive",
+      "industry": "Household & Personal Products",
+      "currency": "KRW",
+      "current_price": 303500.0,
+      "market_cap_usd_b": 11362.48,
+      "generated_at": "2026-12-07 08:01 UTC",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 24.33,
+      "forward_pe": 14.67,
+      "peg": 0.36,
+      "roe_pct": 92.38,
+      "roic_pct": 86.77,
+      "target_price": 466346.0,
+      "target_upside_pct": 53.66,
+      "graham_price": 729747.23,
+      "one_liner": "APR (278470.KS) — Consumer Defensive / Household & Personal Products",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "000660.KS",
       "name": "SK hynix",
