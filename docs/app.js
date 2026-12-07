@@ -190,7 +190,7 @@ async function loadJobStatuses() {
     const headers = { Accept: "application/vnd.github+json" };
     if (cfg.token) headers.Authorization = `Bearer ${cfg.token}`;
     const res = await fetch(
-      `https://api.github.com/repos/${repo}/actions/workflows/analyze-stock.yml/runs?per_page=5`,
+      `https://api.github.com/repos/${repo}/actions/workflows/analyze-stock.yml/runs?per_page=10`,
       { headers }
     );
     if (res.ok) {
@@ -265,7 +265,7 @@ function renderJobsPanel() {
       <div class="job-row">
         <div class="job-info">
           <div class="job-title"><span class="badge badge-running">⏳ ${stText}</span> ${escHtml(run.display_title || "종목 리포트 분석")}</div>
-          <div class="muted small">실행 #${escHtml(run.run_number)} · 완료 시 목록이 자동으로 새로고침됩니다</div>
+          <div class="muted small">실행 #${escHtml(run.run_number)} · 여러 종목도 병렬 처리되며 완료 시 목록이 자동 갱신됩니다</div>
         </div>
         <div class="job-actions">
           ${runUrl ? `<a class="btn btn-outline btn-sm" href="${escHtml(runUrl)}" target="_blank" rel="noopener noreferrer">진행 로그</a>` : ""}

@@ -1,4 +1,5 @@
 name: Analyze Stock Report
+run-name: "종목 분석 · ${{ inputs.ticker }}"
 
 on:
   workflow_dispatch:
@@ -17,11 +18,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-
-# Serialize concurrent stock analyses so back-to-back requests never collide on git push
-concurrency:
-  group: "analyze-stock-queue"
-  cancel-in-progress: false
 
 jobs:
   analyze:
@@ -71,25 +67,85 @@ jobs:
             python scripts/analyze_stock.py "$INPUT_TICKER" --strict-review
           fi
 
-      - name: Commit and push updated report data and job status
+      - name: Safely merge and push report data (conflict-free retry)
         if: always()
         env:
           INPUT_TICKER: ${{ inputs.ticker }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/
-          if ! git diff --cached --quiet; then
+
+          # Snapshot our newly generated files outside git working tree
+          TMP_DIR=$(mktemp -d)
+          cp -r docs/data/reports "$TMP_DIR/reports"
+          cp docs/data/jobs.json "$TMP_DIR/jobs.json" 2>/dev/null || true
+
+          for attempt in 1 2 3 4 5 6; do
+            git fetch origin main
+            git reset --hard origin/main
+
+            # Copy only our changed/new report JSON(s) and merge jobs.json + rebuild index.json
+            python3 - "$TMP_DIR" << 'PY'
+          import json, shutil, sys
+          from pathlib import Path
+          tmp = Path(sys.argv[1])
+          dst_reports = Path("docs/data/reports")
+          dst_reports.mkdir(parents=True, exist_ok=True)
+          # Copy any report file that is newer or missing in origin/main
+          for src in (tmp / "reports").glob("*.json"):
+              dst = dst_reports / src.name
+              if not dst.exists():
+                  shutil.copy2(src, dst)
+              else:
+                  try:
+                      s_gen = json.loads(src.read_text(encoding="utf-8")).get("generated_at", "")
+                      d_gen = json.loads(dst.read_text(encoding="utf-8")).get("generated_at", "")
+                      if s_gen >= d_gen:
+                          shutil.copy2(src, dst)
+                  except Exception:
+                      shutil.copy2(src, dst)
+          # Merge jobs.json cleanly by ticker (keep latest updated_at per ticker)
+          tmp_jobs = tmp / "jobs.json"
+          dst_jobs = Path("docs/data/jobs.json")
+          merged = {}
+          for p in (dst_jobs, tmp_jobs):
+              if p.exists():
+                  try:
+                      for j in json.loads(p.read_text(encoding="utf-8")).get("jobs", []):
+                          tk = j.get("ticker")
+                          if not tk:
+                              continue
+                          prev = merged.get(tk)
+                          if not prev or str(j.get("updated_at", "")) >= str(prev.get("updated_at", "")):
+                              merged[tk] = j
+                  except Exception:
+                      pass
+          if merged:
+              jobs_list = sorted(merged.values(), key=lambda x: str(x.get("updated_at", "")), reverse=True)[:15]
+              dst_jobs.write_text(json.dumps({"updated_at": jobs_list[0].get("updated_at", ""), "jobs": jobs_list}, ensure_ascii=False, indent=2), encoding="utf-8")
+          PY
+
+            python scripts/rebuild_index.py
+            git add docs/data/
+            if git diff --cached --quiet; then
+              echo "No changes to commit."
+              break
+            fi
             git commit -m "report: analyze $INPUT_TICKER"
-            git pull --rebase origin main || true
-            git push
-          else
-            echo "No changes to commit."
-          fi
+            if git push origin HEAD:main; then
+              echo "Push succeeded on attempt $attempt."
+              break
+            fi
+            echo "Push raced with another job (attempt $attempt/6); retrying..."
+            sleep $((attempt * 2))
+          done
 
   deploy:
     needs: analyze
     if: always()
+    concurrency:
+      group: "pages"
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
