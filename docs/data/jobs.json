@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-07 04:05 UTC",
+  "jobs": [
+    {
+      "ticker": "009150.KS",
+      "name": "삼성전기",
+      "status": "success",
+      "reason": "삼성전기(009150.KS) 리포트 수집 및 배포 완료",
+      "updated_at": "2026-12-07 04:03 UTC"
+    }
+  ]
+}

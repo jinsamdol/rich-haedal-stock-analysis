@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ticker:
-        description: "Ticker or company name (e.g. AVGO, NVDA, ANT, 앤스로픽)"
+        description: "Ticker or company name (e.g. AVGO, NVDA, ANT, 005930.KS)"
         required: true
         type: string
       publish_notion:
@@ -15,10 +15,19 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+# Serialize concurrent stock analyses so back-to-back requests never collide on git push
+concurrency:
+  group: "analyze-stock-queue"
+  cancel-in-progress: false
 
 jobs:
   analyze:
     runs-on: ubuntu-latest
+    outputs:
+      analyze_outcome: ${{ steps.run_analyze.outcome }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -45,6 +54,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run 9-step stock analysis
+        id: run_analyze
+        continue-on-error: true
         env:
           INPUT_TICKER: ${{ inputs.ticker }}
           INPUT_PUBLISH_NOTION: ${{ inputs.publish_notion }}
@@ -60,7 +71,8 @@ jobs:
             python scripts/analyze_stock.py "$INPUT_TICKER" --strict-review
           fi
 
-      - name: Commit and push updated report data
+      - name: Commit and push updated report data and job status
+        if: always()
         env:
           INPUT_TICKER: ${{ inputs.ticker }}
         run: |
@@ -69,7 +81,35 @@ jobs:
           git add docs/data/
           if ! git diff --cached --quiet; then
             git commit -m "report: analyze $INPUT_TICKER"
+            git pull --rebase origin main || true
             git push
           else
             echo "No changes to commit."
           fi
+
+  deploy:
+    needs: analyze
+    if: always()
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v6
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "docs"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+      - name: Propagate analyze failure status if any
+        if: needs.analyze.outputs.analyze_outcome == 'failure'
+        run: |
+          echo "Stock analysis failed (error reason recorded in docs/data/jobs.json and deployed to UI)."
+          exit 1

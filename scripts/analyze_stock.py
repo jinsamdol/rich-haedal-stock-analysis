@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -27,6 +28,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "docs" / "data"
 REPORTS_DIR = DATA_DIR / "reports"
 INDEX_PATH = DATA_DIR / "index.json"
+JOBS_PATH = DATA_DIR / "jobs.json"
 
 KOREAN_TICKER_MAP = {
     "앤스로픽": "ANT",
@@ -175,6 +177,31 @@ def lookup_korean_name(ticker: str) -> str | None:
     return None
 
 
+def record_job_status(ticker: str, name: str, status: str, reason: str = "") -> None:
+    """Persist latest job outcome (success/error + reason) to docs/data/jobs.json for UI visibility."""
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    existing: list[dict] = []
+    if JOBS_PATH.exists():
+        try:
+            existing = json.loads(JOBS_PATH.read_text(encoding="utf-8")).get("jobs", [])
+        except Exception:
+            existing = []
+    entry = {
+        "ticker": ticker,
+        "name": name or ticker,
+        "status": status,  # "success" | "error"
+        "reason": reason[:300] if reason else "",
+        "updated_at": now,
+    }
+    filtered = [j for j in existing if j.get("ticker") != ticker]
+    filtered.insert(0, entry)
+    JOBS_PATH.write_text(
+        json.dumps({"updated_at": now, "jobs": filtered[:15]}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
 def update_index(report: dict) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -234,58 +261,72 @@ def main() -> None:
         ticker = resolve_ticker(args.query)
     except ValueError as exc:
         print(f"[error] {exc}", file=sys.stderr)
+        record_job_status(args.query.strip(), args.query.strip(), "error", str(exc))
         sys.exit(1)
 
-    print(f"[1/4] Collecting 9-step quantitative data for {ticker}...")
-    quant = build_quant_report(ticker)
+    display_ko = lookup_korean_name(ticker) or ticker
+    try:
+        print(f"[1/4] Collecting 9-step quantitative data for {ticker}...")
+        quant = build_quant_report(ticker)
 
-    # Guard against saving completely empty/invalid ticker reports
-    prof = quant["profile"]
-    if prof.get("current_price") is None and prof.get("market_cap_usd_b") is None and not quant["steps"]["step1_revenue"]["history"]:
-        print(f"[error] No valid market/financial data found for ticker '{ticker}'. Aborting.", file=sys.stderr)
+        # Guard against saving completely empty/invalid ticker reports
+        prof = quant["profile"]
+        if prof.get("current_price") is None and prof.get("market_cap_usd_b") is None and not quant["steps"]["step1_revenue"]["history"]:
+            msg = f"'{ticker}'의 시세 및 재무 데이터를 출처에서 찾지 못했습니다. 상장 여부 또는 티커를 확인해 주세요."
+            print(f"[error] {msg}", file=sys.stderr)
+            record_job_status(ticker, display_ko, "error", msg)
+            sys.exit(1)
+
+        override_qual = None
+        if args.qual_file:
+            override_qual = json.loads(Path(args.qual_file).read_text(encoding="utf-8"))
+
+        print(f"[2/4] Collecting SEC IR / brokerage news & qualitative analysis for {ticker}...")
+        qual = build_qual_report(quant, override_qual=override_qual)
+
+        expose_notion_url = os.getenv("EXPOSE_NOTION_URL", "false").strip().lower() == "true"
+        report = {
+            **quant,
+            "name_ko": lookup_korean_name(ticker),
+            "qualitative": qual,
+            "notion_published": bool(args.notion_url),
+            "notion_url": args.notion_url if expose_notion_url else None,
+        }
+        report.pop("raw_news", None)
+
+        print(f"[3/5] Running pre-deploy source & content review for {ticker}...")
+        rev = review_report(report)
+        report["review"] = rev
+        print(f"      Review result: {rev['status']} ({rev['reviewer']}) — {rev['summary']}")
+        if args.strict_review and rev["status"] == "fail":
+            issue_txt = "; ".join(f"[{i.get('section')}] {i.get('detail')}" for i in rev.get("issues", [])[:3])
+            msg = f"배포 전 자동 검토(Gemini/규칙)에서 오류가 발견되어 차단됨: {issue_txt or rev.get('summary')}"
+            print(f"[error] {msg}", file=sys.stderr)
+            record_job_status(ticker, report.get("name_ko") or prof.get("short_name") or ticker, "error", msg)
+            sys.exit(1)
+
+        if args.publish_notion:
+            print(f"[4/5] Publishing {ticker} report to Notion...")
+            url = publish_to_notion(report)
+            if url:
+                report["notion_published"] = True
+                report["notion_url"] = url if expose_notion_url else None
+        else:
+            print("[4/5] Skipping Notion API publish (--publish-notion not set).")
+
+        REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+        out_path = REPORTS_DIR / f"{ticker}.json"
+        out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+        update_index(report)
+        record_job_status(ticker, report.get("name_ko") or prof.get("short_name") or ticker, "success", rev.get("summary", ""))
+        print(f"[5/5] Saved report -> {out_path} and updated {INDEX_PATH}")
+    except SystemExit:
+        raise
+    except Exception as exc:
+        msg = f"분석 처리 중 예외 발생 ({type(exc).__name__}): {str(exc)[:180]}"
+        print(f"[error] {msg}", file=sys.stderr)
+        record_job_status(ticker, display_ko, "error", msg)
         sys.exit(1)
-
-    override_qual = None
-    if args.qual_file:
-        override_qual = json.loads(Path(args.qual_file).read_text(encoding="utf-8"))
-
-    print(f"[2/4] Collecting SEC IR / brokerage news & qualitative analysis for {ticker}...")
-    qual = build_qual_report(quant, override_qual=override_qual)
-
-    expose_notion_url = os.getenv("EXPOSE_NOTION_URL", "false").strip().lower() == "true"
-    report = {
-        **quant,
-        "name_ko": lookup_korean_name(ticker),
-        "qualitative": qual,
-        "notion_published": bool(args.notion_url),
-        "notion_url": args.notion_url if expose_notion_url else None,
-    }
-    report.pop("raw_news", None)
-
-    print(f"[3/5] Running pre-deploy source & content review for {ticker}...")
-    rev = review_report(report)
-    report["review"] = rev
-    print(f"      Review result: {rev['status']} ({rev['reviewer']}) — {rev['summary']}")
-    if args.strict_review and rev["status"] == "fail":
-        print("[error] Pre-deploy review failed (--strict-review). Report was NOT saved or published.", file=sys.stderr)
-        for item in rev.get("issues", []):
-            print(f"  - [{item.get('severity')}] {item.get('section')}: {item.get('detail')}", file=sys.stderr)
-        sys.exit(1)
-
-    if args.publish_notion:
-        print(f"[4/5] Publishing {ticker} report to Notion...")
-        url = publish_to_notion(report)
-        if url:
-            report["notion_published"] = True
-            report["notion_url"] = url if expose_notion_url else None
-    else:
-        print("[4/5] Skipping Notion API publish (--publish-notion not set).")
-
-    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = REPORTS_DIR / f"{ticker}.json"
-    out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    update_index(report)
-    print(f"[5/5] Saved report -> {out_path} and updated {INDEX_PATH}")
 
 
 if __name__ == "__main__":

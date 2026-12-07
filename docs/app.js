@@ -7,6 +7,10 @@ const STATE = {
   selectedSymbol: null,
   acMatches: [],
   acActiveIdx: -1,
+  jobs: [],
+  ghRuns: [],
+  pendingTickers: [],
+  pollTimer: null,
 };
 
 const STATUS_META = {
@@ -165,6 +169,155 @@ function getActiveStatusBanner() {
     if (detailBanner) return detailBanner;
   }
   return document.getElementById("triggerStatus");
+}
+
+const DEFAULT_PUBLIC_REPO = "jinsamdol/rich-haedal-stock-analysis";
+
+async function loadJobStatuses() {
+  try {
+    const res = await fetch(`./data/jobs.json?t=${Date.now()}`);
+    if (res.ok) {
+      const json = await res.json();
+      STATE.jobs = Array.isArray(json?.jobs) ? json.jobs : [];
+    }
+  } catch {
+    STATE.jobs = [];
+  }
+
+  const cfg = getGhConfig();
+  const repo = normalizeRepoInput(cfg.repo) || DEFAULT_PUBLIC_REPO;
+  try {
+    const headers = { Accept: "application/vnd.github+json" };
+    if (cfg.token) headers.Authorization = `Bearer ${cfg.token}`;
+    const res = await fetch(
+      `https://api.github.com/repos/${repo}/actions/workflows/analyze-stock.yml/runs?per_page=5`,
+      { headers }
+    );
+    if (res.ok) {
+      const json = await res.json();
+      STATE.ghRuns = Array.isArray(json?.workflow_runs) ? json.workflow_runs : [];
+    }
+  } catch {
+    // Ignore rate-limit or offline errors gracefully
+  }
+
+  const hasActiveRun = STATE.ghRuns.some((r) => r.status === "queued" || r.status === "in_progress");
+  if (!hasActiveRun && STATE.pendingTickers.length) {
+    STATE.pendingTickers = [];
+    loadIndex();
+  }
+
+  renderJobsPanel();
+
+  if (STATE.pollTimer) {
+    clearTimeout(STATE.pollTimer);
+    STATE.pollTimer = null;
+  }
+  if (hasActiveRun || STATE.pendingTickers.length) {
+    STATE.pollTimer = setTimeout(loadJobStatuses, 10000);
+  }
+}
+
+function renderJobsPanel() {
+  const panel = document.getElementById("jobsPanel");
+  if (!panel) return;
+
+  const activeRuns = STATE.ghRuns.filter((r) => r.status === "queued" || r.status === "in_progress");
+  const failedRuns = STATE.ghRuns.filter((r) => r.status === "completed" && r.conclusion === "failure").slice(0, 2);
+  const errorJobs = STATE.jobs.filter((j) => j.status === "error").slice(0, 3);
+  const recentSuccess = STATE.jobs.filter((j) => j.status === "success").slice(0, 2);
+
+  const rows = [];
+
+  for (const tk of STATE.pendingTickers) {
+    const label = getDisplayName(tk, tk);
+    rows.push(`
+      <div class="job-row">
+        <div class="job-info">
+          <div class="job-title"><span class="badge badge-running">⏳ 만들어지는 중</span> ${escHtml(label)} (${escHtml(tk)})</div>
+          <div class="muted small">GitHub Actions 분석 · 검토 · Pages 자동 배포 진행 중 (완료 시 자동 갱신됩니다)</div>
+        </div>
+      </div>`);
+  }
+
+  for (const run of activeRuns) {
+    const runUrl = safeUrl(run.html_url);
+    const stText = run.status === "queued" ? "대기 중" : "분석 · 배포 중";
+    rows.push(`
+      <div class="job-row">
+        <div class="job-info">
+          <div class="job-title"><span class="badge badge-running">⏳ ${stText}</span> ${escHtml(run.display_title || "종목 리포트 분석")}</div>
+          <div class="muted small">실행 #${escHtml(run.run_number)} · 완료 시 목록이 자동으로 새로고침됩니다</div>
+        </div>
+        <div class="job-actions">
+          ${runUrl ? `<a class="btn btn-outline btn-sm" href="${escHtml(runUrl)}" target="_blank" rel="noopener noreferrer">진행 로그</a>` : ""}
+        </div>
+      </div>`);
+  }
+
+  for (const j of errorJobs) {
+    const tk = String(j.ticker || "");
+    const label = getDisplayName(tk, j.name);
+    rows.push(`
+      <div class="job-row">
+        <div class="job-info">
+          <div class="job-title"><span class="badge badge-fail">❌ 오류</span> ${escHtml(label)} (${escHtml(tk)}) <span class="muted small">${escHtml(j.updated_at || "")}</span></div>
+          <div class="job-reason">오류 원인: ${escHtml(j.reason || "알 수 없는 오류가 발생했습니다.")}</div>
+        </div>
+        <div class="job-actions">
+          <button type="button" class="btn btn-outline btn-sm" data-action="reanalyze" data-ticker="${escHtml(tk)}">🔄 재분석</button>
+        </div>
+      </div>`);
+  }
+
+  if (!errorJobs.length && failedRuns.length) {
+    for (const run of failedRuns) {
+      const runUrl = safeUrl(run.html_url);
+      rows.push(`
+        <div class="job-row">
+          <div class="job-info">
+            <div class="job-title"><span class="badge badge-fail">❌ 최근 실행 오류</span> ${escHtml(run.display_title || "Analyze Stock Report")} (#${escHtml(run.run_number)})</div>
+            <div class="job-reason">이전 워크플로우 실행 중 오류가 발생했습니다. 로그에서 상세 원인을 확인하세요.</div>
+          </div>
+          <div class="job-actions">
+            ${runUrl ? `<a class="btn btn-outline btn-sm" href="${escHtml(runUrl)}" target="_blank" rel="noopener noreferrer">오류 로그 보기</a>` : ""}
+          </div>
+        </div>`);
+    }
+  }
+
+  for (const j of recentSuccess) {
+    const tk = String(j.ticker || "");
+    const label = getDisplayName(tk, j.name);
+    rows.push(`
+      <div class="job-row">
+        <div class="job-info">
+          <div class="job-title"><span class="badge badge-pass">✅ 만들어짐</span> ${escHtml(label)} (${escHtml(tk)}) <span class="muted small">${escHtml(j.updated_at || "")}</span></div>
+          ${j.reason ? `<div class="muted small">${escHtml(j.reason)}</div>` : ""}
+        </div>
+        <div class="job-actions">
+          <a class="btn btn-outline btn-sm" href="#/report/${encodeURIComponent(tk)}">리포트 보기</a>
+        </div>
+      </div>`);
+  }
+
+  if (!rows.length) {
+    panel.classList.add("hidden");
+    panel.innerHTML = "";
+    return;
+  }
+
+  panel.innerHTML = `
+    <div class="card-head" style="margin-bottom:10px;">
+      <h3>⏱️ 최근 분석 작업 상태</h3>
+      <button type="button" class="btn btn-ghost btn-sm" id="btnRefreshJobs">새로고침</button>
+    </div>
+    <div class="jobs-list">${rows.join("")}</div>`;
+  panel.classList.remove("hidden");
+  document.getElementById("btnRefreshJobs")?.addEventListener("click", () => {
+    loadJobStatuses();
+    loadIndex();
+  });
 }
 
 async function loadIndex() {
@@ -981,8 +1134,11 @@ async function triggerAnalyze(tickerInput) {
     if (res.status === 204) {
       const actionsHref = safeUrl(`https://github.com/${repoPath}/actions`);
       if (banner) {
-        banner.innerHTML = `✅ <strong>${tkEsc}</strong> 리포트 조사가 시작되었습니다! 약 1~2분 뒤 완료되면 이 페이지에 자동 반영됩니다.${actionsHref ? ` <a href="${escHtml(actionsHref)}" target="_blank" rel="noopener">GitHub Actions 진행 상황 보기 →</a>` : ""}`;
+        banner.innerHTML = `✅ <strong>${tkEsc}</strong> 리포트 조사가 시작되었습니다! 분석 · 검토 · Pages 자동 배포까지 약 1분 소요되며, 아래 상태 패널에서 실시간으로 확인할 수 있습니다.${actionsHref ? ` <a href="${escHtml(actionsHref)}" target="_blank" rel="noopener noreferrer">GitHub Actions 진행 상황 보기 →</a>` : ""}`;
       }
+      if (!STATE.pendingTickers.includes(ticker)) STATE.pendingTickers.unshift(ticker);
+      renderJobsPanel();
+      setTimeout(loadJobStatuses, 4000);
     } else {
       const errTxt = await res.text();
       if (banner) {
@@ -1324,5 +1480,6 @@ document.addEventListener("DOMContentLoaded", () => {
   Promise.all([loadSymbols(), loadIndex()]).then(() => {
     renderDashboard();
     handleRoute();
+    loadJobStatuses();
   });
 });

@@ -226,6 +226,32 @@ a:hover { text-decoration: underline; }
 }
 .status-banner-light a { color: var(--primary); }
 
+/* Live Job Status Panel */
+.jobs-panel {
+  padding: 16px 20px;
+  margin-bottom: 22px;
+}
+.jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.job-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-alt);
+  flex-wrap: wrap;
+}
+.job-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.job-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-weight: 700; font-size: 0.9rem; }
+.job-reason { font-size: 0.82rem; color: var(--fail-fg); }
+.job-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.badge-running { background: #dbeafe; color: #1d4ed8; }
+
 /* Section Header & Filters */
 .section-header {
   display: flex;
