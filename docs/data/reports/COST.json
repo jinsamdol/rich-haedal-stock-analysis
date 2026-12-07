@@ -1,0 +1,648 @@
+{
+  "ticker": "COST",
+  "generated_at": "2026-12-08 01:34 KST",
+  "profile": {
+    "short_name": "Costco Wholesale Corporation",
+    "long_name": "Costco Wholesale Corporation",
+    "exchange": "NMS",
+    "sector": "Consumer Defensive",
+    "industry": "Discount Stores",
+    "website": "https://www.costco.com",
+    "currency": "USD",
+    "current_price": 1106.03,
+    "market_cap_usd_b": 490.11,
+    "week52_high": 1123.67,
+    "week52_low": 844.06,
+    "beta": 0.81,
+    "summary_en": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the company operates e-commerce sites; and offers branded and private-label products in various categories. The company was formerly known as Costco Companies, Inc. and changed its name to Costco Wholesale Corporation in August 1999. Costco Wholesale Corporation was founded in 1976 and is based in Issaquah, Washington."
+  },
+  "scorecard": {
+    "pass": 3,
+    "warn": 4,
+    "fail": 2,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 7.51%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 7.51,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 226954.0,
+          "revenue_growth_pct": 15.83,
+          "net_income_usd_m": 5844.0,
+          "eps": 13.14
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 242290.0,
+          "revenue_growth_pct": 6.76,
+          "net_income_usd_m": 6292.0,
+          "eps": 14.16
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 254453.0,
+          "revenue_growth_pct": 5.02,
+          "net_income_usd_m": 7367.0,
+          "eps": 16.56
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 275235.0,
+          "revenue_growth_pct": 8.17,
+          "net_income_usd_m": 8099.0,
+          "eps": 18.21
+        },
+        {
+          "period": "FY 2026",
+          "revenue_usd_m": 303154.0,
+          "revenue_growth_pct": 10.14,
+          "net_income_usd_m": 9226.0,
+          "eps": 20.76
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 303154.0,
+          "revenue_growth_pct": 10.14,
+          "net_income_usd_m": 9226.0,
+          "eps": 20.76
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "warn",
+      "summary": "매수/강력 매수 비중은 59.5%이나, 보유(Hold) 또는 매도(4.8%) 의견 추이를 주시할 필요가 있습니다.",
+      "latest_buy_share_pct": 59.5,
+      "latest_sell_share_pct": 4.8,
+      "monthly": [
+        {
+          "month": "Jun '26",
+          "strong_buy": 19,
+          "buy": 3,
+          "hold": 13,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 37
+        },
+        {
+          "month": "Jul '26",
+          "strong_buy": 19,
+          "buy": 4,
+          "hold": 14,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 39
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 19,
+          "buy": 4,
+          "hold": 14,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 39
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 20,
+          "buy": 4,
+          "hold": 13,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 39
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 21,
+          "buy": 5,
+          "hold": 13,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 41
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 20,
+          "buy": 5,
+          "hold": 15,
+          "sell": 1,
+          "strong_sell": 1,
+          "total": 42
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "UBS",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$1,275",
+          "upside": "+15.27%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "BTIG",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$1,275",
+          "upside": "+15.27%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "RBC Capital",
+          "rating": "Hold",
+          "action": "Reiterates",
+          "price_target": "$1,000 → $1,003",
+          "upside": "-9.32%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "Bank of America Securities",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$1,257 → $1,260",
+          "upside": "+13.91%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Wells Fargo",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$950 → $1,050",
+          "upside": "-5.07%",
+          "date": "Dec 3, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다.",
+      "eps_spread_pct": 8.1,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 321968.0,
+          "avg_usd_m": 329874.98,
+          "high_usd_m": 340133.0,
+          "growth_pct": 8.81,
+          "num_analysts": 36
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 342228.0,
+          "avg_usd_m": 355457.58,
+          "high_usd_m": 365861.3,
+          "growth_pct": 7.76,
+          "num_analysts": 33
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 22.24,
+          "avg": 22.83,
+          "high": 23.98,
+          "growth_pct": 9.99,
+          "num_analysts": 33
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 24.25,
+          "avg": 25.16,
+          "high": 26.29,
+          "growth_pct": 10.18,
+          "num_analysts": 31
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "warn",
+      "summary": "현재 PER 53.28배(과거 평균 45.89배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
+      "current_pe": 53.28,
+      "forward_pe": 44.06,
+      "historical_avg_pe": 45.89,
+      "history": [
+        {
+          "period": "FY 2022",
+          "pe": 40.31,
+          "forward_pe": 38.18
+        },
+        {
+          "period": "FY 2023",
+          "pe": 38.33,
+          "forward_pe": 35.33
+        },
+        {
+          "period": "FY 2024",
+          "pe": 53.7,
+          "forward_pe": 51.99
+        },
+        {
+          "period": "FY 2025",
+          "pe": 51.65,
+          "forward_pe": 48.66
+        },
+        {
+          "period": "FY 2026",
+          "pe": 45.45,
+          "forward_pe": 43.14
+        },
+        {
+          "period": "Current",
+          "pe": 53.28,
+          "forward_pe": 48.55
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "fail",
+      "summary": "현재 PEG 4.47로 기준(≤ 1.0) 불충족. 기대 성장률 대비 주가 부담이 큰 구간입니다.",
+      "current_peg": 4.47,
+      "dividend_yield_pct": 0.53,
+      "dividend_ttm_raw": "5.55 (0.50%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "peg": 3.23,
+          "dividend_yield": 0.64
+        },
+        {
+          "period": "FY 2023",
+          "peg": 3.52,
+          "dividend_yield": 0.7
+        },
+        {
+          "period": "FY 2024",
+          "peg": 5.64,
+          "dividend_yield": 0.49
+        },
+        {
+          "period": "FY 2025",
+          "peg": 5.34,
+          "dividend_yield": 0.52
+        },
+        {
+          "period": "FY 2026",
+          "peg": 3.99,
+          "dividend_yield": 0.59
+        },
+        {
+          "period": "Current",
+          "peg": 4.58,
+          "dividend_yield": 0.53
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "warn",
+      "summary": "애널리스트 평균 목표주가 $1,100.00 (현재가 대비 -0.6%)로 적정가 부근에서 거래 중입니다.",
+      "analyst_target": {
+        "low": 770.0,
+        "average": 1100.0,
+        "median": 1115.0,
+        "high": 1315.0,
+        "upside_pct": -0.55,
+        "num_analysts": 35
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 347.38,
+        "assumptions": {
+          "fcf_ttm_usd_b": 6.75,
+          "growth_rate_used_pct": 9.8,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 9.8% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -68.59
+      },
+      "financial_health": {
+        "grade": "보통",
+        "debt_to_equity": 0.28,
+        "current_ratio": 1.06,
+        "fcf_margin_pct": 2.2
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "fail",
+      "summary": "현재 주가($1,106.03)가 그레이엄 적정가($585.40)를 크게 상회합니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 53.28,
+      "current_price": 1106.03,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 10.08,
+        "growth_used_pct": 10.08,
+        "capped": false,
+        "fair_per": 28.66,
+        "fair_price": 594.95,
+        "upside_pct": -46.21,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 9.99
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 10.18
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 9.85,
+        "growth_used_pct": 9.85,
+        "capped": false,
+        "fair_per": 28.2,
+        "fair_price": 585.4,
+        "upside_pct": -47.07,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 28.4% (기간 평균 29.31%), 부채비율 0.28로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 28.4,
+      "avg_roe_pct": 29.31,
+      "std_roe_pct": 1.24,
+      "debt_to_equity": 0.28,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2022",
+          "roe": 30.55,
+          "debt_to_equity": 0.53
+        },
+        {
+          "period": "FY 2023",
+          "roe": 27.53,
+          "debt_to_equity": 0.42
+        },
+        {
+          "period": "FY 2024",
+          "roe": 30.27,
+          "debt_to_equity": 0.42
+        },
+        {
+          "period": "FY 2025",
+          "roe": 30.69,
+          "debt_to_equity": 0.34
+        },
+        {
+          "period": "FY 2026",
+          "roe": 28.4,
+          "debt_to_equity": 0.28
+        },
+        {
+          "period": "Current",
+          "roe": 28.4,
+          "debt_to_equity": 0.28
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 35.75% (기간 평균 33.4%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 35.75,
+      "avg_roic_pct": 33.4,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": 31.57
+        },
+        {
+          "period": "FY 2023",
+          "roic": 30.86
+        },
+        {
+          "period": "FY 2024",
+          "roic": 32.83
+        },
+        {
+          "period": "FY 2025",
+          "roic": 33.62
+        },
+        {
+          "period": "FY 2026",
+          "roic": 35.75
+        },
+        {
+          "period": "Current",
+          "roic": 35.75
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/cost/",
+      "financials": "https://stockanalysis.com/stocks/cost/financials/",
+      "ratios": "https://stockanalysis.com/stocks/cost/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/cost/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=COST",
+    "yahoo_finance": "https://finance.yahoo.com/quote/COST/"
+  },
+  "name_ko": "코스트코",
+  "qualitative": {
+    "one_liner": "강력한 회원제 팬덤과 높은 ROIC(35.8%) 기반의 독보적 경제적 해자, 단 높은 밸류에이션 부담이 공존하는 초우량 유통 공룡",
+    "business_overview": "코스트코는 전 세계 주요 국가에서 회원제 창고형 할인매장을 운영하며, 유료 멤버십 피(Fee)와 고품질 PB 브랜드인 '커클랜드 Signature'를 바탕으로 압도적인 가격 경쟁력을 제공합니다. 낮은 상품 마진율에도 불구하고 높은 고객 충성도와 자공선순환 구조를 통해 안정적인 영업현금흐름을 창출하는 독보적 유통 비즈니스 모델을 보유하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "Q1 실적 발표 앞두고 동일매장매출(SSSG) 11% 급증 모멘텀",
+        "detail": "1분기 동일매장매출이 11% 증가하며 강력한 소비 수요를 증명했습니다. 오는 12월 10일 예정된 Q1 실적 발표(EPS 예상치 $4.94)를 앞두고 주유소 고객 유인 효과와 연말 연시 대목 시즌이 어우러져 실적 기대감이 높아지고 있습니다."
+      },
+      {
+        "title": "스웨덴 25년 장기 임대 계약 체결 등 글로벌 영토 확장",
+        "detail": "스웨덴 신규 창고형 매장에 대해 25년 장기 임대 계약을 체결하는 등 유럽 및 글로벌 시장 확장에 박차를 가하고 있습니다. 안정적인 북미 시장을 넘어 글로벌 신규 매장 출점을 통한 장기 성장 동력 확보를 지속하고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "높은 멀티플(PER 53.3배, PEG 4.47)에 따른 주가 부담",
+        "detail": "현재 PER은 53.28배로 과거 평균(45.89배) 및 그레이엄 적정가($585.40)를 크게 상회하고 있어 시장의 높은 성장 기대감이 선반영되어 있습니다. 실적 성장이 기대치에 미치지 못할 경우 밸류에이션 축소(디레이팅)로 인한 단기 주가 변동성이 확대될 수 있습니다."
+      },
+      {
+        "title": "이커머스 경쟁 심화 및 소비 심리 위축 리스크",
+        "detail": "월마트 등 주요 유통 기업들의 디지털 플랫폼 강화로 커머스 시장 내 점유율 경쟁이 치열해지고 있습니다. 경기 변동 시 소비자의 지출 패턴 변화와 디지털 전환 비용 증가는 얇은 상품 마진 구조에 부담 요인으로 작용할 수 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "멤버십 재신청률과 고마진 현금 흐름의 락인(Lock-in) 효과",
+        "detail": "압도적인 고객 충성도와 90%에 달하는 높은 연회비 갱신율을 바탕으로 안정적인 순이익을 확보하고 있습니다. 멤버십 피 상승과 신규 회원 유입은 경기 변동에도 흔들리지 않는 강력한 성장 버팀목입니다."
+      },
+      {
+        "title": "디지털 커머스 매출 가속화 및 해외 출점 가시성",
+        "detail": "연말연시 디지털 이커머스 채널의 성장세와 함께 주유소 등 부대사업을 통한 회원 신규 유입이 활발히 이뤄지고 있습니다. 온라인 옴니채널 강화와 글로벌 신규 매장 오픈이 중장기 톱라인 성장을 이끌 것입니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "ROIC 35.75%, ROE 28.4%에 달하는 독보적 펀더멘털과 경제적 해자 덕분에 시장에서 프리미엄 멀티플을 정당화받고 있습니다. 다만 현재 PER 53배 및 PEG 4.47 구간은 향후 EPS 성장이 강하게 받쳐주지 못할 경우 단기 밸류에이션 디레이팅 가능성이 존재하므로 실적 검증이 선행되어야 합니다.",
+      "catalysts": [
+        "ROIC 35% 이상을 유지하는 압도적인 자본 효율성과 강한 회원 충성도",
+        "이커머스 매출 가속화 및 주유소 유인 효과를 통한 고마진 회원 기반 확대",
+        "유럽 및 아시아 등 글로벌 신규 창고형 매장 확장에 따른 톱라인 지속 성장"
+      ],
+      "watch_out": "실적 발표 후 매출 성장률 둔화나 멤버십 재신청률 하락 신호 발생 시 high-PER에 대한 주가 조정 릴레이"
+    },
+    "investment_thesis": {
+      "short_term": "12월 10일 Q1 실적 발표와 주요 IB들의 목표주가 상향 추이(UBS/BofA $1,260~$1,275)를 확인하며, 단기 밸류에이션 부담 완화 시점을 노리는 신중한 접근이 필요합니다.",
+      "long_term": "강력한 경제적 해자와 경기 방어적 펀더멘털을 갖춘 기업이므로, 주가 조정 시마다 장기 우상향을 보고 모아가기에 적합한 포트폴리오 핵심 코어 자산입니다.",
+      "strategy": "현재 주가는 애널리스트 평균 목표가($1,100) 부근에 도달해 있으므로 무리한 추격 매수보다는 1분기 EPS($4.94) 달성 여부 및 동일매장매출 증가율을 확인하며 분할 매수로 대응하는 것을 권장합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-10",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/cost-20261107.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-16",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000100/cost-20261013.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-14",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000096/cost-20261014.htm"
+      },
+      {
+        "form": "10-K",
+        "date": "2026-10-07",
+        "description": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-24",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/cost-20260924.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-08",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000060/cost-20260707.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Costco (COST) Signed A 25 Year Lease For A New Sweden Warehouse",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/real-estate/articles/costco-cost-signed-25-lease-161001353.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Costco's Q1 Comparable Sales Improve 11% as Demand Gains Strength",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/costcos-q1-comparable-sales-improve-151800984.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Best Buy Online Sales Gain Momentum as Marketplace Reach Expands",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/best-buy-online-sales-gain-151600235.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Grid Fears Are Filling Costco Carts, but Will the Demand Stick?",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/07/grid-fears-are-filling-costco-carts-but-will-the-demand-stick/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Costco Wholesale (COST) Q1 2027 Preview: EPS Est. $4.94, Reports December 10 - AlphaStreet",
+        "publisher": "AlphaStreet",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXI3azd6WkVnVnZyeUwtUV9YVk94VlRhWlN2SmJqSlcxMHc2MDJmbGd1TlplZDM5NC1PbnpaT2JQa2hqOGpydnFTSHRQc1ptR0ZrNTNodEF2bENTTGJhakhOVlpuN2dwVnRyU0dXY3hQUFVZWGJrWEVReC1vbFB1am1IUkJDa2xCWldQSmdfUGJ0OURpU2dvNUJhRjRCbkZUcmdraXl2MNIBpwFBVV95cUxNOXI3azd6WkVnVnZyeUwtUV9YVk94VlRhWlN2SmJqSlcxMHc2MDJmbGd1TlplZDM5NC1PbnpaT2JQa2hqOGpydnFTSHRQc1ptR0ZrNTNodEF2bENTTGJhakhOVlpuN2dwVnRyU0dXY3hQUFVZWGJrWEVReC1vbFB1am1IUkJDa2xCWldQSmdfUGJ0OURpU2dvNUJhRjRCbkZUcmdraXl2MA?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "Seeking Clues to Costco (COST) Q1 Earnings? A Peek Into Wall Street Projections for Key Metrics - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYTJDRU91anE1Uk1fYmNsa3ZEVDlaWUVEaWFlVjdtUnpGZmNKbTZobUNXOXdDZU1ZMUZRRDBRQjdEd3EwOUE2TUZoSVZfc2pzTHIycGJNYUlNb3N5SXBMZzAtd3VOQ1ZvWHRXb2RHM1JLNk5za3dqYWFRYVFIQjVzY3NhWQ?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "코스트코홀세일 COST(COSTCO WHOLESALE CORP) | 이익전망 - 초이스스탁US",
+        "publisher": "초이스스탁US",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxMmtBMWZrNW1ob3Vkak1lM2M2eWFhRzRPQ0ppTzNmYVU1cEZBV0thXzdTMnpITWU1WHdsMDAwaUx0UjZLejRHNC0zZTZWLVFQUjJVOWZhZ285SWpnU0E?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      },
+      {
+        "title": "코스트코 주간 주가 전망: 긍정적인 MACD가 견조한 추세 강도를 뒷받침 - Traders Union",
+        "publisher": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORTNhcmViNFMzOW9STmpMX2lPMmdnZkZqTVFFRU9HZmNmTWQzclFoSEhXQ1FIeC1jRi1rN05IMFRVejIwNXQ5bDJ3RTZjcEw1VzI5VlQ4TWk2VldTT25vN3hiSlgtQjFFazY3UV9KQzk3SUJtTnk0MlFNbnVLb3NPZVJLRDJVYzBqcjFJTlQwaUc?oc=5",
+        "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "코스트코 홀세일(COST)의 연말연시 디지털 성장세가 투자 전망을 어떻게 바꿨는가 - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelF0UE9WVUlqX2JaOExIbUF5Y1BnYWFRNFpJaHZJRWk5aVp5eUhQVUxpWmc4TzNWYjNOQ1FoWE5hdk5kY1QzLW9hM21rWlVzcWZXNXlLUG0wTVZ1d0h4dzJ4bGJNel9zTm4zVTc0WlBZSW5wT29VVDlqQjJDOHhsNjJ1eEF5TjlBeklTdEc4S1dnUXc3RHRWZzU3TDJHbnA5bUx5dDZWYw?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "title": "COST|Costco Wholesale Corp|가격:1105.040|Chg%:+9.780 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZmhHZHBzLU5famFyUXB1R1F3RkN5aE9TaFltSFBOYzBhOGtPb2ZRRnZKOENZZVhkNVQ4RXlVd0VLRG42NEJHUEFjcENZSjBOcjhsUU5JQUlncXlIemc?oc=5",
+        "date": "Thu, 24 Sep 2026"
+      },
+      {
+        "title": "Costco Wholesale Corp (COST) 주식 움직였습니다 하락 4.47%에 7월9일: 변동 원인 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLV9SZnZySC1xWTk1b19fSUhaalctd2M3eER2dXJOLXkzbXhkUVZyaDZNWmdiV1RWQmZ5VGplcHJIQ25vU29ZVGM0TU41ZV9qUFBvakd1VWc2YUVFcURjSXF2VGZsNUdVaW9zTnE3TGIzN3pDb2FBTHN0R0VVNW03NzVRUUtSbld5a3ZUV2hHWQ?oc=5",
+        "date": "Thu, 09 Jul 2026"
+      },
+      {
+        "title": "Costco Wholesale Beats Q3 Estimates as Gas Station Loyalty Creates a New Member Acquisition Engine. What’s Next? - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeExLbGN0dmIzbXpXeF9Udk1FN1k4eG5ycnUyaHU5djlMNXAtM0JKVTBYb2dFNzA4anNVeDk1OE1Ec3ZEQ180Vkl0SFBUd0xVMDc1UFpuekVPbWJDdjY3WFAyRTBDX2E3SFFKVVZmQ01XcWRCX2xfZldvR3JtYVduZzdyOFFWMHZLbm1MaURkQW41TEc5MUNSVTRvcTBQR29PTnhxWExCTVpmOFRjbmM2M0F5eWFRZllZZnhKQ0F3b1otX0dCalF4MFlvX1RKZUpvNHNCUw?oc=5",
+        "date": "Fri, 29 May 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-08 01:34 KST",
+    "reviewer": "Gemini API (gemini-3.6-flash) + Rule Engine",
+    "summary": "주요 정량 지표와 정성적 평가 간 모순이 없으며, 스웨덴 25년 장기 임대 계약 및 Q1 SSSG 11% 증가 등 수집된 뉴스/출처 정보가 리포트 분석에 충실하게 반영되어 있습니다.",
+    "source_verification": "뉴스 헤드라인 및 수집 데이터(Finviz, StockAnalysis 등)와 리포트의 수치 및 지표가 정밀하게 부합하며 환각 요소가 없습니다.",
+    "issues": []
+  }
+}

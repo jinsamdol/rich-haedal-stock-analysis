@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:27 KST",
+  "updated_at": "2026-12-08 01:34 KST",
   "reports": [
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation",
+      "name_ko": "코스트코",
+      "sector": "Consumer Defensive",
+      "industry": "Discount Stores",
+      "currency": "USD",
+      "current_price": 1106.03,
+      "market_cap_usd_b": 490.11,
+      "generated_at": "2026-12-08 01:34 KST",
+      "scorecard": {
+        "pass": 3,
+        "warn": 4,
+        "fail": 2,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 53.28,
+      "forward_pe": 44.06,
+      "peg": 4.47,
+      "roe_pct": 28.4,
+      "roic_pct": 35.75,
+      "target_price": 1100.0,
+      "target_upside_pct": -0.55,
+      "graham_price": 585.4,
+      "one_liner": "강력한 회원제 팬덤과 높은 ROIC(35.8%) 기반의 독보적 경제적 해자, 단 높은 밸류에이션 부담이 공존하는 초우량 유통 공룡",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "071050.KS",
       "name": "KIH",
