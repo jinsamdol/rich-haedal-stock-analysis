@@ -36,19 +36,25 @@
           <p>StockAnalysis · Finviz · Yahoo Finance · SEC EDGAR(IR) · 증권사 리포트 데이터를 종합해 정량 9단계 검증과 정성 분석을 정리합니다.</p>
         </div>
         <form id="analyzeForm" class="search-bar">
-          <input
-            type="text"
-            id="tickerInput"
-            placeholder="티커 또는 종목명 입력 (예: AVGO, ANT, NVDA, 앤스로픽, 브로드컴)"
-            autocomplete="off"
-            required
-          />
+          <div class="autocomplete-wrap">
+            <input
+              type="text"
+              id="tickerInput"
+              placeholder="미국/한국 종목 검색 (예: 모더나, 삼성전자, AVGO, NVDA, 005930)"
+              autocomplete="off"
+              aria-autocomplete="list"
+              aria-controls="symbolDropdown"
+              required
+            />
+            <div id="symbolDropdown" class="autocomplete-dropdown hidden" role="listbox"></div>
+          </div>
           <label class="checkbox-inline" title="GitHub Secrets에 NOTION_TOKEN이 설정된 경우 Notion 페이지도 함께 생성합니다">
             <input type="checkbox" id="publishNotionCheck" checked />
             <span>Notion 동시 발행</span>
           </label>
           <button type="submit" class="btn btn-primary" id="btnTriggerAnalyze">🚀 리포트 조사 시작</button>
         </form>
+        <div id="selectedSymbolBar" class="selected-symbol-bar hidden"></div>
         <div id="triggerStatus" class="status-banner hidden"></div>
       </div>
 

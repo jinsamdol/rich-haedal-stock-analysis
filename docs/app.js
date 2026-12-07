@@ -3,6 +3,10 @@ const STATE = {
   charts: [],
   routeSeq: 0,
   dispatching: false,
+  symbols: [],
+  selectedSymbol: null,
+  acMatches: [],
+  acActiveIdx: -1,
 };
 
 const STATUS_META = {
@@ -986,10 +990,210 @@ function handleRoute() {
   renderDashboard();
 }
 
+async function loadSymbols() {
+  try {
+    const res = await fetch(`./data/symbols.json?t=${Date.now()}`);
+    if (!res.ok) return;
+    const json = await res.json();
+    if (Array.isArray(json?.symbols)) {
+      STATE.symbols = json.symbols.map((row) => ({
+        ticker: String(row[0] || ""),
+        nameEn: String(row[1] || ""),
+        nameKo: String(row[2] || ""),
+        market: String(row[3] || "US"),
+        tkLow: String(row[0] || "").toLowerCase(),
+        codeLow: String(row[0] || "").split(".")[0].toLowerCase(),
+        enLow: String(row[1] || "").toLowerCase(),
+        koLow: String(row[2] || "").toLowerCase(),
+      }));
+    }
+  } catch {
+    STATE.symbols = [];
+  }
+}
+
+function searchSymbols(rawQuery, limit = 8) {
+  const q = (rawQuery || "").trim().toLowerCase();
+  if (!q || !STATE.symbols.length) return [];
+  const scored = [];
+  for (let i = 0; i < STATE.symbols.length; i++) {
+    const s = STATE.symbols[i];
+    let score = 0;
+    if (s.tkLow === q || s.codeLow === q) score = 1000;
+    else if (s.koLow && s.koLow === q) score = 950;
+    else if (s.enLow && s.enLow === q) score = 900;
+    else if (s.tkLow.startsWith(q) || s.codeLow.startsWith(q)) score = 700;
+    else if (s.koLow && s.koLow.startsWith(q)) score = 650;
+    else if (s.enLow && s.enLow.startsWith(q)) score = 600;
+    else if (s.koLow && s.koLow.includes(q)) score = 400;
+    else if (s.enLow && s.enLow.includes(q)) score = 300;
+    else if (s.tkLow.includes(q)) score = 200;
+    if (score > 0) {
+      // Slight boost for symbols with Korean alias / major stocks
+      if (s.koLow) score += 20;
+      scored.push({ s, score });
+    }
+  }
+  scored.sort((a, b) => b.score - a.score || a.s.ticker.length - b.s.ticker.length);
+  return scored.slice(0, limit).map((x) => x.s);
+}
+
+function renderSelectedSymbolBar() {
+  const bar = document.getElementById("selectedSymbolBar");
+  if (!bar) return;
+  const sel = STATE.selectedSymbol;
+  if (!sel) {
+    bar.classList.add("hidden");
+    bar.innerHTML = "";
+    return;
+  }
+  const flag = sel.market === "US" ? "🇺🇸" : "🇰🇷";
+  const labelName = [sel.nameKo, sel.nameEn].filter(Boolean).join(" · ");
+  bar.innerHTML = `<span>✅ 확정 종목: ${flag} <strong>${escHtml(sel.ticker)}</strong>${labelName ? ` · ${escHtml(labelName)}` : ""} (${escHtml(sel.market)})</span><button type="button" id="btnClearSelectedSymbol" title="선택 해제">✕</button>`;
+  bar.classList.remove("hidden");
+  document.getElementById("btnClearSelectedSymbol")?.addEventListener("click", () => {
+    STATE.selectedSymbol = null;
+    const inp = document.getElementById("tickerInput");
+    if (inp) {
+      inp.value = "";
+      inp.focus();
+    }
+    renderSelectedSymbolBar();
+    hideSymbolDropdown();
+  });
+}
+
+function selectSymbol(sym) {
+  STATE.selectedSymbol = sym;
+  const inp = document.getElementById("tickerInput");
+  if (inp) {
+    const label = sym.nameKo || sym.nameEn;
+    inp.value = label ? `${sym.ticker} (${label})` : sym.ticker;
+  }
+  renderSelectedSymbolBar();
+  hideSymbolDropdown();
+}
+
+function hideSymbolDropdown() {
+  const dd = document.getElementById("symbolDropdown");
+  if (dd) {
+    dd.classList.add("hidden");
+    dd.innerHTML = "";
+  }
+  STATE.acMatches = [];
+  STATE.acActiveIdx = -1;
+}
+
+function renderSymbolDropdown(query) {
+  const dd = document.getElementById("symbolDropdown");
+  if (!dd) return;
+  const q = (query || "").trim();
+  if (!q) {
+    hideSymbolDropdown();
+    return;
+  }
+  const matches = searchSymbols(q, 8);
+  STATE.acMatches = matches;
+  STATE.acActiveIdx = matches.length ? 0 : -1;
+
+  if (!matches.length) {
+    dd.innerHTML = `<div class="ac-empty">일치하는 미국/한국 상장 종목이 없습니다. 영문 티커 또는 정확한 한글 종목명을 입력해 주세요.</div>`;
+    dd.classList.remove("hidden");
+    return;
+  }
+
+  dd.innerHTML = matches
+    .map((s, idx) => {
+      const mktCls = s.market === "US" ? "ac-mkt-us" : "ac-mkt-kr";
+      const flag = s.market === "US" ? "🇺🇸" : "🇰🇷";
+      const displayNames = [s.nameKo, s.nameEn].filter(Boolean).join(" · ");
+      return `<div class="ac-item${idx === 0 ? " active" : ""}" role="option" data-ac-idx="${idx}">
+        <div class="ac-left">
+          <span class="ac-ticker">${escHtml(s.ticker)}</span>
+          <span class="ac-name">${escHtml(displayNames || s.ticker)}</span>
+        </div>
+        <span class="ac-mkt ${mktCls}">${flag} ${escHtml(s.market)}</span>
+      </div>`;
+    })
+    .join("");
+  dd.classList.remove("hidden");
+}
+
+function updateAcHighlight() {
+  const dd = document.getElementById("symbolDropdown");
+  if (!dd) return;
+  dd.querySelectorAll(".ac-item").forEach((el, idx) => {
+    el.classList.toggle("active", idx === STATE.acActiveIdx);
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  const tickerInput = document.getElementById("tickerInput");
+  const symbolDropdown = document.getElementById("symbolDropdown");
+
+  tickerInput.addEventListener("input", () => {
+    STATE.selectedSymbol = null;
+    renderSelectedSymbolBar();
+    renderSymbolDropdown(tickerInput.value);
+  });
+
+  tickerInput.addEventListener("focus", () => {
+    if (!STATE.selectedSymbol && tickerInput.value.trim()) {
+      renderSymbolDropdown(tickerInput.value);
+    }
+  });
+
+  tickerInput.addEventListener("keydown", (e) => {
+    if (!STATE.acMatches.length) return;
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      STATE.acActiveIdx = (STATE.acActiveIdx + 1) % STATE.acMatches.length;
+      updateAcHighlight();
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      STATE.acActiveIdx = (STATE.acActiveIdx - 1 + STATE.acMatches.length) % STATE.acMatches.length;
+      updateAcHighlight();
+    } else if (e.key === "Enter" && !symbolDropdown.classList.contains("hidden")) {
+      e.preventDefault();
+      const picked = STATE.acMatches[Math.max(0, STATE.acActiveIdx)];
+      if (picked) selectSymbol(picked);
+    } else if (e.key === "Escape") {
+      hideSymbolDropdown();
+    }
+  });
+
+  symbolDropdown.addEventListener("mousedown", (e) => {
+    const item = e.target.closest(".ac-item");
+    if (!item) return;
+    e.preventDefault();
+    const idx = Number(item.dataset.acIdx);
+    if (STATE.acMatches[idx]) selectSymbol(STATE.acMatches[idx]);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".autocomplete-wrap")) {
+      hideSymbolDropdown();
+    }
+  });
+
   document.getElementById("analyzeForm").addEventListener("submit", (e) => {
     e.preventDefault();
-    triggerAnalyze(document.getElementById("tickerInput").value);
+    let chosen = STATE.selectedSymbol;
+    if (!chosen && STATE.symbols.length) {
+      const q = tickerInput.value.trim().toLowerCase();
+      chosen = STATE.symbols.find((s) => s.tkLow === q || s.codeLow === q || (s.koLow && s.koLow === q)) || null;
+      if (chosen) selectSymbol(chosen);
+    }
+    if (!chosen) {
+      renderSymbolDropdown(tickerInput.value);
+      const banner = document.getElementById("triggerStatus");
+      if (banner) {
+        banner.classList.remove("hidden");
+        banner.innerHTML = "⚠️ 자동완성 목록에서 미국/한국 상장 종목을 정확히 선택한 뒤 조사를 시작해 주세요.";
+      }
+      return;
+    }
+    triggerAnalyze(chosen.ticker);
   });
   document.getElementById("filterSearch").addEventListener("input", renderDashboard);
   document.getElementById("sortSelect").addEventListener("change", renderDashboard);
@@ -1051,5 +1255,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("hashchange", handleRoute);
+  loadSymbols();
   loadIndex().then(handleRoute);
 });

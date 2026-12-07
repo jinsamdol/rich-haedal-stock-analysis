@@ -356,6 +356,49 @@ def fetch_yfinance(ticker: str) -> dict[str, Any]:
     except Exception:
         pass
 
+    # Annual income statement fallback (essential for Korean .KS/.KQ stocks and non-US tickers)
+    income_fallback = []
+    try:
+        inc_df = t.income_stmt
+        if inc_df is not None and not inc_df.empty:
+            cols = sorted(list(inc_df.columns))
+            prev_rev = None
+            for col in cols:
+                yr = str(col)[:4]
+                rev = None
+                ni = None
+                eps_v = None
+                for key in ("Total Revenue", "Operating Revenue"):
+                    if key in inc_df.index:
+                        rev = parse_number(inc_df.loc[key, col])
+                        if rev is not None:
+                            break
+                for key in ("Net Income", "Net Income Common Stockholders"):
+                    if key in inc_df.index:
+                        ni = parse_number(inc_df.loc[key, col])
+                        if ni is not None:
+                            break
+                for key in ("Diluted EPS", "Basic EPS"):
+                    if key in inc_df.index:
+                        eps_v = parse_number(inc_df.loc[key, col])
+                        if eps_v is not None:
+                            break
+                rev_g = None
+                if rev is not None and prev_rev and prev_rev > 0:
+                    rev_g = safe_round(((rev / prev_rev) - 1.0) * 100.0, 2)
+                if rev is not None:
+                    prev_rev = rev
+                if rev is not None or ni is not None:
+                    income_fallback.append({
+                        "period": f"FY {yr}",
+                        "revenue_usd_m": safe_round(rev / 1e6, 2) if rev is not None else None,
+                        "revenue_growth_pct": rev_g,
+                        "net_income_usd_m": safe_round(ni / 1e6, 2) if ni is not None else None,
+                        "eps": safe_round(eps_v, 2),
+                    })
+    except Exception:
+        pass
+
     return {
         "source_url": f"https://finance.yahoo.com/quote/{ticker.upper()}/",
         "short_name": info.get("shortName") or info.get("longName") or ticker.upper(),
@@ -391,6 +434,7 @@ def fetch_yfinance(ticker: str) -> dict[str, Any]:
         "revenue_estimates": rev_est,
         "eps_estimates": eps_est,
         "recs_fallback": recs_fallback,
+        "income_fallback": income_fallback,
         "news": news_items,
     }
 
@@ -456,9 +500,36 @@ def classify_roic(roic: float | None) -> tuple[str, str]:
 def build_quant_report(ticker: str) -> dict[str, Any]:
     """Run all quantitative scrapers and build the complete 9-step structured dataset."""
     tk = ticker.upper().strip()
+    is_krx = tk.endswith(".KS") or tk.endswith(".KQ")
     session = c_requests.Session(impersonate="chrome")
-    sa = fetch_stockanalysis(session, tk)
-    fv = fetch_finviz(session, tk)
+    if is_krx:
+        code = tk.split(".")[0]
+        sa = {
+            "source_urls": {
+                "overview": f"https://stockanalysis.com/quote/krx/{code}/",
+                "financials": f"https://stockanalysis.com/quote/krx/{code}/financials/",
+                "ratios": f"https://stockanalysis.com/quote/krx/{code}/financials/ratios/",
+                "forecast": f"https://stockanalysis.com/quote/krx/{code}/forecast/",
+            },
+            "income_history": [],
+            "ratios_history": [],
+            "price_target": {},
+            "analyst_ratings_monthly": [],
+            "recent_analyst_actions": [],
+            "forecast_eps_growth_1y": None,
+            "forecast_rev_growth_1y": None,
+        }
+        fv = {
+            "source_url": f"https://finance.yahoo.com/quote/{tk}/",
+            "pe": None, "forward_pe": None, "peg": None, "eps_ttm": None,
+            "eps_this_y_pct": None, "eps_next_y_pct": None, "eps_next_5y_pct": None,
+            "roe_pct": None, "roic_pct": None, "debt_to_equity": None, "current_ratio": None,
+            "gross_margin_pct": None, "oper_margin_pct": None, "profit_margin_pct": None,
+            "target_price": None, "price": None, "beta": None, "market_cap_raw": None, "dividend_ttm_raw": None,
+        }
+    else:
+        sa = fetch_stockanalysis(session, tk)
+        fv = fetch_finviz(session, tk)
     yfd = fetch_yfinance(tk)
 
     current_price = yfd["current_price"] or fv["price"]
@@ -467,7 +538,7 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
 
     # Historical ratios (chronological oldest -> newest for charts)
     ratios_chrono = list(reversed(sa["ratios_history"]))
-    income_chrono = list(reversed(sa["income_history"]))
+    income_chrono = list(reversed(sa["income_history"])) or yfd.get("income_fallback", [])
 
     # Extract current/latest ratio row
     sa_current_ratio = next((r for r in sa["ratios_history"] if r["period"] == "Current"), sa["ratios_history"][0] if sa["ratios_history"] else {})

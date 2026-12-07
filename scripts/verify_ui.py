@@ -227,7 +227,8 @@ def run_suite() -> None:
         base_url = f"http://127.0.0.1:{http_port}/index.html"
         cdp.send("Page.navigate", {"url": base_url})
 
-        wait_for(cdp, "document.querySelectorAll('#reportCardsGrid .report-card').length === 2", "dashboard 2 report cards")
+        expected_count = len(json.loads((DOCS_DIR / "data" / "index.json").read_text(encoding="utf-8")).get("reports", []))
+        wait_for(cdp, f"document.querySelectorAll('#reportCardsGrid .report-card').length === {expected_count}", f"dashboard {expected_count} report cards")
 
         dash = cdp.eval_js(
             """(() => ({
@@ -239,7 +240,6 @@ def run_suite() -> None:
                 chartJsLoaded: typeof Chart !== 'undefined',
             }))()"""
         )
-        expected_count = len(json.loads((DOCS_DIR / "data" / "index.json").read_text(encoding="utf-8")).get("reports", []))
         assert dash["cards"] == expected_count, f"Expected {expected_count} cards, got {dash['cards']}"
         assert dash["rows"] == expected_count, f"Expected {expected_count} table rows, got {dash['rows']}"
         assert f"총 {expected_count}개" in dash["countText"], dash["countText"]
