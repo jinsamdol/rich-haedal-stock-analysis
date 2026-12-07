@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 01:22 KST",
+  "updated_at": "2026-12-08 01:23 KST",
   "jobs": [
+    {
+      "ticker": "RXRX",
+      "name": "Recursion Pharmaceuticals, Inc.",
+      "status": "success",
+      "reason": "전반적인 정량 데이터와 스코어카드는 일관되게 반영되어 있으나, 일부 정성 분석 항목에서 API 혼잡으로 인한 임시 문구가 그대로 노출되어 있어 배포 전 보완이 필요합니다.",
+      "updated_at": "2026-12-08 01:23 KST"
+    },
     {
       "ticker": "064350.KS",
       "name": "현대로템",
@@ -98,13 +105,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 08:25 UTC"
-    },
-    {
-      "ticker": "278470.KS",
-      "name": "에이피알",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 08:02 UTC"
     }
   ]
 }

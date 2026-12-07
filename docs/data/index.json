@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:22 KST",
+  "updated_at": "2026-12-08 01:23 KST",
   "reports": [
+    {
+      "ticker": "RXRX",
+      "name": "Recursion Pharmaceuticals, Inc.",
+      "name_ko": null,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "currency": "USD",
+      "current_price": 3.08,
+      "market_cap_usd_b": 1.92,
+      "generated_at": "2026-12-08 01:23 KST",
+      "scorecard": {
+        "pass": 2,
+        "warn": 1,
+        "fail": 4,
+        "neutral": 2,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": -3.88,
+      "peg": null,
+      "roe_pct": -48.72,
+      "roic_pct": -49.73,
+      "target_price": 6.8,
+      "target_upside_pct": 120.78,
+      "graham_price": null,
+      "one_liner": "Recursion Pharmaceuticals, Inc. (RXRX) — Healthcare / Biotechnology",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "064350.KS",
       "name": "HYUNDAI ROTEM",
