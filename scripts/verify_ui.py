@@ -248,6 +248,29 @@ def run_suite() -> None:
             assert bad not in dash["bodyText"], f"Dashboard text leak: {bad}"
         print(f"[PASS] Dashboard loaded (cards={dash['cards']}, rows={dash['rows']}, Chart.js={dash['chartJsLoaded']})")
 
+        # PC (1280px) US/KR Autocomplete test
+        wait_for(cdp, "STATE.symbols.length > 10000", "symbols.json loaded (>10k symbols)")
+        cdp.eval_js(
+            """(() => {
+                const inp = document.getElementById('tickerInput');
+                inp.focus();
+                inp.value = '삼성전자';
+                inp.dispatchEvent(new Event('input'));
+            })()"""
+        )
+        ac_kr = cdp.eval_js(
+            """(() => ({
+                visible: !document.getElementById('symbolDropdown').classList.contains('hidden'),
+                firstText: document.querySelector('#symbolDropdown .ac-item')?.textContent || '',
+            }))()"""
+        )
+        assert ac_kr["visible"] and "005930.KS" in ac_kr["firstText"], f"KR autocomplete failed on PC: {ac_kr}"
+        cdp.eval_js("document.querySelector('#symbolDropdown .ac-item').dispatchEvent(new MouseEvent('mousedown', {bubbles:true}))")
+        sel_text = cdp.eval_js("document.getElementById('selectedSymbolBar').textContent")
+        assert "005930.KS" in sel_text and "확정 종목" in sel_text, f"Selected pill missing: {sel_text}"
+        cdp.eval_js("document.getElementById('btnClearSelectedSymbol').click()")
+        print("[PASS] PC (1280px) US/KR autocomplete dropdown, selection & clear")
+
         # Filter & sort tests
         cdp.eval_js(
             """(() => {

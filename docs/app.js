@@ -1137,6 +1137,12 @@ document.addEventListener("DOMContentLoaded", () => {
     renderSymbolDropdown(tickerInput.value);
   });
 
+  tickerInput.addEventListener("compositionend", () => {
+    if (!STATE.selectedSymbol) {
+      renderSymbolDropdown(tickerInput.value);
+    }
+  });
+
   tickerInput.addEventListener("focus", () => {
     if (!STATE.selectedSymbol && tickerInput.value.trim()) {
       renderSymbolDropdown(tickerInput.value);
@@ -1144,6 +1150,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   tickerInput.addEventListener("keydown", (e) => {
+    if (e.isComposing || e.keyCode === 229) return;
     if (!STATE.acMatches.length) return;
     if (e.key === "ArrowDown") {
       e.preventDefault();
