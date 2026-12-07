@@ -55,9 +55,9 @@ jobs:
           EXPOSE_NOTION_URL: ${{ vars.EXPOSE_NOTION_URL || 'false' }}
         run: |
           if [ "$INPUT_PUBLISH_NOTION" = "true" ]; then
-            python scripts/analyze_stock.py "$INPUT_TICKER" --publish-notion
+            python scripts/analyze_stock.py "$INPUT_TICKER" --strict-review --publish-notion
           else
-            python scripts/analyze_stock.py "$INPUT_TICKER"
+            python scripts/analyze_stock.py "$INPUT_TICKER" --strict-review
           fi
 
       - name: Commit and push updated report data

@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_qual import build_qual_report
 from fetch_quant import build_quant_report
 from publish_notion import publish_to_notion
+from review_report import review_report
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "docs" / "data"
@@ -226,6 +227,7 @@ def main() -> None:
     parser.add_argument("--qual-file", help="Optional JSON file with curated qualitative analysis", default=None)
     parser.add_argument("--notion-url", help="Optional existing Notion URL to attach", default=None)
     parser.add_argument("--publish-notion", action="store_true", help="Publish report to Notion via API")
+    parser.add_argument("--strict-review", action="store_true", help="Abort before saving/deploying if pre-deploy review fails")
     args = parser.parse_args()
 
     try:
@@ -260,20 +262,30 @@ def main() -> None:
     }
     report.pop("raw_news", None)
 
+    print(f"[3/5] Running pre-deploy source & content review for {ticker}...")
+    rev = review_report(report)
+    report["review"] = rev
+    print(f"      Review result: {rev['status']} ({rev['reviewer']}) — {rev['summary']}")
+    if args.strict_review and rev["status"] == "fail":
+        print("[error] Pre-deploy review failed (--strict-review). Report was NOT saved or published.", file=sys.stderr)
+        for item in rev.get("issues", []):
+            print(f"  - [{item.get('severity')}] {item.get('section')}: {item.get('detail')}", file=sys.stderr)
+        sys.exit(1)
+
     if args.publish_notion:
-        print(f"[3/4] Publishing {ticker} report to Notion...")
+        print(f"[4/5] Publishing {ticker} report to Notion...")
         url = publish_to_notion(report)
         if url:
             report["notion_published"] = True
             report["notion_url"] = url if expose_notion_url else None
     else:
-        print("[3/4] Skipping Notion API publish (--publish-notion not set).")
+        print("[4/5] Skipping Notion API publish (--publish-notion not set).")
 
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     out_path = REPORTS_DIR / f"{ticker}.json"
     out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     update_index(report)
-    print(f"[4/4] Saved report -> {out_path} and updated {INDEX_PATH}")
+    print(f"[5/5] Saved report -> {out_path} and updated {INDEX_PATH}")
 
 
 if __name__ == "__main__":

@@ -669,6 +669,32 @@ function renderReportDetail(r) {
           : ""
       }
 
+      ${
+        r.review && r.review.summary
+          ? (() => {
+              const rev = r.review;
+              const revMeta = statusMeta(rev.status);
+              const revIssues = Array.isArray(rev.issues) ? rev.issues : [];
+              return `<div class="formula-box" style="margin-top:20px;border-left:4px solid #10b981;">
+                <div class="card-head" style="margin-bottom:8px;">
+                  <h4 style="margin:0;">🛡️ 배포 전 출처·내용 자동 검토 결과</h4>
+                  <span class="badge ${revMeta.cls}">${revMeta.icon} ${escHtml(rev.status === "pass" ? "검토 통과" : rev.status === "fail" ? "검토 경고" : "유의 사항")}</span>
+                </div>
+                <p style="margin:0 0 6px;">${escHtml(rev.summary)}</p>
+                ${rev.source_verification ? `<div class="muted small" style="margin-bottom:8px;">${escHtml(rev.source_verification)}</div>` : ""}
+                ${
+                  revIssues.length
+                    ? `<ul style="margin:0 0 8px;padding-left:18px;font-size:0.86rem;">${revIssues
+                        .map((it) => `<li><strong>[${escHtml(it.section || "검토")}]</strong> ${escHtml(it.detail || "")}</li>`)
+                        .join("")}</ul>`
+                    : ""
+                }
+                <div class="muted small">${escHtml(rev.reviewer || "")}${rev.reviewed_at ? ` · ${escHtml(rev.reviewed_at)}` : ""}</div>
+              </div>`;
+            })()
+          : ""
+      }
+
       <div style="margin-top:20px;">
         <h4>🔗 데이터 · SEC IR 공시 · 참고 뉴스/리포트 출처</h4>
         <div class="source-chips">${sourceChips}${secChips}</div>
