@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-06 18:36 UTC",
+  "updated_at": "2026-12-07 00:52 UTC",
   "reports": [
+    {
+      "ticker": "모더나",
+      "name": "모더나",
+      "sector": "N/A",
+      "industry": "N/A",
+      "current_price": null,
+      "market_cap_usd_b": null,
+      "generated_at": "2026-12-07 00:52 UTC",
+      "scorecard": {
+        "pass": 0,
+        "warn": 0,
+        "fail": 2,
+        "neutral": 7,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": null,
+      "peg": null,
+      "roe_pct": null,
+      "roic_pct": null,
+      "target_price": null,
+      "target_upside_pct": null,
+      "graham_price": null,
+      "one_liner": "모더나 (모더나) — N/A / N/A",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "ANT",
       "name": "Anthropic, PBC",
