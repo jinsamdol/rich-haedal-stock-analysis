@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 02:28 UTC",
+  "updated_at": "2026-12-07 02:51 UTC",
   "reports": [
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "name_ko": "앤스로픽",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "currency": "USD",
+      "current_price": 126.0,
+      "market_cap_usd_b": 1684.2,
+      "generated_at": "2026-12-07 02:51 UTC",
+      "scorecard": {
+        "pass": 1,
+        "warn": 3,
+        "fail": 3,
+        "neutral": 2,
+        "total": 9
+      },
+      "pe": null,
+      "forward_pe": 252.59,
+      "peg": null,
+      "roe_pct": 1845.9,
+      "roic_pct": -26.56,
+      "target_price": 131.09,
+      "target_upside_pct": 4.04,
+      "graham_price": null,
+      "one_liner": "Anthropic, PBC (ANT) — Technology / Software - Application",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
@@ -114,34 +143,6 @@
       "target_upside_pct": 63.68,
       "graham_price": 458.26,
       "one_liner": "맞춤형 AI 반도체(ASIC/XPU)와 초고속 네트워크 칩, 고마진 VMware 소프트웨어를 결합한 AI 인프라 핵심 수혜주",
-      "notion_published": true,
-      "notion_url": null
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "name_ko": "앤스로픽",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "current_price": 126.0,
-      "market_cap_usd_b": 1684.2,
-      "generated_at": "2026-12-06 18:36 UTC",
-      "scorecard": {
-        "pass": 1,
-        "warn": 3,
-        "fail": 3,
-        "neutral": 2,
-        "total": 9
-      },
-      "pe": null,
-      "forward_pe": 252.59,
-      "peg": null,
-      "roe_pct": 1845.9,
-      "roic_pct": -26.56,
-      "target_price": 131.09,
-      "target_upside_pct": 4.04,
-      "graham_price": null,
-      "one_liner": "Claude 생태계와 엔터프라이즈 AI 시장을 선도하며 2026년 11월 역대급 규모로 나스닥에 상장한 프론티어 AI 리더",
       "notion_published": true,
       "notion_url": null
     }

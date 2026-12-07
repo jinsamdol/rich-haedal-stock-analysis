@@ -1,6 +1,6 @@
 {
   "ticker": "ANT",
-  "generated_at": "2026-12-06 18:36 UTC",
+  "generated_at": "2026-12-07 02:51 UTC",
   "profile": {
     "short_name": "Anthropic, PBC",
     "long_name": "Anthropic, PBC",
@@ -192,7 +192,7 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "warn",
-      "summary": "월가 평균 목표주가 $131.09 (현재가 대비 +4.0%)로 적정가 부근에서 거래 중입니다.",
+      "summary": "애널리스트 평균 목표주가 $131.09 (현재가 대비 +4.0%)로 적정가 부근에서 거래 중입니다.",
       "analyst_target": {
         "low": 90.0,
         "average": 131.09,
@@ -224,6 +224,8 @@
       "method1_geom_avg": {
         "available": false,
         "growth_pct": -18.99,
+        "growth_used_pct": null,
+        "capped": false,
         "fair_per": null,
         "fair_price": null,
         "upside_pct": null,
@@ -238,6 +240,8 @@
       "method2_finviz_5y": {
         "available": false,
         "growth_pct": null,
+        "growth_used_pct": null,
+        "capped": false,
         "fair_per": null,
         "fair_price": null,
         "upside_pct": null,
@@ -299,67 +303,51 @@
     "finviz": "https://finviz.com/quote.ashx?t=ANT",
     "yahoo_finance": "https://finance.yahoo.com/quote/ANT/"
   },
+  "name_ko": "앤스로픽",
   "qualitative": {
-    "generated_by": "SEC S-1 공시 · IPO IR 자료 · 월가 증권사 초기 커버리지 종합",
-    "one_liner": "Claude 생태계와 엔터프라이즈 AI 시장을 선도하며 2026년 11월 역대급 규모로 나스닥에 상장한 프론티어 AI 리더",
-    "business_overview": "앤스로픽(Anthropic, PBC)은 안전성 중심의 최첨단 거대언어모델(LLM) 'Claude' 시리즈와 개발자 에이전트 도구(Claude Code), 기업용 API 플랫폼, 구독 서비스(Claude Pro/Max)를 제공하는 프론티어 AI 기업입니다. 2026년 11월 19일 공모가 $83로 나스닥(티커: ANT)에 상장하며 동시 사모투자 포함 1,070억 달러 이상을 조달했고, AWS·구글 클라우드·MS 등 주요 클라우드와 전략적 파트너십을 맺고 있습니다.",
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "Anthropic, PBC (ANT) — Technology / Software - Application",
+    "business_overview": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end",
     "recent_issues": [
       {
-        "title": "역대 최대 규모 나스닥 IPO 완료 (2026년 11월 19일)",
-        "detail": "공모가 $83로 출발해 상장 직후 $120대까지 급등하며 시장의 폭발적 관심을 확인했습니다. 상장 초기인 만큼 과거 5~10년 재무 시계열이 짧아 전통적 가치 지표(후행 PER·ROIC) 적용에 주의가 필요합니다."
+        "title": "매출 전망이 개선되면서 앤트로픽(ANT) 주가가 50% 저평가되었을 가능성 - Simply Wall St",
+        "detail": "출처: Simply Wall St (Thu, 03 Dec 2026)"
       },
       {
-        "title": "폭발적 매출 성장 vs 회계상 대규모 GAAP 순손실의 괴리",
-        "detail": "S-1 공시 기준 2026년 상반기 매출이 163억 달러(전년 동기 대비 약 14배), 3분기 매출이 약 170억 달러로 급증했습니다. 표면상 GAAP 순손실이 1,000억 달러를 넘지만, 대부분은 기업가치 상승에 따른 전환사채 공정가치 평가손실(비현금)이며 실제 영업현금흐름은 2026년 9개월 누적 +66억 달러 흑자로 전환했습니다."
+        "title": "AI 2027’s Author Predicted the Top AI Lab Would Earn “$55 Billion a Year” by Now. Here’s Where Anthropic Stands - TIKR.com",
+        "detail": "출처: TIKR.com (Sat, 05 Dec 2026)"
       },
       {
-        "title": "8,954억 달러 규모의 초대형 컴퓨팅·클라우드 약정(Commitment)",
-        "detail": "S-1에 공개된 약 8,954억 달러 규모의 취소 불가능한 클라우드·데이터센터 장기 약정이 월가의 핵심 논쟁거리입니다. 막대한 연산 인프라를 선점한 강점이자 동시에 고정비 부담 요인으로 평가됩니다."
+        "title": "앤트로픽, 나스닥100 직행…127억달러 매수 전망 - OBC 뉴스",
+        "detail": "출처: OBC 뉴스 (Fri, 04 Dec 2026)"
       }
     ],
     "key_risks": [
       {
-        "title": "천문학적 고정 컴퓨팅 약정 부담 ($895.4B)",
-        "detail": "매출 성장이 예상보다 둔화될 경우에도 취소 불가능한 클라우드·인프라 지출 의무가 그대로 남아 현금흐름과 수익성을 강하게 압박할 수 있습니다."
-      },
-      {
-        "title": "OpenAI·구글 등 프론티어 AI 초경쟁 구도",
-        "detail": "최상위 모델 성능 우위를 유지하기 위해 매년 천문학적인 R&D 및 학습 비용이 지속적으로 투입되어야 하며, 모델 가격 인하 경쟁이 마진을 압박할 위험이 있습니다."
-      },
-      {
-        "title": "높은 상장 초기 밸류에이션과 재무지표 왜곡",
-        "detail": "Forward PER이 250배를 상회하고 ROIC는 아직 마이너스(-26.6%) 구간입니다. 상장 전 자본구조 영향으로 표면 ROE·부채비율이 극단적으로 왜곡되어 있어 전통적 가치투자(그레이엄/버핏) 기준으로는 아직 검증이 부족합니다."
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "엔터프라이즈 B2B 락인 및 고액 고객 급증",
-        "detail": "2026년 말 기준 연 10만 달러 이상을 지출하는 기업 고객이 11,900곳을 돌파했습니다. 기업 내부 워크플로우·보안·규제 준수 영역에서 Claude의 신뢰도가 강력한 해자로 작동하고 있습니다."
-      },
-      {
-        "title": "Claude Code 및 에이전트(Agentic) 개발자 생태계",
-        "detail": "단순 챗봇을 넘어 소프트웨어 개발·자동화 업무를 직접 수행하는 에이전트 도구(Claude Code 등)의 사용량 기반(Usage-based) API 수익이 폭발적으로 확대되고 있습니다."
-      },
-      {
-        "title": "빅테크 하이퍼스케일러 연합 생태계",
-        "detail": "아마존(AWS), 구글(GCP), 마이크로소프트, 엔비디아, 브로드컴 등 글로벌 빅테크가 전략적 투자자이자 유통·인프라 파트너로 결합해 글로벌 기업 유통망을 빠르게 넓히고 있습니다."
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
       }
     ],
     "multiple_expansion": {
-      "verdict": "중립 (강한 기대감 vs 이미 선반영된 초고멀티플)",
+      "verdict": "중립 (실적 검증 필요)",
       "score": "보통",
-      "summary": "엔터프라이즈 AI·에이전트(Claude Code) 시장을 선도한다는 내러티브 덕분에 시장의 기대감 자체는 최상위권입니다. 다만 상장 직후 이미 Forward PER 250배를 넘는 극단적 프리미엄이 선반영되어 있어, PER이 여기서 더 올라가며 멀티플이 추가 확장되기보다는 폭발적인 매출·마진 개선으로 현재 멀티플을 정당화해 나가는 구간에 가깝습니다.",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
       "catalysts": [
-        "연 $100K 이상 대형 엔터프라이즈 고객 11,900곳 돌파 및 분기 $17B급 전례 없는 매출 성장 속도",
-        "영업현금흐름 흑자 전환(+$6.6B)으로 프론티어 AI 비즈니스의 상업화 가능성 입증",
-        "AWS·구글·MS·엔비디아·브로드컴 등 빅테크 연합 생태계의 전략적 지지"
+        "최근 기준 매수/강력 매수 비중이 77.8%로 압도적이며, 매도 의견 비중(5.6%)은 매우 낮습니다.",
+        "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
       ],
-      "watch_out": "$895.4B 규모의 고정 컴퓨팅 약정 부담 속에서 분기 매출 성장률이 둔화되거나 OpenAI·구글 대비 모델 우위가 흔들릴 경우 급격한 멀티플 축소(디레이팅) 위험이 큼"
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
     },
     "investment_thesis": {
-      "short_term": "IPO 직후 주가가 공모가 대비 크게 오른 상태이며 월가 평균 목표주가($131)와 현재가($126) 간 괴리가 크지 않습니다. 상장 후 첫 정규 실적 발표와 락업 해제 일정을 주시해야 합니다.",
-      "long_term": "영업현금흐름 흑자 전환과 1만 곳 이상의 대형 엔터프라이즈 고객 확보는 프론티어 AI 비즈니스의 상업화 성공을 입증합니다. 다만 해달 9단계 기준(PER·PEG·ROIC) 충족까지는 2~3년의 이익 정상화가 필요합니다.",
-      "strategy": "고성장·고변동성 신규 상장주 성격이 강하므로 공격적 추격 매수보다는 소액 분할 관찰이 적합합니다. 향후 분기별 매출 성장 유지 여부, 컴퓨팅 비용 대비 매출총이익률 개선, FCF 흑자 정착을 핵심 체크포인트로 삼으세요."
+      "short_term": "최근 기준 매수/강력 매수 비중이 77.8%로 압도적이며, 매도 의견 비중(5.6%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC -26.56% (기간 평균 -40.71%) → [매우 비효율적 (<5%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
     },
     "sec_filings": [
       {
@@ -395,54 +383,54 @@
     ],
     "news_en": [
       {
-        "title": "Anthropic PBC (NasdaqGS:ANT) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "publisher": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hdU9MdUJRSFNaUHM2T1VoT2NYcEREMnRfd1UxaERFbmxQYXdlbGp2cXRBQjF0aC1RSXRISDFPZkI1bXBYTEp0YjRMdWJrOVc4OF9hdUlCU3lOR1pFVmIyeEtTeHNOOVdHcy16WDJuOGJ5WHpmV0szaUoyVm4?oc=5",
-        "date": "Sun, 06 Dec 2026"
+        "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+        "publisher": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
+        "date": "2026-12-07"
       },
       {
-        "title": "Baird Initiates Coverage of Anthropic, PBC at Outperform - Nasdaq",
-        "publisher": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXN4LVdCN1Bubi1BTEdzazZHYnpWSHRuUWhhZUJoRktTeGRwQmFVYWVWTDlVYUxkUXk5TG8xZ2txVm1BM2htLTlCUHFDalZPOF9HODZOZVRtX3ptYmJDRFhSNGpXYzc5Y0xqd2syamp3aU1ZcE4xYVczMmwyallPMkl2SjBBWUxy?oc=5",
-        "date": "Wed, 02 Dec 2026"
+        "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+        "date": "2026-12-07"
       },
       {
-        "title": "Anthropic PBC (ANT) Wins New Enterprise And Compliance Clients For Claude AI - Yahoo Finance",
-        "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXRqaW9jeV9sM2tackRmb0M1OWpPUjlQczBROS1Gdm92dkUzOWtKU21mU1RYLU5OS09qU2M2THZ1TE84RWpuRVpyTWR2cFhnSXVsSzFxMndfeDBjYU1vY21PSklwZWFDYzJMYmRBdnhPbTJDR2xBLWZWUjFNWEtNUFUxLWdIWERXN2sxYUtsZktoTXhkTF9reGVWUG1UQQ?oc=5",
-        "date": "Tue, 01 Dec 2026"
+        "title": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic)",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/this-recent-ipo-could-soar-by-198-according-to-wall-street-hint-it-s-not-spacex-or-anthropic/",
+        "date": "2026-12-06"
       },
       {
-        "title": "Anthropic Stock Has More Post-IPO Upside: Ives Says Runway 'Still in Early Days' - Benzinga",
-        "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM3loYkRDT0JwNVlYYndJbFRyc1BRczBnN2xTR2JudjlhWm8zcTFBUmlQNXMwYUo0REpUZTRMZnd3b0liNm9XdkZ2TnA4Qnh3SHBnb1JSeERsOXJ0YW1GWndPMEZDNWFtV21PdFhSWlhKckpRMzRxZ3BBMW5TVWJuQ2ktRUNtdEluR3NnNVlLRGhTMG5UeU9rQlVNSjY5bHA5YWZtaDlITU0wZkJyZUg0eVl2cWl1V0lPcHBPazd5ZnZEVnl5S1BoTzBRbnU0NGJETzdYX2s4TlNaN3M1cFRiX2RXY0gtVWtO?oc=5",
-        "date": "Mon, 30 Nov 2026"
+        "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/",
+        "date": "2026-12-06"
       },
       {
-        "title": "Anthropic's slide tests Wall Street's lofty bets on future AI profits - Reuters",
-        "publisher": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE1sRHlKd3Y1aUpqaUVpeFQ3QjFmX191blVmM1gyS0hidW81RjFjSXJjQndnODAwQU9qb3VkYkJfZ3ppYzdBQ1J5cTRUaDMzamxvZVNsYzB6RUpiVzd2RlhxV2hKaDRjTFdhamRKZ3g3MXZDY1c5c3NMalpmc09aQ3JnNGEyQTR5NG85OW9VTEE1NW9md1VKdFYxeTlnbWNjd25UcjVwamhDX1pIaXc?oc=5",
-        "date": "Wed, 25 Nov 2026"
+        "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/",
+        "date": "2026-12-06"
       },
       {
-        "title": "Anthropic Stock Has More Post-IPO Upside: Ives Says Runway 'Still in Early Days' - TradingView",
-        "publisher": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMERwbXUwOTUwZTd0Mjl6a2dBVGlsT1E4Sld3TU5HYTM4OHo1X0thNEg5ei1lb0VmSDYxZWlPVjdWSWVLZ2s0b0FHd1ROTXNmYnkzQkxMRFNzTkpfUHlxcVFYR1JWUS03ZjNmaHMyVVh2WC15bXFLME8xQmw1X0VsSktSR3IzdmVjRHZGN1Fic2R0bno5VzZXakRuMUZ4aDQyNHdhWktLa0M2UG9maUlQdkQ2YmZ6M1V5TWozRUVTVzRRUldVT2FZZW1UaFRmRkJCUXc?oc=5",
-        "date": "Mon, 30 Nov 2026"
+        "title": "Broadcom's $115B AI promise faces its biggest test yet",
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet",
+        "date": "2026-12-06"
       }
     ],
     "news_ko": [
-      {
-        "title": "Anthropic, PBC 선물 가격 | ANT 무기한 선물 가격·미결제약정·펀딩비 - CoinGlass",
-        "publisher": "CoinGlass",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83T091anRnSV83MHB2U3MySUwybTJKUUFQZHlIOEwzcEYwSXV4NExYMDlXV0t5WTR4bVh6Ym05T3JCRnMwazAzSDhWMWxKREJqMnUtZm1R?oc=5",
-        "date": "Fri, 04 Dec 2026"
-      },
       {
         "title": "매출 전망이 개선되면서 앤트로픽(ANT) 주가가 50% 저평가되었을 가능성 - Simply Wall St",
         "publisher": "Simply Wall St",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2NnMS1EWlRsTVUtR3lrdG5NLU9QNHcxVW9LM2ZhTkhtTVk0OVg4UDU4MWZ4QjNRMWVuV2U1OHJncHAtS1V6UmNKakVCQWVrSDF6cWdiOVVkOU1HQnJ3UWFTcU1ncUVjbnAxMmJGcE0yRFJPdWhVVl9zenpXcnE2ekVNUGJMczltZENNcFVJMF9RakNY0gGaAUFVX3lxTFBCakZlUW1FWk9wTElZN1NEUnowQkpGMlV3UTlWNXY5VC1LUmFOaVBtTVRuc3NSa0hvRVdrbThsazZvOFZvY3Zqc1VMeFM1SmJBWUh5aldWbUF4VG9oV2E4SzN1b0hFdlIzeFM5M2tNci0tbXdlNnlrcGM0U0RhSTdIWXdEWE1HM1JubV8yclVVNzNLRVVwRjloUVE?oc=5",
         "date": "Thu, 03 Dec 2026"
+      },
+      {
+        "title": "AI 2027’s Author Predicted the Top AI Lab Would Earn “$55 Billion a Year” by Now. Here’s Where Anthropic Stands - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbDFzWF9jQks4ZnhaVnpSVUtwZzhRUHI3dHYtNl9IZ29ZTzNsSjRkeS04ZUlMNk1GbFcxUVVKejRaVjMyeVlIZjJ2SDBBSGY1dERDeHdyUVd2NFlDbi1DbHlCYkNSSWpQSklWLXlLQnUxS0tCSml0aW1zUHJ0TGpiaGgzOWd6YjduZEtwVXRVeDNranl1MmhlWlh1ZzVfczFTTGZIcjdHOFVuaXlXTWh2dXdJZUNYbWw2WWdQTzMwNlhydTlMRWtNVURxSy0wZUE?oc=5",
+        "date": "Sat, 05 Dec 2026"
       },
       {
         "title": "앤트로픽, 나스닥100 직행…127억달러 매수 전망 - OBC 뉴스",
@@ -457,19 +445,27 @@
         "date": "Wed, 02 Dec 2026"
       },
       {
+        "title": "Anthropic PBC (NasdaqGS:ANT) 주가 전망 및 애널리스트 예측 - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGxHQnpDZXB6M2pWc1Z1ZTZVUVdtc0h5OFJ1Z2JiU3J4akV2VjJ1QzVsMk9aX2UySllfQXN3NDZLQnVfOE83UEo1ZHBUMEJlOFVYZUxlbEpXa0pUSHVwVUJPcmZ5S0hOY3dlRlYtVzdsNzM0ZXBFUUZJcWFfN2dGbA?oc=5",
+        "date": "Thu, 29 Oct 2026"
+      },
+      {
         "title": "앤디 재시, 아마존의 오픈 에르고 모델이 \"선도적인 폐쇄형 모델과 동등한 수준\"이라고 평가. 이는 Anthropic에 문제가 된다 - TIKR.com",
         "publisher": "TIKR.com",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUZfeWQ0UHVFT2g3czA0eThlY003UERyOERYbk50V1hWZjFhZVJuaEpqVXc3UDV2NUIwdVY0OGJybjZ0a2FHWkR0U2l3TlhTM0U1anhENHdqb0hfZjdwSEVvWktDU2NqLVJqT2hIbmltT0tmR1hnQVNmM2hZWXJ0VWhiVHJRc1FtZE5NbVNmUUlzQ0NSSDNlNEZ6Smx2UG85aFllN3FPRGkyT2lkRnlibXBHOHVUdkZUbVJrd1MyVEFVRkZwRWZSZVEwSWplX1Q4SjFBTUtmZmo?oc=5",
         "date": "Thu, 03 Dec 2026"
-      },
-      {
-        "title": "앤트로픽, 사상 최대 규모 IPO… 강세 전망은 바뀌었나? - Simply Wall St",
-        "publisher": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcFpXNGZueXN1bG4wRXY1N0NNYlZLTmh4QVdaZmZsQXV4QXJhMDBoQW1YbjE4RW15OV90NzE5SnA4MlIwX20zdnJQSHU3VzliRUZMMEZoX1plMnZYdUJPMGZkam5FX3ZrQlNLR3o1RGh4ajVlN2VCcWZ1dUxCcE95eHcya2RJdDFyQ19wQ0xRTndVSHAt0gGaAUFVX3lxTE9Ed1hSeGhqdXpSaHRaeWpESk1XTm1ZVWJ2cjFtVWVCQ1hZdER5cE9QNXVlUThLZHVJQUV5SXdlU0N3LUNJNkZoVUZ3MEZpY2J4dEhRQ0hXSm1Iek84Zl9tRElKQXQxeTh6TUFhWFhSOER1ZUJEQzFHMTR1Q1A3VTd1YjVqZWNYVFRnRVFBbE5lbjJYMWpoR2Foa0E?oc=5",
-        "date": "Fri, 20 Nov 2026"
       }
     ]
   },
-  "notion_published": true,
-  "notion_url": null
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-07 02:51 UTC",
+    "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
+    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
+    "issues": []
+  }
 }
