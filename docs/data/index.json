@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 08:14 UTC",
+  "updated_at": "2026-12-07 08:22 UTC",
   "reports": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. - New York Re",
+      "name_ko": "에이에스엠엘",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "currency": "USD",
+      "current_price": 1323.35,
+      "market_cap_usd_b": 510.04,
+      "generated_at": "2026-12-07 08:22 UTC",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 32.6,
+      "forward_pe": 20.86,
+      "peg": 0.5,
+      "roe_pct": 65.98,
+      "roic_pct": 91.0,
+      "target_price": 2072.0,
+      "target_upside_pct": 56.57,
+      "graham_price": 2374.72,
+      "one_liner": "ASML Holding N.V. - New York Re (ASML) — Technology / Semiconductor Equipment & Materials",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "003230.KS",
       "name": "SamyangFood",

@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-07 08:15 UTC",
+  "updated_at": "2026-12-07 08:22 UTC",
   "jobs": [
+    {
+      "ticker": "ASML",
+      "name": "에이에스엠엘",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-07 08:22 UTC"
+    },
     {
       "ticker": "003230.KS",
       "name": "삼양식품",
