@@ -1,0 +1,619 @@
+{
+  "ticker": "AMZN",
+  "generated_at": "2026-12-07 02:11 UTC",
+  "profile": {
+    "short_name": "Amazon.com, Inc.",
+    "long_name": "Amazon.com, Inc.",
+    "exchange": "NMS",
+    "sector": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "website": "https://www.amazon.com",
+    "currency": "USD",
+    "current_price": 254.52,
+    "market_cap_usd_b": 2752.16,
+    "week52_high": 287.2,
+    "week52_low": 196.0,
+    "beta": 1.49,
+    "summary_en": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington."
+  },
+  "scorecard": {
+    "pass": 7,
+    "warn": 2,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 11.14%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 11.14,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 469822.0,
+          "revenue_growth_pct": 21.7,
+          "net_income_usd_m": 33364.0,
+          "eps": 3.24
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 513983.0,
+          "revenue_growth_pct": 9.4,
+          "net_income_usd_m": -2722.0,
+          "eps": -0.27
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 574785.0,
+          "revenue_growth_pct": 11.83,
+          "net_income_usd_m": 30425.0,
+          "eps": 2.9
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 637959.0,
+          "revenue_growth_pct": 10.99,
+          "net_income_usd_m": 59248.0,
+          "eps": 5.53
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 716924.0,
+          "revenue_growth_pct": 12.38,
+          "net_income_usd_m": 77670.0,
+          "eps": 7.17
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 797455.0,
+          "revenue_growth_pct": 15.35,
+          "net_income_usd_m": 134779.0,
+          "eps": 12.37
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 95.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 95.2,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 45,
+          "buy": 16,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 64
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 46,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 64
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 44,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 62
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 43,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 61
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 45,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 62
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 45,
+          "buy": 14,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 62
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "BMO Capital",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$390",
+          "upside": "+53.23%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "Rosenblatt Securities",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$310 → $360",
+          "upside": "+41.44%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$335",
+          "upside": "+31.62%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "J.P. Morgan",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$365",
+          "upside": "+43.41%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Bank of America Securities",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$317",
+          "upside": "+24.55%",
+          "date": "Dec 3, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "warn",
+      "summary": "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다.",
+      "eps_spread_pct": 36.7,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 824285.0,
+          "avg_usd_m": 829231.79,
+          "high_usd_m": 837435.0,
+          "growth_pct": 15.67,
+          "num_analysts": 57
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 902078.0,
+          "avg_usd_m": 960548.42,
+          "high_usd_m": 984051.0,
+          "growth_pct": 15.84,
+          "num_analysts": 61
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 12.04,
+          "avg": 12.8,
+          "high": 13.08,
+          "growth_pct": 78.5,
+          "num_analysts": 53
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 9.03,
+          "avg": 10.67,
+          "high": 12.95,
+          "growth_pct": -16.63,
+          "num_analysts": 58
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 20.57배(Forward 23.73배)로 과거 평균(43.25배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 20.57,
+      "forward_pe": 23.73,
+      "historical_avg_pe": 43.25,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 50.68,
+          "forward_pe": 84.84
+        },
+        {
+          "period": "FY 2022",
+          "pe": null,
+          "forward_pe": 60.23
+        },
+        {
+          "period": "FY 2023",
+          "pe": 51.61,
+          "forward_pe": 45.35
+        },
+        {
+          "period": "FY 2024",
+          "pe": 38.94,
+          "forward_pe": 37.46
+        },
+        {
+          "period": "FY 2025",
+          "pe": 31.77,
+          "forward_pe": 31.01
+        },
+        {
+          "period": "Current",
+          "pe": 20.57,
+          "forward_pe": 25.73
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.89로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.89,
+      "dividend_yield_pct": 0.0,
+      "dividend_ttm_raw": "-",
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": 3.34,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2022",
+          "peg": 1.95,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2023",
+          "peg": 1.68,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2024",
+          "peg": 1.69,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 1.81,
+          "dividend_yield": null
+        },
+        {
+          "period": "Current",
+          "peg": 1.09,
+          "dividend_yield": null
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "월가 애널리스트 평균 목표주가 $326.34 (현재가 대비 +28.2%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 230.0,
+        "average": 326.34,
+        "median": 328.0,
+        "high": 405.0,
+        "upside_pct": 28.22,
+        "num_analysts": 60
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "보통",
+        "debt_to_equity": 0.48,
+        "current_ratio": 0.99,
+        "fcf_margin_pct": -4.4
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($764.43)가 현재 주가($254.52) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 20.57,
+      "current_price": 254.52,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 21.99,
+        "fair_per": 52.48,
+        "fair_price": 649.35,
+        "upside_pct": 155.13,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 78.5
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": -16.63
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 26.64,
+        "fair_per": 61.78,
+        "fair_price": 764.43,
+        "upside_pct": 200.34,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 27.42% (기간 평균 19.73%), 부채비율 0.48로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 27.42,
+      "avg_roe_pct": 19.73,
+      "std_roe_pct": 10.35,
+      "debt_to_equity": 0.48,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 28.81,
+          "debt_to_equity": 1.01
+        },
+        {
+          "period": "FY 2022",
+          "roe": -1.92,
+          "debt_to_equity": 1.16
+        },
+        {
+          "period": "FY 2023",
+          "roe": 17.49,
+          "debt_to_equity": 0.8
+        },
+        {
+          "period": "FY 2024",
+          "roe": 24.29,
+          "debt_to_equity": 0.54
+        },
+        {
+          "period": "FY 2025",
+          "roe": 22.29,
+          "debt_to_equity": 0.43
+        },
+        {
+          "period": "Current",
+          "roe": 27.42,
+          "debt_to_equity": 0.5
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 13.06% (기간 평균 13.43%) → [경쟁력 있는 기업 (10~15%)]",
+      "current_roic_pct": 13.06,
+      "avg_roic_pct": 13.43,
+      "grade": "경쟁력 있는 기업 (10~15%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "roic": 14.71
+        },
+        {
+          "period": "FY 2022",
+          "roic": 6.24
+        },
+        {
+          "period": "FY 2023",
+          "roic": 11.43
+        },
+        {
+          "period": "FY 2024",
+          "roic": 19.23
+        },
+        {
+          "period": "FY 2025",
+          "roic": 15.92
+        },
+        {
+          "period": "Current",
+          "roic": 13.06
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/amzn/",
+      "financials": "https://stockanalysis.com/stocks/amzn/financials/",
+      "ratios": "https://stockanalysis.com/stocks/amzn/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/amzn/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=AMZN",
+    "yahoo_finance": "https://finance.yahoo.com/quote/AMZN/"
+  },
+  "name_ko": "아마존",
+  "qualitative": {
+    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "one_liner": "Amazon.com, Inc. (AMZN) — Consumer Cyclical / Internet Retail",
+    "business_overview": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable ",
+    "recent_issues": [
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 움직였습니다 상승 3.77%에 11월27일: 어떤 신호인가요? - TradingKey",
+        "detail": "출처: TradingKey (Fri, 27 Nov 2026)"
+      },
+      {
+        "title": "넷플릭스(NFLX), 1년 사이 주가 '반토막'...빅테크 공세에 부진 - 코인리더스",
+        "detail": "출처: 코인리더스 (Mon, 05 Oct 2026)"
+      },
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 하락 3.50%에 10월22일: 핵심 원인 공개 - TradingKey",
+        "detail": "출처: TradingKey (Thu, 22 Oct 2026)"
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
+        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "향후 실적 컨센서스 및 IR 자료 참고",
+        "detail": "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "catalysts": [
+        "최근 기준 매수/강력 매수 비중이 95.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+        "향후 매출 성장은 예상되나, EPS 흑자 전환 또는 수익성 추정치 변동 폭을 확인할 필요가 있습니다."
+      ],
+      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+    },
+    "investment_thesis": {
+      "short_term": "최근 기준 매수/강력 매수 비중이 95.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "long_term": "현재 ROIC 13.06% (기간 평균 13.43%) → [경쟁력 있는 기업 (10~15%)]",
+      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+    },
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-12-04",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-10-30",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-29",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-14",
+        "description": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926107526/tm2624614d5_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-09",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000036/amzn-20260908.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
+        "publisher": "Benzinga",
+        "url": "https://finance.yahoo.com/economy/policy/articles/amazon-could-scrap-nyc-warehouse-003006714.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261206-hrc9qq65",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Amazon.com, Inc. (AMZN) Q3 FY2026 earnings call transcript - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEc4WHMzbkNCYnlRbkxEYmpicGFpaXNlSkRqT3RaS1JtSjMwUXlGSElmUUdELWdMOE45bkJ2T3RJOE8tdzAtZDRPc1ptM2NNY25DV25sR2U4clJ1cFM0ZmJTTjFpTjNZdEZHOXIwYURud1NjVkRIT25Sd3IwUzd3aFM4dzIzWlJFQ1hHVVRB?oc=5",
+        "date": "Thu, 29 Oct 2026"
+      },
+      {
+        "title": "AMZN - Amazon.com Inc Earnings - Finviz",
+        "publisher": "Finviz",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBERE13eDB1YVRpZ3IzZ1ladEVrbEdSZWhfd2RKTGtyMFo5TDdNamQ0cTYzbmpIbFZhMHFveDc3ZVhfV2FZOUZPYnFNbTZTQQ?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 움직였습니다 상승 3.77%에 11월27일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYXFHdjJNRjVtNU9rTTQ4R0NHR3NWSEp1b3M2ZENRdlZkTXJTTmNTVlk4cjVyMm5nQTN5dkZURWEtZUprdXlHb3RKOVkwbXU5Mjdtd25idzRROVNNeVI5YUlKU2RHbGd0SWdZSkJkeGVycmd3Z2xYQ3I4c2M1akF6QlNybXFKbnRpQWU2by1uQQ?oc=5",
+        "date": "Fri, 27 Nov 2026"
+      },
+      {
+        "title": "넷플릭스(NFLX), 1년 사이 주가 '반토막'...빅테크 공세에 부진 - 코인리더스",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GQkxNTlNQei1wMEhXU1pSOUEyb2tPd08tbnZZYS1McHBuNGVXUmtLUUx3ZjBRU2pDZGpKRVJKMXFwZ3ptYi1zdUpR?oc=5",
+        "date": "Mon, 05 Oct 2026"
+      },
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 하락 3.50%에 10월22일: 핵심 원인 공개 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWZVWXdiZ3NxV0oyRDA4RUZMMzVjWFg4c0s5a2VCNnM5M2ZuNUxKZU5BTVlWTGVuNGtZdTh4endNV3BOQnBGOE5LREFPcmowZTVoblhiUHBhLTI4SXlWRHN4RmEzWHhRRXBtT1d5aUJWMm80VGs2UEhpWWtEVzFsTjVZT1Fvb01td3RkQ3J1TQ?oc=5",
+        "date": "Thu, 22 Oct 2026"
+      },
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 상승 4.06%에 11월2일: 전체 분석 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2NXb1RQRmpKanhodGdvWUxuWTVLeUJTRFhtRHBjaExOaTZNV1gyaThmSUZXY1Q2X2REQmRuYTJrYzZUZjN1TjJSaG1KcTdoQmpsRTdvSlpvenhiMlkzdm15dmpVYUZWa3I2bDJvbkphWDNYRm1GaUFKYXZ6MElSRzdBLVJyczlkSWkwazNLTQ?oc=5",
+        "date": "Mon, 02 Nov 2026"
+      },
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 상승 7.24%에 11월4일: 전체 분석 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRFdSSnFSY2NlZVJjd1hITEkwSkh3M0VhR1EzZExCSC1XV0xPeFdwaERudzRHMUNqaVN4M0c5cTQ3OXp4SWRaQWd2emFXYm5wVUNhUmp5a3dHOGI4aG5kTmcxRFZfcE5KT0Jjd0Ezc1RmWm92UTBkSDM1aWhIY2FRb1piQVU0ZUZFSk54TnUtNA?oc=5",
+        "date": "Wed, 04 Nov 2026"
+      },
+      {
+        "title": "Amazon.com Inc (AMZN) 주식 움직였습니다 상승 4.50%에 7월30일: 핵심 원인 공개 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObm51NGJydG0xZE1VNXJRZjZBdndad1lqR1dnek9fSUZLcTVBb1E0b2p4Q01YMXpaZllIenBtWXAyMkcxaHkwN0JiRXhWLUNidklnV0Z6V3JWTGd1bFExeTc4YmVlazNiV0Vnc25vcXhfZUp0TEtUY0RTRHhMRV9Sai1SZ01tYzVfeXhzRFJWQQ?oc=5",
+        "date": "Thu, 30 Jul 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null
+}

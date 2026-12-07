@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-07 01:56 UTC",
+  "updated_at": "2026-12-07 02:11 UTC",
   "reports": [
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "name_ko": "아마존",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "currency": "USD",
+      "current_price": 254.52,
+      "market_cap_usd_b": 2752.16,
+      "generated_at": "2026-12-07 02:11 UTC",
+      "scorecard": {
+        "pass": 7,
+        "warn": 2,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 20.57,
+      "forward_pe": 23.73,
+      "peg": 0.89,
+      "roe_pct": 27.42,
+      "roic_pct": 13.06,
+      "target_price": 326.34,
+      "target_upside_pct": 28.22,
+      "graham_price": 764.43,
+      "one_liner": "Amazon.com, Inc. (AMZN) — Consumer Cyclical / Internet Retail",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "005930.KS",
       "name": "SamsungElec",
