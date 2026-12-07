@@ -1,6 +1,6 @@
 {
   "ticker": "267260.KS",
-  "generated_at": "2026-12-07 14:52 UTC",
+  "generated_at": "2026-12-07 15:06 UTC",
   "profile": {
     "short_name": "HD HYUNDAI ELECTRIC",
     "long_name": "HD Hyundai Electric Co., Ltd.",
@@ -483,12 +483,6 @@
         "date": "Mon, 16 Nov 2026"
       },
       {
-        "title": "HD Hyundai Electric Co., Ltd. (267260.KS) valuation measures and financial statistics - Yahoo Finance Australia",
-        "publisher": "Yahoo Finance Australia",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54aGt4VWxUaHVkTU4tWm9YUG5VZE85dlZIYkRyc2ZMNDFyZUctaE1YaHpldS1pRlJBb3hjdXNxN1Z3Q2NxMFdGWTVlWldrbm83R0tHSFRpWC1zc1dFOV8xNVFkUjFqUTJoODZxeA?oc=5",
-        "date": "Tue, 19 Jun 2018"
-      },
-      {
         "title": "Price performance - Yahoo Finance Singapore",
         "publisher": "Yahoo Finance Singapore",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05VlpFSUl0Y3NxYVE0RjI0UEV6d3QtZ1V5M0RRY05mLWM2QVoxc0RkTVhQamwxYUtOLXZnSEtlNURScEVqUnJaaWV3a3NiQzdkblpOZktZREhQNHc?oc=5",
@@ -499,6 +493,12 @@
         "publisher": "Yahoo Finance UK",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04aDNhNHQ1aXhhV2ROX2tla0JSbnhQNHNyZUFUSmE4ckxGMXMzcDBodENicjlCdHVCVWVsY1h5VXl6YmgtbjE0UXAwQnljZUkzbzhxZ1VTa3A?oc=5",
         "date": "Mon, 04 Jun 2018"
+      },
+      {
+        "title": "LS ELECTRIC Co., Ltd. (010120.KS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiWkVYdkt3b2ozUEx3WkpFQVg0WWJRdXpIX3JlRllrRFBMWDQ4UFhrUWx4UXBycDZ2a0VJYXl3TEVock5UWDRSYXVEVml3aDBJLWNLN2JrME0?oc=5",
+        "date": "Wed, 21 Feb 2018"
       }
     ],
     "news_ko": [
@@ -544,7 +544,7 @@
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 14:52 UTC",
+    "reviewed_at": "2026-12-07 15:06 UTC",
     "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
     "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
     "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",

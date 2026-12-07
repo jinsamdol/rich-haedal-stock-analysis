@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 14:52 UTC",
+  "updated_at": "2026-12-07 15:06 UTC",
   "reports": [
     {
       "ticker": "267260.KS",
@@ -10,7 +10,7 @@
       "currency": "KRW",
       "current_price": 556000.0,
       "market_cap_usd_b": 20011.94,
-      "generated_at": "2026-12-07 14:52 UTC",
+      "generated_at": "2026-12-07 15:06 UTC",
       "scorecard": {
         "pass": 9,
         "warn": 0,
