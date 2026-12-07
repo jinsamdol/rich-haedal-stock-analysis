@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:02 KST",
+  "updated_at": "2026-12-08 01:10 KST",
   "reports": [
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "name_ko": "브로드컴",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "currency": "USD",
+      "current_price": 309.43,
+      "market_cap_usd_b": 1477.1,
+      "generated_at": "2026-12-08 01:10 KST",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 39.53,
+      "forward_pe": 16.06,
+      "peg": 0.25,
+      "roe_pct": 44.25,
+      "roic_pct": 31.4,
+      "target_price": 516.62,
+      "target_upside_pct": 66.96,
+      "graham_price": 457.92,
+      "one_liner": "AI 커스텀 칩(ASIC) 독점력과 VMware 소프트웨어 시너지를 바탕으로 압도적 캐시카우를 창출하는 핵심 반도체 거인",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "SNDK",
       "name": "Sandisk Corporation",
@@ -434,35 +463,6 @@
       "graham_price": null,
       "one_liner": "Moderna, Inc. (MRNA) — Healthcare / Biotechnology",
       "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "name_ko": "브로드컴",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "currency": "USD",
-      "current_price": 317.18,
-      "market_cap_usd_b": 1514.1,
-      "generated_at": "2026-12-07 02:27 UTC",
-      "scorecard": {
-        "pass": 9,
-        "warn": 0,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 40.49,
-      "forward_pe": 16.46,
-      "peg": 0.26,
-      "roe_pct": 44.25,
-      "roic_pct": 31.4,
-      "target_price": 519.17,
-      "target_upside_pct": 63.68,
-      "graham_price": 458.26,
-      "one_liner": "맞춤형 AI 반도체(ASIC/XPU)와 초고속 네트워크 칩, 고마진 VMware 소프트웨어를 결합한 AI 인프라 핵심 수혜주",
-      "notion_published": true,
       "notion_url": null
     }
   ]

@@ -9,6 +9,13 @@
       "updated_at": "2026-12-08 01:11 KST"
     },
     {
+      "ticker": "AVGO",
+      "name": "브로드컴",
+      "status": "success",
+      "reason": "리포트 내 정량 지표와 정성적 분석 서술 간 모순이 없으며, 주요 목표주가, 상승여력 및 밸류에이션 수치 계산이 정확하게 검증되어 배포에 적합합니다.",
+      "updated_at": "2026-12-08 01:11 KST"
+    },
+    {
       "ticker": "SNDK",
       "name": "샌디스크",
       "status": "success",
