@@ -30,6 +30,13 @@
       "updated_at": "2026-12-08 01:12 KST"
     },
     {
+      "ticker": "ASML",
+      "name": "에이에스엠엘",
+      "status": "success",
+      "reason": "수치 지표와 정성적 분석 서술 간 모순이 없으며, 주요 정성적 주장(대중국 규제 대응, EUV 독점성, 밸류에이션 등)이 수집된 수치 및 뉴스 출처에 기반하여 작성되었습니다.",
+      "updated_at": "2026-12-08 01:12 KST"
+    },
+    {
       "ticker": "ANT",
       "name": "앤스로픽",
       "status": "error",
@@ -84,13 +91,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 08:25 UTC"
-    },
-    {
-      "ticker": "ASML",
-      "name": "에이에스엠엘",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 08:22 UTC"
     },
     {
       "ticker": "278470.KS",

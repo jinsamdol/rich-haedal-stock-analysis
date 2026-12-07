@@ -1,6 +1,6 @@
 {
   "ticker": "ASML",
-  "generated_at": "2026-12-07 08:22 UTC",
+  "generated_at": "2026-12-08 01:11 KST",
   "profile": {
     "short_name": "ASML Holding N.V. - New York Re",
     "long_name": "ASML Holding N.V.",
@@ -9,8 +9,8 @@
     "industry": "Semiconductor Equipment & Materials",
     "website": "https://www.asml.com",
     "currency": "USD",
-    "current_price": 1323.35,
-    "market_cap_usd_b": 510.04,
+    "current_price": 1324.29,
+    "market_cap_usd_b": 510.4,
     "week52_high": 1999.96,
     "week52_low": 1010.01,
     "beta": 1.86,
@@ -142,7 +142,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$1,523 → $2,314",
-          "upside": "+74.84%",
+          "upside": "+74.75%",
           "date": "Oct 16, 2026"
         },
         {
@@ -150,7 +150,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$2,713",
-          "upside": "+105.02%",
+          "upside": "+104.92%",
           "date": "Oct 16, 2026"
         },
         {
@@ -158,7 +158,7 @@
           "rating": "Buy",
           "action": "Reiterates",
           "price_target": "$2,100",
-          "upside": "+58.69%",
+          "upside": "+58.61%",
           "date": "Oct 15, 2026"
         },
         {
@@ -166,7 +166,7 @@
           "rating": "Buy",
           "action": "Reiterates",
           "price_target": "$2,400 → $2,350",
-          "upside": "+77.58%",
+          "upside": "+77.49%",
           "date": "Oct 15, 2026"
         },
         {
@@ -174,7 +174,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$2,775 → $2,721",
-          "upside": "+105.59%",
+          "upside": "+105.49%",
           "date": "Oct 14, 2026"
         }
       ]
@@ -224,9 +224,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 32.6배(Forward 20.86배)로 과거 평균(38.23배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 32.6,
-      "forward_pe": 20.86,
+      "summary": "현재 PER 32.62배(Forward 20.88배)로 과거 평균(38.23배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 32.62,
+      "forward_pe": 20.88,
       "historical_avg_pe": 38.23,
       "history": [
         {
@@ -256,7 +256,7 @@
         },
         {
           "period": "Current",
-          "pe": 34.96,
+          "pe": 34.85,
           "forward_pe": null
         }
       ]
@@ -304,13 +304,13 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 $2,072.00 (현재가 대비 +56.6%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $2,072.00 (현재가 대비 +56.5%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 837.78,
         "average": 2072.0,
         "median": 2148.0,
         "high": 2847.0,
-        "upside_pct": 56.57,
+        "upside_pct": 56.46,
         "num_analysts": 16
       },
       "dcf": {
@@ -323,7 +323,7 @@
           "terminal_growth_pct": 3.0
         },
         "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
-        "upside_pct": -20.01
+        "upside_pct": -20.07
       },
       "financial_health": {
         "grade": "강함",
@@ -335,18 +335,18 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가($2,374.72) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($1,323.35) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가($2,374.95) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($1,324.29) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 32.6,
-      "current_price": 1323.35,
+      "pe_used": 32.62,
+      "current_price": 1324.29,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 51.86,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 2374.72,
-        "upside_pct": 79.45,
+        "fair_price": 2374.95,
+        "upside_pct": 79.34,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -365,8 +365,8 @@
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 2374.72,
-        "upside_pct": 79.45,
+        "fair_price": 2374.95,
+        "upside_pct": 79.34,
         "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
       }
     },
@@ -459,42 +459,55 @@
   },
   "name_ko": "에이에스엠엘",
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
-    "one_liner": "ASML Holding N.V. - New York Re (ASML) — Technology / Semiconductor Equipment & Materials",
-    "business_overview": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers met",
+    "one_liner": "첨단 극자외선(EUV) 노광장비 시장의 독점적 지위를 바탕으로 AI 시대 반도체 초격차를 견인하는 무결점 주도주",
+    "business_overview": "ASML은 첨단 반도체 제조의 핵심인 극자외선(EUV) 및 심자외선(DUV) 노광장비를 독점 공급하는 세계 유일의 반도체 장비 메이커입니다. 파운드리 및 메모리 선단 공정에 필수적인 노광 기술과 관련 계측·검사 장비, 소프트웨어를 통합 제공하며 독보적인 비즈니스 모델과 압도적인 ROIC(91.0%)를 유지하고 있습니다.",
     "recent_issues": [
       {
-        "title": "오니티 그룹(ONIT) 2026년 3분기 실적 발표 콘퍼런스콜: 조정 ROE 19% 달성 - TradingKey",
-        "detail": "출처: TradingKey (Thu, 05 Nov 2026)"
+        "title": "TSMC 등 주요 고객사의 장비 공급 부족 호소 및 완판(Sold Out) 기조",
+        "detail": "TSMC 경영진의 장비 수급 부족 언급과 장기 수주잔고 확충은 ASML 장비에 대한 강력한 수요를 입증하고 있습니다. 2026~2027년 생산 물량이 대부분 매진된 가운데, 시장의 관심은 단순 수요 여부를 넘어 생산 능력 확충 및 출하 속도로 이동하고 있습니다."
+      },
+      {
+        "title": "미국 규제(MATCH 법안) 대응을 위한 네덜란드 정부의 대미 로비",
+        "detail": "미국의 대중국 반도체 장비 규제 강화 법안(MATCH bill) 추진에 대응해 네덜란드 통상장관이 워싱턴을 방문하는 등 지정학적 불확실성이 지속되고 있습니다. 이는 대중국 장비 수출 및 유지보수 매출 제한 가능성에 대한 리스크 요소로 작용하고 있습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "미·중 지정학적 무역 갈등 및 대중국 수출 규제 강화",
+        "detail": "미국 정부의 대중국 장비 규제 강화 조치 및 추가 법 제정 움직임은 ASML의 주요 매출처 중 하나인 중국 시장 내 장비 공급 및 서비스 매출 축소로 이어질 수 있습니다."
+      },
+      {
+        "title": "차기 실적 추정치 불확실성 및 장비 인도 시점 지연 리스크",
+        "detail": "차기 EPS 상·하단 편차가 46.4%로 다소 넓게 형성되어 있어, 공급망 병목이나 차세대 High-NA EUV 장비의 인프라 구축 지연 시 단기 실적 변동성이 확대될 수 있습니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 46.4%는 유의)"
+        "title": "AI 반도체 수요 폭발에 따른 차세대 High-NA EUV 장비 도입 본격화",
+        "detail": "2nm 이하 최첨단 파운드리 공정 및 HBM/DRAM 선단 공정 전환에 따라 단가가 높은 High-NA EUV 장비 출하가 본격화되며 장당 평균판매단가(ASP)와 마진이 동반 상승할 전망입니다."
+      },
+      {
+        "title": "압도적 독점 해자 기반의 고마진 설치기반 서비스(Installed Base Management) 성장",
+        "detail": "전 세계에 설치된 노광장비의 업그레이드, 유지보수, 소프트웨어 제어 솔루션 매출이 누적되며 경기 변동에 강한 고마진 반복 매출(Recurring Revenue) 구조가 한층 강화되고 있습니다."
       }
     ],
     "multiple_expansion": {
-      "verdict": "중립 (실적 검증 필요)",
-      "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 선행 PER 20.88배, PEG 0.5 수준으로 과거 평균(PER 38.23배) 대비 밸류에이션 매력이 뛰어납니다. 대체 불가능한 독점적 위치와 ROE 65.98%, ROIC 91.0%에 달하는 무결점 재무 지표는 높은 프리미엄 멀티플 부과를 충분히 정당화합니다.",
       "catalysts": [
-        "최근 기준 매수/강력 매수 비중이 92.7%로 압도적이며, 매도 의견 비중(2.4%)은 매우 낮습니다.",
-        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 46.4%는 유의)"
+        "AI 칩 수요 폭발에 따른 주요 고객사(TSMC, 삼성, 인텔, 미크론 등)의 선단 공정 CapEx 확대",
+        "High-NA EUV 장비 상용화 본격화에 따른 평균판매단가(ASP) 및 영업이익률 대폭 개선",
+        "15.1%의 연평균 매출 성장률과 PEG 0.5가 증명하는 강력한 실적 가시성"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "미국 MATCH 법안 통과 등 지정학적 규제로 인한 대중국 유지보수 및 장비 매출의 급격한 디레이팅 발생 가능성"
     },
     "investment_thesis": {
-      "short_term": "최근 기준 매수/강력 매수 비중이 92.7%로 압도적이며, 매도 의견 비중(2.4%)은 매우 낮습니다.",
-      "long_term": "현재 ROIC 91.0% (기간 평균 78.86%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "미국의 규제 관련 잡음으로 주가 변동성이 나타나고 있으나, 선행 PER 20.88배와 목표주가($2,072.00) 대비 50% 이상의 상승 여력은 유의미한 매수 구간임을 시사합니다.",
+      "long_term": "AI 시대를 받치는 대체 불가능한 톨게이트 사업자로서, High-NA EUV 도입 확대에 따른 구조적 성장성과 90% 수준의 ROIC는 장기 기업가치 상승을 견인할 것입니다.",
+      "strategy": "지정학적 리스크 이슈로 인한 주가 눌림목을 활용한 분할 매수 전략을 권장하며, 분기별 EUV/High-NA 신규 수주액(Net Bookings) 및 대중국 매출 비중을 핵심 지표로 모니터링해야 합니다."
     },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
     "sec_filings": [
       {
         "form": "6-K",
@@ -535,40 +548,40 @@
     ],
     "news_en": [
       {
+        "title": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/technology/articles/dutch-trade-minister-heads-washington-141512485.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
+        "publisher": "Reuters",
+        "url": "https://ca.finance.yahoo.com/news/dutch-trade-minister-travels-us-121956978.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "London’s FTSE 100 Extends Gains, on Pace for Record",
+        "publisher": "The Wall Street Journal",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?siteid=yhoof2&yptr=yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "European shares hold ground as banks counter industrials weakness; GDP data, Fed in focus",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-edge-lower-tech-082525154.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?ref=yahoofinance&tlnk=yf-261207-6vr47c93",
+        "date": "2026-12-07"
+      },
+      {
         "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
         "publisher": "Motley Fool",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/",
         "date": "2026-12-06"
-      },
-      {
-        "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g",
-        "date": "2026-12-06"
-      },
-      {
-        "title": "This International ETF Has Been Around Since 2007, and It Has Beaten EFA Over 10 Years",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/etf/2026/12/06/this-international-etf-has-been-around-since-2007-and-it-has-beaten-efa-over-10-years/",
-        "date": "2026-12-06"
-      },
-      {
-        "title": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5",
-        "date": "2026-12-05"
-      },
-      {
-        "title": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6",
-        "date": "2026-12-05"
-      },
-      {
-        "title": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/applied-materials-is-up-20-in-a-year-stacy-rasgon-says-investors-price-in-a-peak-capex-probably-in-2027?ref=yahoofinance&tlnk=yf-261205-42pjqhxq",
-        "date": "2026-12-05"
       },
       {
         "title": "ASML Holding N.V. - New York Re (ASML) Stock Forecasts - Yahoo Finance",
@@ -596,10 +609,16 @@
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 08:22 UTC",
-    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
-    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
-    "issues": []
+    "reviewed_at": "2026-12-08 01:12 KST",
+    "reviewer": "Gemini API (gemini-3.6-flash) + Rule Engine",
+    "summary": "수치 지표와 정성적 분석 서술 간 모순이 없으며, 주요 정성적 주장(대중국 규제 대응, EUV 독점성, 밸류에이션 등)이 수집된 수치 및 뉴스 출처에 기반하여 작성되었습니다.",
+    "source_verification": "뉴스 출처 내 MATCH 법안 대응 기사 등 핵심 내용이 최근 이슈와 정량 지표에 잘 부합하나, 검색된 뉴스 목록 중 일부 무관한 타사 기사가 포함되어 있어 출처 필터링 보강 조치 조언이 가능합니다.",
+    "issues": [
+      {
+        "severity": "low",
+        "section": "sources/news_titles",
+        "detail": "수집된 뉴스 목록 중 '오니티 그룹(ONIT)' 관련 기사가 포함되어 있어 분석 대상 종목(ASML)과 무관한 출처가 혼입되었는지 확인이 필요합니다."
+      }
+    ]
   }
 }
