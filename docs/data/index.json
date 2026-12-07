@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 00:59 KST",
+  "updated_at": "2026-12-08 01:02 KST",
   "reports": [
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "name_ko": "샌디스크",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "currency": "USD",
+      "current_price": 90.72,
+      "market_cap_usd_b": 103.28,
+      "generated_at": "2026-12-08 01:02 KST",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 5.83,
+      "forward_pe": 2.53,
+      "peg": 0.04,
+      "roe_pct": 141.17,
+      "roic_pct": 162.71,
+      "target_price": 236.0,
+      "target_upside_pct": 160.14,
+      "graham_price": 910.31,
+      "one_liner": "Sandisk Corporation (SNDK) — Technology / Computer Hardware",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "GEV",
       "name": "GE Vernova Inc.",
@@ -114,35 +143,6 @@
       "target_upside_pct": 45.79,
       "graham_price": 1362129.74,
       "one_liner": "HD HYUNDAI ELECTRIC (267260.KS) — Industrials / Electrical Equipment & Parts",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "name_ko": "샌디스크",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "currency": "USD",
-      "current_price": 102.46,
-      "market_cap_usd_b": 116.63,
-      "generated_at": "2026-12-07 08:26 UTC",
-      "scorecard": {
-        "pass": 9,
-        "warn": 0,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 6.57,
-      "forward_pe": 2.86,
-      "peg": 0.05,
-      "roe_pct": 141.17,
-      "roic_pct": 162.71,
-      "target_price": 236.0,
-      "target_upside_pct": 130.33,
-      "graham_price": 912.32,
-      "one_liner": "Sandisk Corporation (SNDK) — Technology / Computer Hardware",
       "notion_published": false,
       "notion_url": null
     },

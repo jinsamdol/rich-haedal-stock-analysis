@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 01:00 KST",
+  "updated_at": "2026-12-08 01:03 KST",
   "jobs": [
+    {
+      "ticker": "SNDK",
+      "name": "샌디스크",
+      "status": "success",
+      "reason": "전반적인 정량 지표와 스코어카드 검증은 양호하나, 일부 정성적 항목(최근 이슈 및 리스크 요인)에서 API 혼잡으로 인한 미완성 텍스트가 존재하여 투자자 주의가 필요합니다.",
+      "updated_at": "2026-12-08 01:03 KST"
+    },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies ",
@@ -28,13 +35,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 15:45 UTC"
-    },
-    {
-      "ticker": "SNDK",
-      "name": "샌디스크",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 08:26 UTC"
     },
     {
       "ticker": "BE",
