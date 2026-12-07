@@ -729,17 +729,17 @@ function renderReportDetail(r) {
     <div class="card">
       <div class="card-head"><h3>9가지 기술적 분석 기준 종합표</h3></div>
       <div class="table-wrap">
-        <table class="data-table">
+        <table class="data-table criteria-table">
           <thead><tr><th>기준</th><th>판정</th><th>핵심 요약</th><th>목적</th></tr></thead>
           <tbody>
             ${criteriaRows
               .map(
                 ([name, purpose, obj]) => `
               <tr>
-                <td><strong>${escHtml(name)}</strong></td>
-                <td>${badgeHtml(obj.status)}</td>
-                <td style="white-space:normal;min-width:260px;">${escHtml(obj.summary || "-")}</td>
-                <td class="muted">${escHtml(purpose)}</td>
+                <td class="col-name"><strong>${escHtml(name)}</strong></td>
+                <td class="col-status">${badgeHtml(obj.status)}</td>
+                <td class="col-summary">${escHtml(obj.summary || "-")}</td>
+                <td class="col-purpose muted">${escHtml(purpose)}</td>
               </tr>`
               )
               .join("")}
@@ -761,10 +761,10 @@ function renderReportDetail(r) {
         <div class="chart-box"><canvas id="chartStep2"></canvas></div>
         ${
           Array.isArray(s2.recent_actions) && s2.recent_actions.length
-            ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>증권사</th><th>의견</th><th>목표가</th><th>일자</th></tr></thead><tbody>
+            ? `<div class="table-wrap"><table class="data-table actions-table"><thead><tr><th>증권사</th><th>의견</th><th>목표가</th><th>일자</th></tr></thead><tbody>
                 ${s2.recent_actions
                   .slice(0, 5)
-                  .map((a) => `<tr><td>${escHtml(a?.firm || "-")}</td><td><strong>${escHtml(a?.rating || "-")}</strong></td><td>${escHtml(a?.price_target || "-")}</td><td class="muted">${escHtml(a?.date || "-")}</td></tr>`)
+                  .map((a) => `<tr><td class="col-firm">${escHtml(a?.firm || "-")}</td><td class="col-rating"><strong>${escHtml(a?.rating || "-")}</strong></td><td class="col-target">${escHtml(a?.price_target || "-")}</td><td class="col-date muted">${escHtml(a?.date || "-")}</td></tr>`)
                   .join("")}
                </tbody></table></div>`
             : ""
@@ -775,8 +775,9 @@ function renderReportDetail(r) {
         <div class="card-head"><h3>${escHtml(s3.title || "3. 애널리스트 예상 실적")}</h3>${badgeHtml(s3.status)}</div>
         <div class="summary-callout ${statusMeta(s3.status).callout}">${escHtml(s3.summary || "-")}</div>
         <div class="chart-box"><canvas id="chartStep3"></canvas></div>
+        ${hasEstRows ? `<div class="mobile-scroll-hint mobile-scroll-hint-block" aria-hidden="true">← 좌우로 밀어 비교 →</div>` : ""}
         <div class="table-wrap">
-          <table class="data-table">
+          <table class="data-table sticky-first-col estimates-table">
             <thead><tr><th>구분</th><th>Low</th><th>Avg</th><th>High</th><th>YoY 성장률</th></tr></thead>
             <tbody>
               ${

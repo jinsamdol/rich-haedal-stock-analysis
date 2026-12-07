@@ -399,13 +399,72 @@ def run_suite() -> None:
         cdp.eval_js("document.getElementById('btnClearSettings').click()")
         print("[PASS] Re-analyze banner, settings modal validation, URL normalization & Escape close")
 
-        # Mobile viewport (375px) overflow check on ANT & Dashboard
+        # Mobile viewport (375x812) comprehensive UX verification
         cdp.send("Emulation.setDeviceMetricsOverride", {"width": 375, "height": 812, "deviceScaleFactor": 2, "mobile": True})
         assert not cdp.eval_js("document.documentElement.scrollWidth > window.innerWidth"), "ANT horizontal overflow on 375px mobile"
+
         cdp.eval_js("window.location.hash = '#/'")
         wait_for(cdp, "!document.getElementById('dashboardView').classList.contains('hidden')", "return to dashboard")
-        assert not cdp.eval_js("document.documentElement.scrollWidth > window.innerWidth"), "Dashboard horizontal overflow on 375px mobile"
-        print("[PASS] Mobile 375px layout zero horizontal overflow")
+        mob_dash = cdp.eval_js(
+            """(() => {
+                const th1 = document.querySelector('#summaryTable thead th:first-child');
+                const td1 = document.querySelector('#summaryTable tbody td:first-child');
+                const hint = document.querySelector('#dashboardView .mobile-scroll-hint');
+                const brand = document.querySelector('.brand-title');
+                return {
+                    overflowX: document.documentElement.scrollWidth > window.innerWidth,
+                    th1Pos: th1 ? getComputedStyle(th1).position : '',
+                    td1Pos: td1 ? getComputedStyle(td1).position : '',
+                    hintVisible: hint ? getComputedStyle(hint).display !== 'none' : false,
+                    brandH: brand ? Math.round(brand.getBoundingClientRect().height) : 0,
+                };
+            })()"""
+        )
+        assert not mob_dash["overflowX"], "Dashboard horizontal overflow on 375px mobile"
+        assert mob_dash["th1Pos"] == "sticky" and mob_dash["td1Pos"] == "sticky", f"Summary table sticky col inactive: {mob_dash}"
+        assert mob_dash["hintVisible"], "Dashboard mobile scroll hint should be visible at 375px"
+        assert mob_dash["brandH"] <= 32, f"Topbar brand title wrapped at 375px: height={mob_dash['brandH']}px"
+
+        for mob_tk, expect_actions in (("AVGO", True), ("005930.KS", False)):
+            cdp.eval_js(f"window.location.hash = '#/report/{mob_tk}'")
+            wait_for(cdp, f"document.querySelector('#detailView h1')?.textContent.includes('{mob_tk}')", f"mobile {mob_tk} detail")
+            mob_det = cdp.eval_js(
+                """(() => {
+                    const checkWrap = (sel) => {
+                        const tbl = document.querySelector(sel);
+                        const wrap = tbl ? tbl.closest('.table-wrap') : null;
+                        return wrap ? { sw: wrap.scrollWidth, cw: wrap.clientWidth } : null;
+                    };
+                    const estTh1 = document.querySelector('#detailView .estimates-table thead th:first-child');
+                    const quickBtn = document.getElementById('btnToggleQuickList');
+                    const quickPanel = document.getElementById('quickListPanel');
+                    const closeBtn = document.getElementById('btnCloseQuickList');
+                    quickBtn?.click();
+                    const openedOk = quickPanel ? !quickPanel.classList.contains('hidden') : false;
+                    const quickOverflow = document.documentElement.scrollWidth > window.innerWidth;
+                    closeBtn?.click();
+                    const closedOk = quickPanel ? quickPanel.classList.contains('hidden') : false;
+                    return {
+                        overflowX: document.documentElement.scrollWidth > window.innerWidth,
+                        criteria: checkWrap('#detailView .criteria-table'),
+                        actions: checkWrap('#detailView .actions-table'),
+                        roic: checkWrap('#detailView .roic-tier-table'),
+                        estTh1Pos: estTh1 ? getComputedStyle(estTh1).position : '',
+                        openedOk,
+                        quickOverflow,
+                        closedOk,
+                    };
+                })()"""
+            )
+            assert not mob_det["overflowX"], f"{mob_tk} horizontal overflow on 375px mobile"
+            assert mob_det["criteria"] and mob_det["criteria"]["sw"] <= mob_det["criteria"]["cw"], f"{mob_tk} criteria table overflow: {mob_det['criteria']}"
+            assert mob_det["roic"] and mob_det["roic"]["sw"] <= mob_det["roic"]["cw"], f"{mob_tk} ROIC table overflow: {mob_det['roic']}"
+            if expect_actions:
+                assert mob_det["actions"] and mob_det["actions"]["sw"] <= mob_det["actions"]["cw"], f"{mob_tk} Step 2 actions table overflow: {mob_det['actions']}"
+            assert mob_det["estTh1Pos"] == "sticky", f"{mob_tk} Step 3 estimates sticky col inactive: {mob_det['estTh1Pos']}"
+            assert mob_det["openedOk"] and mob_det["closedOk"] and not mob_det["quickOverflow"], f"{mob_tk} quick list toggle failed at 375px: {mob_det}"
+
+        print("[PASS] Mobile 375x812 audit (Dashboard, AVGO, 005930.KS: zero overflow, card-tables, sticky cols, quick list)")
 
         # Error route check
         cdp.eval_js("window.location.hash = '#/report/DOESNOTEXIST'")

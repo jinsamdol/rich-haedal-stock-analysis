@@ -7,7 +7,7 @@
   <title>해달 정기주주총회 · 9단계 주식 분석 리포트</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=20261208-2" />
+  <link rel="stylesheet" href="./styles.css?v=20261208-3" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -22,7 +22,7 @@
       </a>
       <div class="topbar-actions">
         <button class="btn btn-ghost" id="btnHome" type="button">리포트 관리</button>
-        <button class="btn btn-outline" id="btnSettings" type="button">⚙️ GitHub 연동 설정</button>
+        <button class="btn btn-outline" id="btnSettings" type="button">⚙️ <span class="hide-sm">GitHub </span>연동 설정</button>
       </div>
     </div>
   </header>
@@ -81,9 +81,10 @@
       <div class="card table-card">
         <div class="card-head">
           <h3>한눈에 비교하기 (핵심 지표 요약)</h3>
+          <span class="mobile-scroll-hint" aria-hidden="true">← 좌우로 밀어 비교 →</span>
         </div>
         <div class="table-wrap">
-          <table class="data-table" id="summaryTable">
+          <table class="data-table sticky-first-col" id="summaryTable">
             <thead>
               <tr>
                 <th>종목</th>
@@ -153,6 +154,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20261208-2"></script>
+  <script src="./app.js?v=20261208-3"></script>
 </body>
 </html>
