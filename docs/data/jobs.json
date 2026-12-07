@@ -16,6 +16,13 @@
       "updated_at": "2026-12-08 01:12 KST"
     },
     {
+      "ticker": "AMZN",
+      "name": "아마존",
+      "status": "success",
+      "reason": "제시된 AMZN 리포트는 정량 지표와 정성적 분석 내용이 일치하며, 밸류에이션 및 재무 비율 계산에 중대한 오류나 모순이 없어 배포 가능한 상태입니다.",
+      "updated_at": "2026-12-08 01:12 KST"
+    },
+    {
       "ticker": "ANT",
       "name": "앤스로픽",
       "status": "error",
