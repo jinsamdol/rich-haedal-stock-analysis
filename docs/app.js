@@ -223,7 +223,8 @@ function renderJobsPanel() {
   if (!panel) return;
 
   const activeRuns = STATE.ghRuns.filter((r) => r.status === "queued" || r.status === "in_progress");
-  const failedRuns = STATE.ghRuns.filter((r) => r.status === "completed" && r.conclusion === "failure").slice(0, 2);
+  const latestCompleted = STATE.ghRuns.find((r) => r.status === "completed");
+  const failedRuns = latestCompleted && latestCompleted.conclusion === "failure" ? [latestCompleted] : [];
   const errorJobs = STATE.jobs.filter((j) => j.status === "error").slice(0, 3);
   const recentSuccess = STATE.jobs.filter((j) => j.status === "success").slice(0, 2);
 
