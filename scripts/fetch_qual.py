@@ -123,21 +123,23 @@ def _discover_gemini_flash_models(api_key: str) -> list[str]:
 
 
 def _call_gemini_json(api_key: str, primary_model: str, payload: dict[str, Any], label: str) -> tuple[dict[str, Any] | None, str]:
-    """Call Gemini API with automatic retry and Flash/Flash-Lite model fallback on 404/429/503/timeout."""
+    """Call Gemini API with automatic retry and Flash/Flash-Lite/Hydrogen fallback on 404/429/503/timeout."""
     import time
 
-    tried: list[str] = []
+    attempts = 0
+    seen_permanent: set[str] = set()
+    retried_503: set[str] = set()
     queue: list[str] = [primary_model]
     for fb in ("gemini-flash-lite-latest", "gemini-4-hydrogen"):
         if fb not in queue:
             queue.append(fb)
     discovered_loaded = False
 
-    while queue and len(tried) < 4:
+    while queue and attempts < 7:
         model = queue.pop(0)
-        if model in tried:
+        if model in seen_permanent:
             continue
-        tried.append(model)
+        attempts += 1
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             r = requests.post(
@@ -152,23 +154,37 @@ def _call_gemini_json(api_key: str, primary_model: str, payload: dict[str, Any],
                     text = text.strip("`").lstrip("json").strip()
                 return json.loads(text), model
             print(f"[warn] {label} returned HTTP {r.status_code} (model={model})")
-            if r.status_code in (404, 429, 500, 503):
-                if not discovered_loaded:
-                    discovered_loaded = True
-                    for alt in _discover_gemini_flash_models(api_key):
-                        if alt not in tried and alt not in queue:
-                            queue.append(alt)
-                time.sleep(2)
-                continue
-            return None, model
-        except Exception as exc:
-            print(f"[warn] {label} failed ({type(exc).__name__}, model={model})")
+            if r.status_code in (404, 429):
+                seen_permanent.add(model)
+            elif r.status_code in (500, 503):
+                # Re-queue transient 503 once at the back after a backoff
+                if model not in retried_503:
+                    retried_503.add(model)
+                    queue.append(model)
+                else:
+                    seen_permanent.add(model)
+            else:
+                return None, model
+
             if not discovered_loaded:
                 discovered_loaded = True
                 for alt in _discover_gemini_flash_models(api_key):
-                    if alt not in tried and alt not in queue:
+                    if alt not in seen_permanent and alt not in queue and alt != model:
                         queue.append(alt)
-            time.sleep(2)
+            time.sleep(5 if r.status_code in (500, 503) else 2)
+        except Exception as exc:
+            print(f"[warn] {label} failed ({type(exc).__name__}, model={model})")
+            if model not in retried_503:
+                retried_503.add(model)
+                queue.append(model)
+            else:
+                seen_permanent.add(model)
+            if not discovered_loaded:
+                discovered_loaded = True
+                for alt in _discover_gemini_flash_models(api_key):
+                    if alt not in seen_permanent and alt not in queue and alt != model:
+                        queue.append(alt)
+            time.sleep(5)
     return None, primary_model
 
 
