@@ -10,6 +10,7 @@ const STATE = {
   jobs: [],
   ghRuns: [],
   pendingTickers: [],
+  queue: [],
   pollTimer: null,
 };
 
@@ -89,8 +90,26 @@ function getDisplayName(ticker, fallbackName = "", explicitKo = "") {
   return tkUp;
 }
 
+function fmtKst(dateStr) {
+  const s = String(dateStr || "").trim();
+  if (!s) return "";
+  if (s.endsWith("KST")) return s;
+  let d = null;
+  const mUtc = s.match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?::(\d{2}))?\s*UTC$/i);
+  if (mUtc) {
+    d = new Date(Date.UTC(+mUtc[1], +mUtc[2] - 1, +mUtc[3], +mUtc[4], +mUtc[5], +(mUtc[6] || 0)));
+  } else if (/^\d{4}-\d{2}-\d{2}T/.test(s)) {
+    d = new Date(s);
+  }
+  if (!d || Number.isNaN(d.getTime())) return s;
+  const kst = new Date(d.getTime() + 9 * 60 * 60 * 1000);
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${kst.getUTCFullYear()}-${pad(kst.getUTCMonth() + 1)}-${pad(kst.getUTCDate())} ${pad(kst.getUTCHours())}:${pad(kst.getUTCMinutes())} KST`;
+}
+
 function fmtYyMm(dateStr) {
-  const m = String(dateStr || "").match(/^(\d{4})-(\d{2})/);
+  const kst = fmtKst(dateStr);
+  const m = kst.match(/^(\d{4})-(\d{2})/);
   return m ? `${m[1].slice(2)}.${m[2]}` : "";
 }
 
@@ -171,6 +190,38 @@ function getActiveStatusBanner() {
   return document.getElementById("triggerStatus");
 }
 
+function loadQueue() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("haedal_analyze_queue") || "[]");
+    STATE.queue = Array.isArray(raw) ? raw.filter((q) => q && q.ticker) : [];
+  } catch {
+    STATE.queue = [];
+  }
+}
+
+function saveQueue() {
+  try {
+    localStorage.setItem("haedal_analyze_queue", JSON.stringify(STATE.queue));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function isAnalysisBusy() {
+  const hasActiveRun = STATE.ghRuns.some((r) => r.status === "queued" || r.status === "in_progress");
+  return hasActiveRun || STATE.pendingTickers.length > 0 || STATE.dispatching;
+}
+
+function processNextInQueue() {
+  if (isAnalysisBusy() || !STATE.queue.length) return;
+  const next = STATE.queue.shift();
+  saveQueue();
+  renderJobsPanel();
+  if (next && next.ticker) {
+    dispatchAnalyzeNow(next.ticker, next.publishNotion);
+  }
+}
+
 const DEFAULT_PUBLIC_REPO = "jinsamdol/rich-haedal-stock-analysis";
 
 async function loadJobStatuses() {
@@ -229,7 +280,10 @@ async function loadJobStatuses() {
     clearTimeout(STATE.pollTimer);
     STATE.pollTimer = null;
   }
-  if (hasActiveRun || STATE.pendingTickers.length) {
+  if (!hasActiveRun && !STATE.pendingTickers.length && STATE.queue.length) {
+    processNextInQueue();
+  }
+  if (hasActiveRun || STATE.pendingTickers.length || STATE.queue.length) {
     STATE.pollTimer = setTimeout(loadJobStatuses, 10000);
   }
 }
@@ -260,12 +314,12 @@ function renderJobsPanel() {
 
   for (const run of activeRuns) {
     const runUrl = safeUrl(run.html_url);
-    const stText = run.status === "queued" ? "대기 중" : "분석 · 배포 중";
+    const stText = run.status === "queued" ? "GitHub 대기 중" : "분석 · 배포 중";
     rows.push(`
       <div class="job-row">
         <div class="job-info">
           <div class="job-title"><span class="badge badge-running">⏳ ${stText}</span> ${escHtml(run.display_title || "종목 리포트 분석")}</div>
-          <div class="muted small">실행 #${escHtml(run.run_number)} · 여러 종목도 병렬 처리되며 완료 시 목록이 자동 갱신됩니다</div>
+          <div class="muted small">실행 #${escHtml(run.run_number)} · 시작 ${escHtml(fmtKst(run.created_at))} · 완료 시 다음 대기 종목이 자동 시작됩니다</div>
         </div>
         <div class="job-actions">
           ${runUrl ? `<a class="btn btn-outline btn-sm" href="${escHtml(runUrl)}" target="_blank" rel="noopener noreferrer">진행 로그</a>` : ""}
@@ -273,13 +327,28 @@ function renderJobsPanel() {
       </div>`);
   }
 
+  STATE.queue.forEach((qItem, idx) => {
+    const tk = String(qItem.ticker || "");
+    const label = getDisplayName(tk, tk);
+    rows.push(`
+      <div class="job-row">
+        <div class="job-info">
+          <div class="job-title"><span class="badge badge-warn">🕒 대기 큐 #${idx + 1}</span> ${escHtml(label)} (${escHtml(tk)})</div>
+          <div class="muted small">현재 진행 중인 분석이 끝나면 순서대로 자동 실행됩니다</div>
+        </div>
+        <div class="job-actions">
+          <button type="button" class="btn btn-ghost btn-sm" data-action="cancel-queue" data-ticker="${escHtml(tk)}">취소</button>
+        </div>
+      </div>`);
+  });
+
   for (const j of errorJobs) {
     const tk = String(j.ticker || "");
     const label = getDisplayName(tk, j.name);
     rows.push(`
       <div class="job-row">
         <div class="job-info">
-          <div class="job-title"><span class="badge badge-fail">❌ 오류</span> ${escHtml(label)} (${escHtml(tk)}) <span class="muted small">${escHtml(j.updated_at || "")}</span></div>
+          <div class="job-title"><span class="badge badge-fail">❌ 오류</span> ${escHtml(label)} (${escHtml(tk)}) <span class="muted small">${escHtml(fmtKst(j.updated_at))}</span></div>
           <div class="job-reason">오류 원인: ${escHtml(j.reason || "알 수 없는 오류가 발생했습니다.")}</div>
         </div>
         <div class="job-actions">
@@ -310,7 +379,7 @@ function renderJobsPanel() {
     rows.push(`
       <div class="job-row">
         <div class="job-info">
-          <div class="job-title"><span class="badge badge-pass">✅ 만들어짐</span> ${escHtml(label)} (${escHtml(tk)}) <span class="muted small">${escHtml(j.updated_at || "")}</span></div>
+          <div class="job-title"><span class="badge badge-pass">✅ 만들어짐</span> ${escHtml(label)} (${escHtml(tk)}) <span class="muted small">${escHtml(fmtKst(j.updated_at))}</span></div>
           ${j.reason ? `<div class="muted small">${escHtml(j.reason)}</div>` : ""}
         </div>
         <div class="job-actions">
@@ -423,7 +492,7 @@ function renderDashboard() {
           <div class="metric-pill"><span>ROIC</span><strong>${fmtNum(r.roic_pct, "%", 1)}</strong></div>
         </div>
         <div class="rc-footer">
-          <span class="muted small">${escHtml(r.generated_at || "")}</span>
+          <span class="muted small">${escHtml(fmtKst(r.generated_at))}</span>
           <div style="display:flex;gap:6px;">
             ${notionBadge}
             <a class="btn btn-primary btn-sm" href="#/report/${tkHash}">상세 리포트 →</a>
@@ -552,7 +621,7 @@ function renderReportDetail(r) {
     p.exchange,
     p.sector,
     p.industry,
-    r.generated_at ? `업데이트: ${r.generated_at}` : "",
+    r.generated_at ? `업데이트: ${fmtKst(r.generated_at)}` : "",
   ]
     .filter(Boolean)
     .map(escHtml)
@@ -860,7 +929,7 @@ function renderReportDetail(r) {
                         .join("")}</ul>`
                     : ""
                 }
-                <div class="muted small">${escHtml(rev.reviewer || "")}${rev.reviewed_at ? ` · ${escHtml(rev.reviewed_at)}` : ""}</div>
+                <div class="muted small">${escHtml(rev.reviewer || "")}${rev.reviewed_at ? ` · ${escHtml(fmtKst(rev.reviewed_at))}` : ""}</div>
               </div>`;
             })()
           : ""
@@ -1112,7 +1181,7 @@ function drawDetailCharts(r) {
 
 async function triggerAnalyze(tickerInput) {
   const ticker = String(tickerInput || "").trim();
-  if (!ticker || STATE.dispatching) return;
+  if (!ticker) return;
 
   const banner = getActiveStatusBanner();
   if (banner) banner.classList.remove("hidden");
@@ -1128,6 +1197,35 @@ async function triggerAnalyze(tickerInput) {
   }
 
   const publishNotion = document.getElementById("publishNotionCheck")?.checked ?? false;
+
+  // FIFO Queue: if another stock is already running, queue it cleanly (1-by-1)
+  if (isAnalysisBusy()) {
+    const alreadyPending = STATE.pendingTickers.some((p) => p.ticker === ticker);
+    const alreadyQueued = STATE.queue.some((q) => q.ticker === ticker);
+    if (!alreadyPending && !alreadyQueued) {
+      STATE.queue.push({ ticker, publishNotion });
+      saveQueue();
+    }
+    const pos = STATE.queue.findIndex((q) => q.ticker === ticker) + 1;
+    if (banner) {
+      banner.innerHTML = `🕒 <strong>${tkEsc}</strong> 종목이 대기 큐 <strong>#${pos || 1}</strong>에 등록되었습니다. 현재 진행 중인 분석이 끝나면 순서대로 자동 실행됩니다.`;
+    }
+    renderJobsPanel();
+    if (!STATE.pollTimer) STATE.pollTimer = setTimeout(loadJobStatuses, 10000);
+    return;
+  }
+
+  await dispatchAnalyzeNow(ticker, publishNotion);
+}
+
+async function dispatchAnalyzeNow(ticker, publishNotion) {
+  if (STATE.dispatching) return;
+  const banner = getActiveStatusBanner();
+  if (banner) banner.classList.remove("hidden");
+  const tkEsc = escHtml(ticker);
+  const cfg = getGhConfig();
+  if (!cfg.repo || !cfg.token) return;
+
   if (banner) {
     banner.innerHTML = `⏳ <strong>${tkEsc}</strong> 분석 워크플로우를 GitHub Actions에 요청 중입니다...`;
   }
@@ -1467,6 +1565,14 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.addEventListener("click", (e) => {
+    const cancelBtn = e.target.closest("[data-action='cancel-queue']");
+    if (cancelBtn) {
+      const tk = cancelBtn.dataset.ticker || "";
+      STATE.queue = STATE.queue.filter((q) => q.ticker !== tk);
+      saveQueue();
+      renderJobsPanel();
+      return;
+    }
     const btn = e.target.closest("[data-action='reanalyze']");
     if (btn) {
       triggerAnalyze(btn.dataset.ticker || "");
@@ -1511,6 +1617,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("hashchange", handleRoute);
+  loadQueue();
   Promise.all([loadSymbols(), loadIndex()]).then(() => {
     renderDashboard();
     handleRoute();

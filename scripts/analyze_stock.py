@@ -11,7 +11,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -180,7 +180,7 @@ def lookup_korean_name(ticker: str) -> str | None:
 def record_job_status(ticker: str, name: str, status: str, reason: str = "") -> None:
     """Persist latest job outcome (success/error + reason) to docs/data/jobs.json for UI visibility."""
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    now = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST")
     existing: list[dict] = []
     if JOBS_PATH.exists():
         try:

@@ -11,7 +11,7 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -171,7 +171,7 @@ def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]])
 
 def review_report(report: dict[str, Any]) -> dict[str, Any]:
     """Run both rule checks and Gemini API review, returning a unified review object."""
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    now = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST")
     rule_issues = run_rule_checks(report)
     ai_res = run_gemini_review(report, rule_issues)
 

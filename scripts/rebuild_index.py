@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -66,7 +66,7 @@ def main() -> None:
                 print(f"[warn] Skipping unreadable report {p.name}: {exc}", file=sys.stderr)
 
     entries.sort(key=lambda e: str(e.get("generated_at") or ""), reverse=True)
-    updated_at = entries[0]["generated_at"] if entries else datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    updated_at = entries[0]["generated_at"] if entries else datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST")
     INDEX_PATH.write_text(
         json.dumps({"updated_at": updated_at, "reports": entries}, ensure_ascii=False, indent=2),
         encoding="utf-8",

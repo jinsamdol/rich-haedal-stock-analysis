@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import math
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 import numpy as np
@@ -802,7 +802,7 @@ def build_quant_report(ticker: str) -> dict[str, Any]:
 
     return {
         "ticker": tk,
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "generated_at": datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST"),
         "profile": {
             "short_name": yfd["short_name"],
             "long_name": yfd["long_name"],
