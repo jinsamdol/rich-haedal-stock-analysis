@@ -202,9 +202,25 @@ async function loadJobStatuses() {
   }
 
   const hasActiveRun = STATE.ghRuns.some((r) => r.status === "queued" || r.status === "in_progress");
-  if (!hasActiveRun && STATE.pendingTickers.length) {
-    STATE.pendingTickers = [];
-    loadIndex();
+  const nowMs = Date.now();
+  if (STATE.pendingTickers.length) {
+    let finishedAny = false;
+    STATE.pendingTickers = STATE.pendingTickers.filter((item) => {
+      if (hasActiveRun) {
+        item.sawActiveRun = true;
+        return true;
+      }
+      const ageSec = (nowMs - item.startedAt) / 1000;
+      // Wait at least 25s for GitHub Actions to register the new run before considering it done
+      if (!item.sawActiveRun && ageSec < 25) return true;
+      // Once an active run finishes (or after 180s timeout), clear pending and refresh index
+      if (item.sawActiveRun || ageSec >= 180) {
+        finishedAny = true;
+        return false;
+      }
+      return true;
+    });
+    if (finishedAny) loadIndex();
   }
 
   renderJobsPanel();
@@ -230,7 +246,8 @@ function renderJobsPanel() {
 
   const rows = [];
 
-  for (const tk of STATE.pendingTickers) {
+  for (const item of STATE.pendingTickers) {
+    const tk = item.ticker;
     const label = getDisplayName(tk, tk);
     rows.push(`
       <div class="job-row">
@@ -1137,9 +1154,11 @@ async function triggerAnalyze(tickerInput) {
       if (banner) {
         banner.innerHTML = `✅ <strong>${tkEsc}</strong> 리포트 조사가 시작되었습니다! 분석 · 검토 · Pages 자동 배포까지 약 1분 소요되며, 아래 상태 패널에서 실시간으로 확인할 수 있습니다.${actionsHref ? ` <a href="${escHtml(actionsHref)}" target="_blank" rel="noopener noreferrer">GitHub Actions 진행 상황 보기 →</a>` : ""}`;
       }
-      if (!STATE.pendingTickers.includes(ticker)) STATE.pendingTickers.unshift(ticker);
+      if (!STATE.pendingTickers.some((item) => item.ticker === ticker)) {
+        STATE.pendingTickers.unshift({ ticker, startedAt: Date.now(), sawActiveRun: false });
+      }
       renderJobsPanel();
-      setTimeout(loadJobStatuses, 4000);
+      setTimeout(loadJobStatuses, 6000);
     } else {
       const errTxt = await res.text();
       if (banner) {
