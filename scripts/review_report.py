@@ -73,13 +73,40 @@ def run_rule_checks(report: dict[str, Any]) -> list[dict[str, str]]:
     return issues
 
 
+def _discover_gemini_flash_model(api_key: str) -> str | None:
+    try:
+        r = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": api_key},
+            timeout=15,
+        )
+        if r.status_code != 200:
+            return None
+        candidates = []
+        for m in r.json().get("models", []):
+            name = str(m.get("name") or "")
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" not in methods:
+                continue
+            short = name.replace("models/", "")
+            low = short.lower()
+            if "flash" in low and "tts" not in low and "image" not in low and "audio" not in low and "thinking" not in low:
+                candidates.append(short)
+        for pref in ("gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"):
+            if pref in candidates:
+                return pref
+        return sorted(candidates, reverse=True)[0] if candidates else None
+    except Exception:
+        return None
+
+
 def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]]) -> dict[str, Any] | None:
     """Ask Gemini API to audit factual consistency, source backing, and anomalies before deployment."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         return None
 
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    model = os.getenv("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     prof = report.get("profile") or {}
@@ -159,8 +186,20 @@ def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]])
             json=payload,
             timeout=45,
         )
+        if r.status_code == 404:
+            fallback_model = _discover_gemini_flash_model(api_key)
+            if fallback_model and fallback_model != model:
+                print(f"[info] Review model '{model}' returned 404; retrying with auto-discovered '{fallback_model}'")
+                model = fallback_model
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+                r = requests.post(
+                    url,
+                    headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                    json=payload,
+                    timeout=45,
+                )
         if r.status_code != 200:
-            print(f"[warn] Gemini review returned HTTP {r.status_code}")
+            print(f"[warn] Gemini review returned HTTP {r.status_code} (model={model})")
             return None
         text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
         if text.startswith("```"):
@@ -203,14 +242,15 @@ def review_report(report: dict[str, Any]) -> dict[str, Any]:
             "issues": combined_issues[:10],
         }
 
-    # Rule-only fallback when GEMINI_API_KEY is not set
+    # Rule-only fallback when GEMINI_API_KEY is not set or API failed
+    has_key = bool(os.getenv("GEMINI_API_KEY", "").strip())
     has_high = any(i.get("severity") == "high" for i in rule_issues)
     has_med = any(i.get("severity") == "medium" for i in rule_issues)
     status = "fail" if has_high else ("warn" if has_med else "pass")
     return {
         "status": status,
         "reviewed_at": now,
-        "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
+        "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)" if has_key else "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
         "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다." if not rule_issues else f"규칙 기반 검사에서 {len(rule_issues)}건의 확인 사항이 발견되었습니다.",
         "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
         "issues": rule_issues,

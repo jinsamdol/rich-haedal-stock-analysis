@@ -90,13 +90,42 @@ def fetch_google_news_rss(query: str, lang: str = "en", max_items: int = 6) -> l
         return []
 
 
+def _discover_gemini_flash_model(api_key: str) -> str | None:
+    """Auto-discover an available Gemini Flash model supporting generateContent."""
+    try:
+        r = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": api_key},
+            timeout=15,
+        )
+        if r.status_code != 200:
+            return None
+        candidates = []
+        for m in r.json().get("models", []):
+            name = str(m.get("name") or "")
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" not in methods:
+                continue
+            short = name.replace("models/", "")
+            low = short.lower()
+            if "flash" in low and "tts" not in low and "image" not in low and "audio" not in low and "thinking" not in low:
+                candidates.append(short)
+        # Prefer stable flash-latest or highest versioned flash
+        for pref in ("gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"):
+            if pref in candidates:
+                return pref
+        return sorted(candidates, reverse=True)[0] if candidates else None
+    except Exception:
+        return None
+
+
 def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_en: list[dict], news_ko: list[dict]) -> dict[str, Any] | None:
     """Use Gemini REST API (Free Tier compatible) to synthesize Korean qualitative analysis."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         return None
 
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    model = os.getenv("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     profile = quant["profile"]
@@ -176,8 +205,20 @@ def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_
             json=payload,
             timeout=45,
         )
+        if r.status_code == 404:
+            fallback_model = _discover_gemini_flash_model(api_key)
+            if fallback_model and fallback_model != model:
+                print(f"[info] Model '{model}' returned 404; retrying with auto-discovered '{fallback_model}'")
+                model = fallback_model
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+                r = requests.post(
+                    url,
+                    headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                    json=payload,
+                    timeout=45,
+                )
         if r.status_code != 200:
-            print(f"[warn] Gemini API returned HTTP {r.status_code}")
+            print(f"[warn] Gemini API returned HTTP {r.status_code} (model={model})")
             return None
         text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
         if text.startswith("```"):
