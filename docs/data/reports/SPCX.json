@@ -1,6 +1,6 @@
 {
   "ticker": "SPCX",
-  "generated_at": "2026-12-07 14:48 UTC",
+  "generated_at": "2026-12-08 00:59 KST",
   "profile": {
     "short_name": "Space Exploration Technologies ",
     "long_name": "Space Exploration Technologies Corp.",
@@ -9,8 +9,8 @@
     "industry": "Aerospace & Defense",
     "website": "https://www.spacex.com",
     "currency": "USD",
-    "current_price": 131.2,
-    "market_cap_usd_b": 1781.84,
+    "current_price": 130.93,
+    "market_cap_usd_b": 1778.1,
     "week52_high": 225.64,
     "week52_low": 104.83,
     "beta": null,
@@ -124,11 +124,27 @@
       ],
       "recent_actions": [
         {
+          "firm": "William Blair",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "n/a",
+          "upside": "n/a",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Jefferies",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$210",
+          "upside": "+60.31%",
+          "date": "Dec 7, 2026"
+        },
+        {
           "firm": "Bernstein",
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$268",
-          "upside": "+103.86%",
+          "upside": "+104.58%",
           "date": "Dec 4, 2026"
         },
         {
@@ -136,7 +152,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$300",
-          "upside": "+128.21%",
+          "upside": "+129.01%",
           "date": "Dec 4, 2026"
         },
         {
@@ -144,24 +160,8 @@
           "rating": "Buy",
           "action": "Reiterates",
           "price_target": "$230",
-          "upside": "+74.96%",
+          "upside": "+75.57%",
           "date": "Dec 2, 2026"
-        },
-        {
-          "firm": "J.P. Morgan",
-          "rating": "Buy",
-          "action": "Maintains",
-          "price_target": "$500",
-          "upside": "+280.34%",
-          "date": "Dec 2, 2026"
-        },
-        {
-          "firm": "Deutsche Bank",
-          "rating": "Buy",
-          "action": "Maintains",
-          "price_target": "$250",
-          "upside": "+90.17%",
-          "date": "Nov 30, 2026"
         }
       ]
     },
@@ -210,9 +210,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "warn",
-      "summary": "현재 PER 546.67배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
-      "current_pe": 546.67,
-      "forward_pe": 45.02,
+      "summary": "현재 PER 569.24배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
+      "current_pe": 569.24,
+      "forward_pe": 47.74,
       "historical_avg_pe": null,
       "history": []
     },
@@ -228,13 +228,13 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 $255.19 (현재가 대비 +94.5%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $255.19 (현재가 대비 +94.9%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 70.0,
         "average": 255.19,
         "median": 247.5,
         "high": 800.0,
-        "upside_pct": 94.5,
+        "upside_pct": 94.91,
         "num_analysts": 38
       },
       "dcf": {
@@ -253,18 +253,18 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "fail",
-      "summary": "현재 주가($131.20)가 그레이엄 적정가($14.04) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
+      "summary": "현재 주가($130.93)가 그레이엄 적정가($13.46) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 546.67,
-      "current_price": 131.2,
+      "pe_used": 569.24,
+      "current_price": 130.93,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 420.51,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 14.04,
-        "upside_pct": -89.3,
+        "fair_price": 13.46,
+        "upside_pct": -89.72,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -327,7 +327,7 @@
   },
   "name_ko": null,
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
+    "generated_by": "자동 수집 모드 (Gemini API 일시 혼잡/타임아웃 — 재분석 시 자동 재시도)",
     "one_liner": "Space Exploration Technologies  (SPCX) — Industrials / Aerospace & Defense",
     "business_overview": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch",
     "recent_issues": [
@@ -347,7 +347,7 @@
     "key_risks": [
       {
         "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "detail": "Gemini API가 일시적으로 혼잡하여 원문 링크만 수집되었습니다. 잠시 후 '재분석' 버튼을 누르면 한국어 리스크 분석이 자동 생성됩니다."
       }
     ],
     "growth_drivers": [
@@ -359,7 +359,7 @@
     "multiple_expansion": {
       "verdict": "중립 (실적 검증 필요)",
       "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "summary": "Gemini API 일시 혼잡으로 원문 기반 기본 요약만 표시되었습니다. 잠시 후 재분석하시면 시장 기대감·멀티플 확장 매력도 분석이 자동 생성됩니다.",
       "catalysts": [
         "최근 기준 매수/강력 매수 비중이 80.5%로 압도적이며, 매도 의견 비중(4.9%)은 매우 낮습니다.",
         "장래 매출 또는 EPS 성장 전망이 약하거나 애널리스트 추정치가 부족합니다."
@@ -411,6 +411,30 @@
     ],
     "news_en": [
       {
+        "title": "Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/why-teslas-stock-is-hurting-worse-than-spacexs-over-canceled-merger-talks-154046140.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'still happen'",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/article/ives-calls-tesla-spacex-merger-termination-a-shocker-but-thinks-it-could-still-happen-150902769.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volatile-trading-nvidias-stock-slides-145222254.html",
+        "date": "2026-12-07"
+      },
+      {
         "title": "Why Elon Musk is calling off Tesla–SpaceX merger talks",
         "publisher": "Yahoo Finance Video",
         "url": "https://finance.yahoo.com/video/why-elon-musk-is-calling-off-teslaspacex-merger-talks-141026507.html",
@@ -420,30 +444,6 @@
         "title": "Winners and losers of the failed Tesla-SpaceX merger",
         "publisher": "Yahoo Finance",
         "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Tesla and SpaceX call off merger talks",
-        "publisher": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-        "publisher": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
-        "publisher": "Investor's Business Daily",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Factbox-Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
         "date": "2026-12-07"
       },
       {
@@ -485,10 +485,10 @@
         "date": "Tue, 16 Jun 2026"
       },
       {
-        "title": "스페이스X 주가, 상장 후 고점 대비 약 37% 하락: SPCX는 2027년에 200달러를 회복할 수 있을까? - TradingKey",
+        "title": "SPCX|Space Exploration Technologies Ord Shs Class A|가격:132.010|Chg%:-6.730 - TradingKey",
         "publisher": "TradingKey",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbEJnelpsMDY0UndXODhwcGZaUUc1b1BZaVFfV0lBaGFtSnp1M09GZkdDLUZkSUZFS1hVTW9xVWxnV2FHYmdnZ0JFMGF1WWpDUVhHSnFQM2RBNDNXeDdBY2U2STNnN3RybzJkNnRtZmN6MExGcXdSQ0xqejViSk1YYWg4bnNKYk5xZW5peXNEOTl5SXpTdlMyUllpTGNZZGFPaGcyU0s3VGNVSEU2TVJ5OTE0c0Z5dThfbmhiOHZLOHg0MVo2RjVWRFVnWTVsc21oTlZ2RjBB?oc=5",
-        "date": "Sat, 28 Nov 2026"
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYzF4anZ1UklvUkdJWmp4SlFxT3ZGTnJkaHVlOWx1LVJpbTBBQ2lMcnc4TUUxckIzOUpTWWhoVkE5cDlHeE50U210RHM5ZzJYQk5BR1BKTFl4Q1NRc3c?oc=5",
+        "date": "Tue, 20 Oct 2026"
       },
       {
         "title": "드디어 상장한 스페이스X, 확인하고 가야 할 요인 [돈 되는 해외 주식] - 한경매거진",
@@ -502,7 +502,7 @@
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 14:48 UTC",
+    "reviewed_at": "2026-12-08 00:59 KST",
     "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
     "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
     "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",

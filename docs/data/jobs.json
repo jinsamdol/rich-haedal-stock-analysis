@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-07 15:49 UTC",
+  "updated_at": "2026-12-08 01:00 KST",
   "jobs": [
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "status": "success",
+      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
+      "updated_at": "2026-12-08 01:00 KST"
+    },
     {
       "ticker": "329180.KS",
       "name": "HD현대중공업",
@@ -21,13 +28,6 @@
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-07 14:49 UTC"
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies ",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-07 14:48 UTC"
     },
     {
       "ticker": "SNDK",
