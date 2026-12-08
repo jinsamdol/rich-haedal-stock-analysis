@@ -1,6 +1,6 @@
 {
   "ticker": "005930.KS",
-  "generated_at": "2026-12-07 02:28 UTC",
+  "generated_at": "2026-12-08 15:38 KST",
   "profile": {
     "short_name": "SamsungElec",
     "long_name": "Samsung Electronics Co., Ltd.",
@@ -9,8 +9,8 @@
     "industry": "Consumer Electronics",
     "website": "https://www.samsung.com",
     "currency": "KRW",
-    "current_price": 187900.0,
-    "market_cap_usd_b": 1223591.09,
+    "current_price": 186500.0,
+    "market_cap_usd_b": 1214474.48,
     "week52_high": 374500.0,
     "week52_low": 102700.0,
     "beta": 1.62,
@@ -141,23 +141,23 @@
     "step3_analyst_estimates": {
       "title": "3. 애널리스트 예상 실적",
       "status": "pass",
-      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.0%는 유의)",
-      "eps_spread_pct": 57.0,
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.2%는 유의)",
+      "eps_spread_pct": 57.2,
       "revenue_estimates": [
         {
           "period": "FY Current (0Y)",
-          "low_usd_m": 695462000.0,
-          "avg_usd_m": 722578979.64,
+          "low_usd_m": 712996600.0,
+          "avg_usd_m": 725294494.94,
           "high_usd_m": 758643000.0,
-          "growth_pct": 116.6,
-          "num_analysts": 33
+          "growth_pct": 117.41,
+          "num_analysts": 30
         },
         {
           "period": "FY Next (+1Y)",
           "low_usd_m": 873408921.0,
-          "avg_usd_m": 1016224153.57,
+          "avg_usd_m": 1013934523.78,
           "high_usd_m": 1413948000.0,
-          "growth_pct": 40.64,
+          "growth_pct": 39.8,
           "num_analysts": 36
         }
       ],
@@ -165,17 +165,17 @@
         {
           "period": "FY Current (0Y)",
           "low": 42483.0,
-          "avg": 47598.71,
+          "avg": 47571.69,
           "high": 59916.0,
-          "growth_pct": 620.65,
+          "growth_pct": 620.24,
           "num_analysts": 34
         },
         {
           "period": "FY Next (+1Y)",
           "low": 59021.71,
-          "avg": 76813.83,
+          "avg": 76520.71,
           "high": 102815.0,
-          "growth_pct": 61.38,
+          "growth_pct": 60.85,
           "num_analysts": 34
         }
       ]
@@ -183,9 +183,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 5.92배(Forward 2.45배)로 과거 평균(16.81배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 5.92,
-      "forward_pe": 2.45,
+      "summary": "현재 PER 5.84배(Forward 2.44배)로 과거 평균(16.81배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 5.84,
+      "forward_pe": 2.44,
       "historical_avg_pe": 16.81,
       "history": [
         {
@@ -215,8 +215,8 @@
         },
         {
           "period": "Current",
-          "pe": 5.92,
-          "forward_pe": 2.65
+          "pe": 5.84,
+          "forward_pe": 2.6
         }
       ]
     },
@@ -225,7 +225,7 @@
       "status": "pass",
       "summary": "현재 PEG 0.02로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
       "current_peg": 0.02,
-      "dividend_yield_pct": 2.83,
+      "dividend_yield_pct": 2.87,
       "dividend_ttm_raw": null,
       "history": [
         {
@@ -256,25 +256,25 @@
         {
           "period": "Current",
           "peg": 0.02,
-          "dividend_yield": 2.83
+          "dividend_yield": 2.87
         }
       ]
     },
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 ₩444,472 (현재가 대비 +136.6%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 ₩435,306 (현재가 대비 +133.4%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 213000.0,
-        "average": 444472.0,
-        "median": 440000.0,
+        "average": 435306.0,
+        "median": 420000.0,
         "high": 690000.0,
-        "upside_pct": 136.55,
+        "upside_pct": 133.41,
         "num_analysts": 36
       },
       "dcf": {
         "available": true,
-        "fair_value": 725324.75,
+        "fair_value": 725324.7,
         "assumptions": {
           "fcf_ttm_usd_b": 118200.39,
           "growth_rate_used_pct": 25.0,
@@ -282,7 +282,7 @@
           "terminal_growth_pct": 3.0
         },
         "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
-        "upside_pct": 286.02
+        "upside_pct": 288.91
       },
       "financial_health": {
         "grade": "강함",
@@ -294,26 +294,26 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가(₩1,856,782) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩187,900) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가(₩1,868,193) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩186,500) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 5.92,
-      "current_price": 187900.0,
+      "pe_used": 5.84,
+      "current_price": 186500.0,
       "method1_geom_avg": {
         "available": true,
-        "growth_pct": 241.03,
+        "growth_pct": 240.37,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 1856782.09,
-        "upside_pct": 888.18,
+        "fair_price": 1868193.49,
+        "upside_pct": 901.71,
         "inputs": [
           {
             "period": "FY Current (0Y)",
-            "growth_pct": 620.65
+            "growth_pct": 620.24
           },
           {
             "period": "FY Next (+1Y)",
-            "growth_pct": 61.38
+            "growth_pct": 60.85
           }
         ],
         "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
@@ -418,44 +418,93 @@
   },
   "name_ko": "삼성전자",
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
-    "one_liner": "SamsungElec (005930.KS) — Technology / Consumer Electronics",
-    "business_overview": "Samsung Electronics Co., Ltd. engages in the consumer electronics, information technology and mobile communications, and device solutions businesses worldwide. The company operates through four divisions: Device eXperience (DX), Device Solutions (DS), SDC, and Harman. The company offers smartphones, tablets, audio sounds, watches, switches, and accessories; TVs, and sound devices; appliances, including refrigerators, washing machines and dryers, vacuum cleaners, cooking appliances, dishwashers, ",
+    "one_liner": "강력한 재무 구조와 압도적인 수익성을 바탕으로 초과 성장을 이뤄내는 글로벌 기술 패권 기업",
+    "business_overview": "삼성전자는 DX(모바일·가전), DS(반도체), SDC(디스플레이), 하만(전장) 등 폭넓은 포트폴리오를 보유한 글로벌 종합 전자 기업입니다. 메모리 반도체와 스마트폰 시장에서의 압도적인 지배력을 바탕으로 안정적인 현금 창출력을 확보하고 있습니다.",
     "recent_issues": [
       {
-        "title": "[중국증시 주간 포인트] 美 금리결정과 3Q 경제지표, 中 10월 PMI 발표, 中 5중전회, 국내외 기술 빅테크 실적발표와 이벤트, 상하이 위성인터넷 산업 계획 - 뉴스핌",
-        "detail": "출처: 뉴스핌 (Mon, 26 Oct 2026)"
+        "title": "모덕수(Modexus) 인수 추진 보도",
+        "detail": "삼성이 15빌러니 달러 규모의 HVAC 기업 모덕수 인수를 타진 중이라는 소식이 전해지며 글로벌 시장의 주목을 받았습니다. 이는 AI 데이터 센터 인프라 관련 사업 확장과 미래 성장 동력 확보를 위한 공격적인 행보로 해석됩니다."
+      },
+      {
+        "title": "어닝 서프라이즈 기대감 및 센서 수주",
+        "detail": "최근 분기 실적이 사상 최고 수준을 기록할 것으로 전망되는 가운데, 선전 캠센스 등과의 센서 부문 수주 소식이 이어지고 있습니다. 주력 반도체 및 전방 산업의 수요 회복세가 실적 가시성을 높이고 있습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "매크로 변동성 및 글로벌 AI 주가 조정",
+        "detail": "엔비디아 등 글로벌 AI 관련 기술주들의 주가 변동성이 확대되면서 국내외 증시에 부담으로 작용하고 있습니다. 반도체 업황의 단기 변동이나 IT 수요 둔화 시 실적 추정치에 영향을 미칠 수 있습니다."
+      },
+      {
+        "title": "차기 실적 및 EPS 편차 존재",
+        "detail": "예상 실적의 성장세가 뚜렷하지만, 차기 EPS 상하단 편차가 다소 높게 나타나는 등 단기 실적 변동성에 대한 유의가 필요합니다. 대규모 인수합병(M&A) 추진 시 재무적 부담이나 통합 비용 발생 가능성도 점검해야 합니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.0%는 유의)"
+        "title": "AI 데이터 센터 및 공조(HVAC) 인프라 진출",
+        "detail": "대규모 M&A를 통한 AI 데이터 센터 인프라 및 HVAC 시장 진출은 기존 메모리 중심의 구조를 다변화하는 강력한 성장 모멘텀입니다. 전력 효율과 냉각 수요가 급증하는 인공지능 시대에 맞춘 선제적 투자로 평가받습니다."
+      },
+      {
+        "title": "압도적인 ROIC와 초우량 재무 건전성",
+        "detail": "58%를 상회하는 높은 ROIC와 무차입 수준의 부채비율은 탁월한 자본 효율성과 경제적 해자를 증명합니다. 풍부한 현금을 바탕으로 한 주주환원 및 미래 기술 투자가 선순환 구조를 형성하고 있습니다."
       }
     ],
     "multiple_expansion": {
-      "verdict": "중립 (실적 검증 필요)",
-      "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 5배 수준의 PER과 0.02의 낮은 PEG는 뛰어난 이익 성장성 대비 매우 매력적인 밸류에이션을 보여줍니다. 40%를 넘는 ROE와 탄탄한 재무구조는 시장에서 프리미엄 멀티플을 부여하기에 충분한 자격이 있습니다.",
       "catalysts": [
-        "최근 기준 매수/강력 매수 비중이 97.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
-        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 57.0%는 유의)"
+        "메모리 반도체 업황 호조에 따른 사상 최대 분기 이익 달성 기대",
+        "AI 인프라 및 신사업(HVAC 등) 진출을 통한 밸류에이션 리레이팅",
+        "애널리스트들의 압도적인 매수 의견과 높은 목표주가 상승 여력"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "글로벌 IT 수요의 급격한 둔화 및 대규모 M&A 과정에서의 통합 리스크 발생 시 멀티플 축소 가능성"
     },
     "investment_thesis": {
-      "short_term": "최근 기준 매수/강력 매수 비중이 97.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
-      "long_term": "현재 ROIC 58.18% (기간 평균 20.55%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "실적 호조 가시화와 AI·센서 관련 모멘텀을 바탕으로 단기 주가 반등과 변동성 대응이 유효합니다.",
+      "long_term": "탁월한 자본 효율성(ROIC)과 신사업 확장을 통한 구조적 성장이 기대되므로 장기적인 관점에서 비중을 확대할 시점입니다.",
+      "strategy": "실적 발표 시즌의 이익 성장세와 대규모 투자 관련 공시를 면밀히 모니터링하며 분할 매수 접근을 추천합니다."
     },
+    "generated_by": "Gemini API (gemini-flash-lite-latest)",
     "sec_filings": [],
     "news_en": [
+      {
+        "title": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+        "publisher": "Associated Press",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Shenzhen Camsense shares surge on securing sensor orders from Samsung",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/shenzhen-camsense-shares-surge-securing-045128816.html",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
+        "publisher": "Benzinga",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
+        "publisher": "The Wall Street Journal",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars",
+        "publisher": "Investor's Business Daily",
+        "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/?src=A00220&yptr=yahoo",
+        "date": "2026-12-07"
+      },
       {
         "title": "SamsungElec (005930.KS) Q1 FY2026 earnings call transcript - Yahoo Finance",
         "publisher": "Yahoo Finance",
@@ -467,30 +516,6 @@
         "publisher": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQUQ2clIyQmtpYmJJaFZHX0l4X05Ndm8xRTduMkFqcUNwMWVpNnZlN1B1THE3aWRSYnFlcUZqY0l0NHFpWk9Ick9TOTh4VVBaYlhuZjJPTzgtTURtR0NhRnFtSVhEY3ZjdmNnZ2QydFZGbENybHU3bmJkX0paaTJMUm9walVZeTlOc1JDcXpXcUx2Z1lxM1BEak1OcHQ5dW5ucmxzTldURVY0dnNwa1pqQVhWaU56cXV4TUF0a29QMUFqQm51WTBQTzFKc1RMYkg1a0l2Q1l3TzhBVm93MHJlOUtjNkNkWlI1b0E?oc=5",
         "date": "Mon, 06 Apr 2026"
-      },
-      {
-        "title": "Samsung Electronics expects shareholder returns up to $80 billion this year - Reuters",
-        "publisher": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYU00V3Z3amhPOVhYbVlXazNVMUpSMkxFeHRKSVJET2p0aFNkVDB2OGFRamNLZ3V5RllYVEItOTYwelFPZlg0SDEwX0NMNjVyanRDZkwwWWRKTVN2cURMTllSV0t1N0VOMkVWZEVCT3BXODZjWFZUZkZkY0d1enpzVzhJMkNlcGgzbWg0c21vT08wcGQzMkpadmtqZ3Rvb0U0M2pGUTBNUGdlcDkxNnF5R01yUWF3WWt3cjNWWEgxUTUtSUtsOUo1UXRsZWozQQ?oc=5",
-        "date": "Fri, 21 Aug 2026"
-      },
-      {
-        "title": "Samsung chip profit jumps almost 50-fold; supply shortage to worsen in 2027 - Yahoo Finance",
-        "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0hrWEU2WXl3cUtjcDBVT3dQVDVDbWtVb0lxVURENllRT2E2M0QtUjN4U3N4WU1HZDhjbk5yUlNGRWNveERIZ3J2a2phUjFtWXF5aFEyTzhIVjE2RjY1NkYwMnZyVWtwWlJiT2ZENWtJSDVfQVlTY0ctWU1CVXVSaU9nWmVjamEwUmFuN1VSM0tSQVZmZ3dmZ2Nn?oc=5",
-        "date": "Wed, 29 Apr 2026"
-      },
-      {
-        "title": "Samsung chip profit jumps almost 50-fold; supply shortage to worsen in 2027 - Reuters",
-        "publisher": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFluM3ZHQmZkcEFwN2tIUGtzSXA0Nnh4UkJEQU9ac0w0eTQwTVBCc1p3TTczUkV4SXY1STB4SkFWZFRzSHJfNmx5NG00TGhCZE8yWW5lTkpLN0FWOGpsczhoc25UWjlsNEU3YXh6WHlhNjRjZ2c4QkFjMVdyd2JaOG50OFJNYjZ2Z2ZCUHdyV0RSNm1hZmZIbkp0SmFXQ0tDaDJlZ08zZHBLTFZ6M2JLa0M3cXdXSDNtLUw1SF9HYldBbm9CcFE?oc=5",
-        "date": "Thu, 30 Apr 2026"
-      },
-      {
-        "title": "Samsung Elec to withdraw home appliances, TV sales from China this year, Nikkei reports - Yahoo Finance",
-        "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUE4a0UzaWptQmF2UFNwSnJfXzVMOEU2dm5RMkFyY1dINVBZR0tWRXV1djZsVlVzSlREYVYybGVEaXVhclJNdmdwVm1mazBLLWlMbEJfOUs4LTNnUXQ4YkFCNnNoUlp3VkotU3lHMUVLcm1Qb0xLaWw5Z1VSdjhzMXZLN193MHNzUmpCejdPVTkzX0IydkNIbHpZMm0yckVoSFNFVg?oc=5",
-        "date": "Mon, 27 Apr 2026"
       }
     ],
     "news_ko": [
@@ -506,10 +531,16 @@
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 02:44 UTC",
-    "reviewer": "Rule Engine (GEMINI_API_KEY 미설정 — 규칙 기반 검사 완료)",
-    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
-    "issues": []
+    "reviewed_at": "2026-12-08 15:40 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "제공된 리포트의 정량적 지표와 정성적 분석이 출처 데이터 및 뉴스 내용과 부합하며, 명백한 수치 모순이나 환각 없이 논리적으로 작성되었습니다.",
+    "source_verification": "모덕수(Modexus) 인수설, 캠센스 센서 수주 등 주요 뉴스 및 재무 지표가 출처와 정확히 일치하며 신뢰성이 확보되었습니다.",
+    "issues": [
+      {
+        "severity": "low",
+        "section": "step1_revenue",
+        "detail": "매출 성장세(CAGR 4.51%)가 확인되나 연도별 변동성에 대한 주의가 필요하다는 지적은 보완 포인트로서 적절합니다."
+      }
+    ]
   }
 }

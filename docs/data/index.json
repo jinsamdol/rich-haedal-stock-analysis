@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 01:34 KST",
+  "updated_at": "2026-12-08 15:38 KST",
   "reports": [
+    {
+      "ticker": "005930.KS",
+      "name": "SamsungElec",
+      "name_ko": "삼성전자",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "currency": "KRW",
+      "current_price": 186500.0,
+      "market_cap_usd_b": 1214474.48,
+      "generated_at": "2026-12-08 15:38 KST",
+      "scorecard": {
+        "pass": 8,
+        "warn": 1,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 5.84,
+      "forward_pe": 2.44,
+      "peg": 0.02,
+      "roe_pct": 41.58,
+      "roic_pct": 58.18,
+      "target_price": 435306.0,
+      "target_upside_pct": 133.41,
+      "graham_price": 1868193.49,
+      "one_liner": "강력한 재무 구조와 압도적인 수익성을 바탕으로 초과 성장을 이뤄내는 글로벌 기술 패권 기업",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
@@ -665,35 +694,6 @@
       "target_upside_pct": 143.0,
       "graham_price": 962872.72,
       "one_liner": "SamsungElecMech (009150.KS) — Technology / Electronic Components",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "005930.KS",
-      "name": "SamsungElec",
-      "name_ko": "삼성전자",
-      "sector": "Technology",
-      "industry": "Consumer Electronics",
-      "currency": "KRW",
-      "current_price": 187900.0,
-      "market_cap_usd_b": 1223591.09,
-      "generated_at": "2026-12-07 02:28 UTC",
-      "scorecard": {
-        "pass": 8,
-        "warn": 1,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 5.92,
-      "forward_pe": 2.45,
-      "peg": 0.02,
-      "roe_pct": 41.58,
-      "roic_pct": 58.18,
-      "target_price": 444472.0,
-      "target_upside_pct": 136.55,
-      "graham_price": 1856782.09,
-      "one_liner": "SamsungElec (005930.KS) — Technology / Consumer Electronics",
       "notion_published": false,
       "notion_url": null
     }
