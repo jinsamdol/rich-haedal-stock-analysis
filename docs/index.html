@@ -7,7 +7,7 @@
   <title>해달 정기주주총회 · 9단계 주식 분석 리포트</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=20261208-3" />
+  <link rel="stylesheet" href="./styles.css?v=20261209-1" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -64,6 +64,10 @@
         <div>
           <h2>리포트 관리 대시보드</h2>
           <p class="muted" id="reportCountText">저장된 리포트를 불러오는 중...</p>
+          <div class="view-tabs" role="tablist" aria-label="리포트 보기 전환">
+            <button type="button" class="tab-btn active" id="tabActiveReports" role="tab" aria-selected="true">📊 리포트 목록 (0)</button>
+            <button type="button" class="tab-btn" id="tabArchivedReports" role="tab" aria-selected="false">📦 아카이브 (0)</button>
+          </div>
         </div>
         <div class="filter-controls">
           <input type="search" id="filterSearch" class="input-sm" placeholder="기존 리포트 필터 (티커·종목명·섹터)" />
@@ -154,6 +158,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20261208-3"></script>
+  <script src="./app.js?v=20261209-1"></script>
 </body>
 </html>

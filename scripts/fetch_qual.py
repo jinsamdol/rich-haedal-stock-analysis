@@ -130,7 +130,7 @@ def _call_gemini_json(api_key: str, primary_model: str, payload: dict[str, Any],
     seen_permanent: set[str] = set()
     retried_503: set[str] = set()
     queue: list[str] = [primary_model]
-    for fb in ("gemini-flash-lite-latest", "gemini-4-hydrogen"):
+    for fb in ("gemini-flash-latest", "gemini-flash-lite-latest"):
         if fb not in queue:
             queue.append(fb)
     discovered_loaded = False
@@ -194,7 +194,7 @@ def synthesize_with_gemini(quant: dict[str, Any], sec_filings: list[dict], news_
     if not api_key:
         return None
 
-    model = os.getenv("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
+    model = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
 
     profile = quant["profile"]
     steps = quant["steps"]

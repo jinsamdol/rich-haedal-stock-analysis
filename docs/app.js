@@ -12,6 +12,10 @@ const STATE = {
   pendingTickers: [],
   queue: [],
   pollTimer: null,
+  dismissedJobs: new Set(),
+  archivedTickers: new Set(),
+  viewTab: "active",
+  currentReport: null,
 };
 
 const STATUS_META = {
@@ -190,6 +194,54 @@ function getActiveStatusBanner() {
   return document.getElementById("triggerStatus");
 }
 
+function loadUserPrefs() {
+  try {
+    const dis = JSON.parse(localStorage.getItem("haedal_dismissed_jobs") || "[]");
+    STATE.dismissedJobs = new Set(Array.isArray(dis) ? dis.map(String) : []);
+  } catch {
+    STATE.dismissedJobs = new Set();
+  }
+  try {
+    const arc = JSON.parse(localStorage.getItem("haedal_archived_tickers") || "[]");
+    STATE.archivedTickers = new Set(Array.isArray(arc) ? arc.map((x) => String(x).toUpperCase()) : []);
+  } catch {
+    STATE.archivedTickers = new Set();
+  }
+}
+
+function saveDismissedJobs() {
+  try {
+    localStorage.setItem("haedal_dismissed_jobs", JSON.stringify([...STATE.dismissedJobs].slice(-80)));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function saveArchivedTickers() {
+  try {
+    localStorage.setItem("haedal_archived_tickers", JSON.stringify([...STATE.archivedTickers]));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function isArchived(ticker) {
+  return STATE.archivedTickers.has(String(ticker || "").toUpperCase());
+}
+
+function setArchived(ticker, archived) {
+  const tk = String(ticker || "").toUpperCase();
+  if (!tk) return;
+  if (archived) STATE.archivedTickers.add(tk);
+  else STATE.archivedTickers.delete(tk);
+  saveArchivedTickers();
+  renderDashboard();
+  const detail = document.getElementById("detailView");
+  if (STATE.currentReport && detail && !detail.classList.contains("hidden") && String(STATE.currentReport.ticker || "").toUpperCase() === tk) {
+    renderReportDetail(STATE.currentReport);
+  }
+}
+
 function loadQueue() {
   try {
     const raw = JSON.parse(localStorage.getItem("haedal_analyze_queue") || "[]");
@@ -344,6 +396,8 @@ function renderJobsPanel() {
 
   for (const j of errorJobs) {
     const tk = String(j.ticker || "");
+    const jKey = `err:${tk}:${j.updated_at || ""}`;
+    if (STATE.dismissedJobs.has(jKey)) continue;
     const label = getDisplayName(tk, j.name);
     rows.push(`
       <div class="job-row">
@@ -353,12 +407,15 @@ function renderJobsPanel() {
         </div>
         <div class="job-actions">
           <button type="button" class="btn btn-outline btn-sm" data-action="reanalyze" data-ticker="${escHtml(tk)}">🔄 재분석</button>
+          <button type="button" class="btn-dismiss" data-action="dismiss-job" data-job-key="${escHtml(jKey)}" title="목록에서 숨기기" aria-label="항목 지우기">✕</button>
         </div>
       </div>`);
   }
 
   if (!errorJobs.length && failedRuns.length) {
     for (const run of failedRuns) {
+      const rKey = `run:${run.id || run.run_number}`;
+      if (STATE.dismissedJobs.has(rKey)) continue;
       const runUrl = safeUrl(run.html_url);
       rows.push(`
         <div class="job-row">
@@ -368,6 +425,7 @@ function renderJobsPanel() {
           </div>
           <div class="job-actions">
             ${runUrl ? `<a class="btn btn-outline btn-sm" href="${escHtml(runUrl)}" target="_blank" rel="noopener noreferrer">오류 로그 보기</a>` : ""}
+            <button type="button" class="btn-dismiss" data-action="dismiss-job" data-job-key="${escHtml(rKey)}" title="목록에서 숨기기" aria-label="항목 지우기">✕</button>
           </div>
         </div>`);
     }
@@ -375,6 +433,8 @@ function renderJobsPanel() {
 
   for (const j of recentSuccess) {
     const tk = String(j.ticker || "");
+    const jKey = `ok:${tk}:${j.updated_at || ""}`;
+    if (STATE.dismissedJobs.has(jKey)) continue;
     const label = getDisplayName(tk, j.name);
     rows.push(`
       <div class="job-row">
@@ -384,6 +444,7 @@ function renderJobsPanel() {
         </div>
         <div class="job-actions">
           <a class="btn btn-outline btn-sm" href="#/report/${encodeURIComponent(tk)}">리포트 보기</a>
+          <button type="button" class="btn-dismiss" data-action="dismiss-job" data-job-key="${escHtml(jKey)}" title="목록에서 숨기기" aria-label="항목 지우기">✕</button>
         </div>
       </div>`);
   }
@@ -423,12 +484,30 @@ function renderDashboard() {
   const q = (document.getElementById("filterSearch")?.value || "").trim().toLowerCase();
   const sortBy = document.getElementById("sortSelect")?.value || "latest";
 
-  const list = STATE.index.filter((r) => {
-    if (!r || typeof r !== "object") return false;
+  const activeAll = STATE.index.filter((r) => r && typeof r === "object" && !isArchived(r.ticker));
+  const archivedAll = STATE.index.filter((r) => r && typeof r === "object" && isArchived(r.ticker));
+
+  const tabActive = document.getElementById("tabActiveReports");
+  const tabArchived = document.getElementById("tabArchivedReports");
+  if (tabActive) {
+    tabActive.textContent = `📊 리포트 목록 (${activeAll.length})`;
+    tabActive.classList.toggle("active", STATE.viewTab === "active");
+    tabActive.setAttribute("aria-selected", String(STATE.viewTab === "active"));
+  }
+  if (tabArchived) {
+    tabArchived.textContent = `📦 아카이브 (${archivedAll.length})`;
+    tabArchived.classList.toggle("active", STATE.viewTab === "archived");
+    tabArchived.setAttribute("aria-selected", String(STATE.viewTab === "archived"));
+  }
+
+  const baseList = STATE.viewTab === "archived" ? archivedAll : activeAll;
+  const list = baseList.filter((r) => {
     if (!q) return true;
+    const nko = String(r.name_ko || getDisplayName(r.ticker, "")).toLowerCase();
     return (
       String(r.ticker || "").toLowerCase().includes(q) ||
       String(r.name || "").toLowerCase().includes(q) ||
+      nko.includes(q) ||
       String(r.sector || "").toLowerCase().includes(q)
     );
   });
@@ -440,17 +519,23 @@ function renderDashboard() {
   } else if (sortBy === "roic") {
     list.sort((a, b) => (isFiniteNum(b.roic_pct) ? Number(b.roic_pct) : -Infinity) - (isFiniteNum(a.roic_pct) ? Number(a.roic_pct) : -Infinity));
   } else {
-    list.sort((a, b) => String(b.generated_at || "").localeCompare(String(a.generated_at || "")));
+    list.sort((a, b) => String(fmtKst(b.generated_at) || "").localeCompare(String(fmtKst(a.generated_at) || "")));
   }
 
-  document.getElementById("reportCountText").textContent = `총 ${list.length}개 종목 리포트 관리 중`;
+  const countLabel =
+    STATE.viewTab === "archived"
+      ? `아카이브된 리포트 ${list.length}개`
+      : `총 ${list.length}개 종목 리포트 관리 중${archivedAll.length ? ` (아카이브 ${archivedAll.length}개 숨김)` : ""}`;
+  document.getElementById("reportCountText").textContent = countLabel;
 
   const grid = document.getElementById("reportCardsGrid");
   const tbody = document.getElementById("summaryTableBody");
 
   if (!list.length) {
-    const emptyMsg = STATE.index.length
+    const emptyMsg = q
       ? `검색 조건("${escHtml(q)}")에 일치하는 리포트가 없습니다.`
+      : STATE.viewTab === "archived"
+      ? "아카이브된 리포트가 없습니다. 리포트 목록이나 상세 화면에서 📦 아카이브 버튼을 눌러 숨길 수 있습니다."
       : "표시할 리포트가 없습니다. 상단 검색창에서 종목을 입력해 첫 리포트를 생성해 보세요.";
     grid.innerHTML = `<div class="card"><p class="muted">${emptyMsg}</p></div>`;
     tbody.innerHTML = `<tr><td colspan="10" class="muted">데이터 없음</td></tr>`;
@@ -493,8 +578,13 @@ function renderDashboard() {
         </div>
         <div class="rc-footer">
           <span class="muted small">${escHtml(fmtKst(r.generated_at))}</span>
-          <div style="display:flex;gap:6px;">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
             ${notionBadge}
+            ${
+              STATE.viewTab === "archived"
+                ? `<button type="button" class="btn btn-outline btn-sm" data-action="unarchive-report" data-ticker="${tkEsc}">♻️ 복원</button>`
+                : `<button type="button" class="btn btn-ghost btn-sm" data-action="archive-report" data-ticker="${tkEsc}" title="목록에서 숨기기">📦 아카이브</button>`
+            }
             <a class="btn btn-primary btn-sm" href="#/report/${tkHash}">상세 리포트 →</a>
           </div>
         </div>
@@ -525,6 +615,11 @@ function renderDashboard() {
         <td>
           <a class="btn btn-outline btn-sm" href="#/report/${tkHash}">보기</a>
           <button type="button" class="btn btn-ghost btn-sm" data-action="reanalyze" data-ticker="${tkEsc}">재조사</button>
+          ${
+            STATE.viewTab === "archived"
+              ? `<button type="button" class="btn btn-outline btn-sm" data-action="unarchive-report" data-ticker="${tkEsc}">복원</button>`
+              : `<button type="button" class="btn btn-ghost btn-sm" data-action="archive-report" data-ticker="${tkEsc}">아카이브</button>`
+          }
         </td>
       </tr>`;
     })
@@ -563,6 +658,7 @@ function renderQualList(items) {
 }
 
 function renderReportDetail(r) {
+  STATE.currentReport = r;
   const detail = document.getElementById("detailView");
   const p = r.profile || {};
   const sc = normalizeScorecard(r.scorecard);
@@ -659,7 +755,10 @@ function renderReportDetail(r) {
     ...(Array.isArray(q.news_en) ? q.news_en.slice(0, 4) : []),
   ];
 
-  const quickListRows = [...STATE.index]
+  const visibleQuickList = STATE.index.filter(
+    (item) => !isArchived(item.ticker) || String(item.ticker || "").toUpperCase() === String(r.ticker || "").toUpperCase()
+  );
+  const quickListRows = [...visibleQuickList]
     .sort((a, b) => String(fmtKst(b.generated_at) || "").localeCompare(String(fmtKst(a.generated_at) || "")))
     .map((item) => {
       const itk = String(item.ticker || "");
@@ -679,24 +778,31 @@ function renderReportDetail(r) {
     })
     .join("");
 
+  const curArchived = isArchived(r.ticker);
+  const archiveBtnHtml = curArchived
+    ? `<button type="button" class="btn btn-outline" data-action="unarchive-report" data-ticker="${tkEsc}">♻️ 아카이브 복원</button>`
+    : `<button type="button" class="btn btn-outline" data-action="archive-report" data-ticker="${tkEsc}">📦 아카이브</button>`;
+
   detail.innerHTML = `
     <div class="detail-nav">
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a href="#/" class="btn btn-outline">← 리포트 관리</a>
-        <button type="button" class="btn btn-outline" id="btnToggleQuickList">📋 리포트 목록 (${STATE.index.length})</button>
+        <button type="button" class="btn btn-outline" id="btnToggleQuickList">📋 리포트 목록 (${visibleQuickList.length})</button>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         ${notionDetailBadge}
+        ${archiveBtnHtml}
         <button type="button" class="btn btn-primary" data-action="reanalyze" data-ticker="${tkEsc}">🔄 최신 데이터 재조사</button>
       </div>
     </div>
     <div id="quickListPanel" class="quick-list-panel hidden">
       <div class="quick-list-head">
-        <strong>📋 저장된 리포트 목록 (${STATE.index.length}개)</strong>
+        <strong>📋 저장된 리포트 목록 (${visibleQuickList.length}개)</strong>
         <button type="button" class="btn-icon" id="btnCloseQuickList" aria-label="목록 닫기">✕</button>
       </div>
       <div class="quick-list-items">${quickListRows || '<div class="muted small">저장된 리포트가 없습니다.</div>'}</div>
     </div>
+    ${curArchived ? `<div class="status-banner status-banner-light">📦 이 리포트는 현재 <strong>아카이브</strong> 상태입니다. 대시보드 기본 목록에서는 숨겨져 있으며 상단의 <strong>♻️ 아카이브 복원</strong> 버튼으로 언제든 되살릴 수 있습니다.</div>` : ""}
     <div id="detailTriggerStatus" class="status-banner status-banner-light hidden"></div>
 
     <div class="detail-hero">
@@ -1603,7 +1709,36 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  document.getElementById("tabActiveReports")?.addEventListener("click", () => {
+    STATE.viewTab = "active";
+    renderDashboard();
+  });
+  document.getElementById("tabArchivedReports")?.addEventListener("click", () => {
+    STATE.viewTab = "archived";
+    renderDashboard();
+  });
+
   document.addEventListener("click", (e) => {
+    const dismissBtn = e.target.closest("[data-action='dismiss-job']");
+    if (dismissBtn) {
+      const key = dismissBtn.dataset.jobKey || "";
+      if (key) {
+        STATE.dismissedJobs.add(key);
+        saveDismissedJobs();
+        renderJobsPanel();
+      }
+      return;
+    }
+    const arcBtn = e.target.closest("[data-action='archive-report']");
+    if (arcBtn) {
+      setArchived(arcBtn.dataset.ticker || "", true);
+      return;
+    }
+    const unarcBtn = e.target.closest("[data-action='unarchive-report']");
+    if (unarcBtn) {
+      setArchived(unarcBtn.dataset.ticker || "", false);
+      return;
+    }
     const cancelBtn = e.target.closest("[data-action='cancel-queue']");
     if (cancelBtn) {
       const tk = cancelBtn.dataset.ticker || "";
@@ -1656,6 +1791,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("hashchange", handleRoute);
+  loadUserPrefs();
   loadQueue();
   Promise.all([loadSymbols(), loadIndex()]).then(() => {
     renderDashboard();

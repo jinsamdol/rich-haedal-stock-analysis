@@ -82,7 +82,7 @@ def run_gemini_review(report: dict[str, Any], rule_issues: list[dict[str, str]])
     if not api_key:
         return None
 
-    model = os.getenv("GEMINI_MODEL", "gemini-flash-latest").strip() or "gemini-flash-latest"
+    model = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
 
     prof = report.get("profile") or {}
     steps = report.get("steps") or {}

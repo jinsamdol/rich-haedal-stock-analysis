@@ -56,7 +56,7 @@ jobs:
           INPUT_TICKER: ${{ inputs.ticker }}
           INPUT_PUBLISH_NOTION: ${{ inputs.publish_notion }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-flash-latest' }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-4-hydrogen' }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
           EXPOSE_NOTION_URL: ${{ vars.EXPOSE_NOTION_URL || 'false' }}
