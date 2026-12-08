@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 15:49 KST",
+  "updated_at": "2026-12-08 15:52 KST",
   "reports": [
+    {
+      "ticker": "GEV",
+      "name": "GEV",
+      "name_ko": null,
+      "sector": "N/A",
+      "industry": "N/A",
+      "currency": "USD",
+      "current_price": 731.42,
+      "market_cap_usd_b": null,
+      "generated_at": "2026-12-08 15:52 KST",
+      "scorecard": {
+        "pass": 6,
+        "warn": 2,
+        "fail": 0,
+        "neutral": 1,
+        "total": 9
+      },
+      "pe": 19.19,
+      "forward_pe": 28.21,
+      "peg": 1.06,
+      "roe_pct": 103.54,
+      "roic_pct": 26.79,
+      "target_price": 1125.0,
+      "target_upside_pct": 53.81,
+      "graham_price": 2229.71,
+      "one_liner": "글로벌 전력망 및 가스터빈 시장을 지배하는 에너진 전환의 핵심 주역",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "329180.KS",
       "name": "HD HYUNDAI HEAVY INDUSTRIES",
@@ -665,35 +694,6 @@
       "target_upside_pct": -33.37,
       "graham_price": null,
       "one_liner": "mRNA 플랫폼 기반 바이오테크 선두주자로, 흑자전환 시도와 항암 백신 기대감 속 밸류에이션 부담이 대두되는 기업",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "name_ko": null,
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "currency": "USD",
-      "current_price": 729.5,
-      "market_cap_usd_b": 193.08,
-      "generated_at": "2026-12-08 00:59 KST",
-      "scorecard": {
-        "pass": 6,
-        "warn": 3,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 19.16,
-      "forward_pe": 28.16,
-      "peg": 1.06,
-      "roe_pct": 103.54,
-      "roic_pct": 26.79,
-      "target_price": 1125.0,
-      "target_upside_pct": 54.22,
-      "graham_price": 2227.34,
-      "one_liner": "GE Vernova Inc. (GEV) — Industrials / Specialty Industrial Machinery",
       "notion_published": false,
       "notion_url": null
     }
