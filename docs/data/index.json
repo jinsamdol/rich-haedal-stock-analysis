@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 15:47 KST",
+  "updated_at": "2026-12-08 15:49 KST",
   "reports": [
+    {
+      "ticker": "329180.KS",
+      "name": "HD HYUNDAI HEAVY INDUSTRIES",
+      "name_ko": "HD현대중공업",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "currency": "KRW",
+      "current_price": 259500.0,
+      "market_cap_usd_b": 27230.05,
+      "generated_at": "2026-12-08 15:49 KST",
+      "scorecard": {
+        "pass": 8,
+        "warn": 1,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 10.88,
+      "forward_pe": 7.71,
+      "peg": 0.2,
+      "roe_pct": 29.25,
+      "roic_pct": 61.0,
+      "target_price": 610773.0,
+      "target_upside_pct": 135.37,
+      "graham_price": 1395289.52,
+      "one_liner": "친환경 고부가 선박과 독자 엔진 기술을 결합해 글로벌 조선·해양·방산 시장을 선도하는, 압도적 자본효율성(ROIC 61%) 기반의 저평가 초우량 기업",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "BE",
       "name": "Bloom Energy Corporation",
@@ -665,35 +694,6 @@
       "target_upside_pct": 54.22,
       "graham_price": 2227.34,
       "one_liner": "GE Vernova Inc. (GEV) — Industrials / Specialty Industrial Machinery",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "329180.KS",
-      "name": "HD HYUNDAI HEAVY INDUSTRIES",
-      "name_ko": "HD현대중공업",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "currency": "KRW",
-      "current_price": 252000.0,
-      "market_cap_usd_b": 26443.06,
-      "generated_at": "2026-12-07 15:49 UTC",
-      "scorecard": {
-        "pass": 8,
-        "warn": 1,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 10.56,
-      "forward_pe": 7.49,
-      "peg": 0.2,
-      "roe_pct": 29.25,
-      "roic_pct": 61.0,
-      "target_price": 610773.0,
-      "target_upside_pct": 142.37,
-      "graham_price": 1396022.73,
-      "one_liner": "HD HYUNDAI HEAVY INDUSTRIES (329180.KS) — Industrials / Aerospace & Defense",
       "notion_published": false,
       "notion_url": null
     }

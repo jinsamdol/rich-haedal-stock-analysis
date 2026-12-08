@@ -1,6 +1,6 @@
 {
   "ticker": "329180.KS",
-  "generated_at": "2026-12-07 15:49 UTC",
+  "generated_at": "2026-12-08 15:49 KST",
   "profile": {
     "short_name": "HD HYUNDAI HEAVY INDUSTRIES",
     "long_name": "HD Hyundai Heavy Industries Co., Ltd.",
@@ -9,8 +9,8 @@
     "industry": "Aerospace & Defense",
     "website": "https://www.hhi.co.kr",
     "currency": "KRW",
-    "current_price": 252000.0,
-    "market_cap_usd_b": 26443.06,
+    "current_price": 259500.0,
+    "market_cap_usd_b": 27230.05,
     "week52_high": 765000.0,
     "week52_low": 235500.0,
     "beta": 1.21,
@@ -183,9 +183,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 10.56배(Forward 7.49배)로 과거 평균(39.41배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 10.56,
-      "forward_pe": 7.49,
+      "summary": "현재 PER 10.88배(Forward 7.71배)로 과거 평균(39.41배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 10.88,
+      "forward_pe": 7.71,
       "historical_avg_pe": 39.41,
       "history": [
         {
@@ -210,7 +210,7 @@
         },
         {
           "period": "Current",
-          "pe": 10.56,
+          "pe": 10.88,
           "forward_pe": 7.45
         }
       ]
@@ -220,7 +220,7 @@
       "status": "pass",
       "summary": "현재 PEG 0.2로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
       "current_peg": 0.2,
-      "dividend_yield_pct": 4.83,
+      "dividend_yield_pct": 4.69,
       "dividend_ttm_raw": null,
       "history": [
         {
@@ -231,20 +231,20 @@
         {
           "period": "Current",
           "peg": 0.2,
-          "dividend_yield": 4.83
+          "dividend_yield": 4.69
         }
       ]
     },
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 ₩610,773 (현재가 대비 +142.4%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 ₩610,773 (현재가 대비 +135.4%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 295000.0,
         "average": 610773.0,
         "median": 585000.0,
         "high": 1000000.0,
-        "upside_pct": 142.37,
+        "upside_pct": 135.37,
         "num_analysts": 22
       },
       "dcf": {
@@ -257,7 +257,7 @@
           "terminal_growth_pct": 3.0
         },
         "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
-        "upside_pct": 226.24
+        "upside_pct": 216.81
       },
       "financial_health": {
         "grade": "보통",
@@ -269,18 +269,18 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가(₩1,396,023) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩252,000) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가(₩1,395,290) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩259,500) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 10.56,
-      "current_price": 252000.0,
+      "pe_used": 10.88,
+      "current_price": 259500.0,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 46.41,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 1396022.73,
-        "upside_pct": 453.98,
+        "fair_price": 1395289.52,
+        "upside_pct": 437.68,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -393,50 +393,67 @@
   },
   "name_ko": "HD현대중공업",
   "qualitative": {
-    "generated_by": "자동 수집 모드 (Gemini API 일시 혼잡/타임아웃 — 재분석 시 자동 재시도)",
-    "one_liner": "HD HYUNDAI HEAVY INDUSTRIES (329180.KS) — Industrials / Aerospace & Defense",
-    "business_overview": "HD Hyundai Heavy Industries Co., Ltd., together with its subsidiaries, engages in the shipbuilding business in South Korea, North America, Asia, Europe, and internationally. It operates through four segments: Shipbuilding, Offshore Plants, Engine Machinery, and Others. The company manufactures and sells general merchant ships, including container ships, tankers, ro-pax, ro-ro, and LNG bunkering vessels, as well as LNG, LPG, LEG, bulk, car, and petrochemical product carriers; special merchant shi",
+    "one_liner": "친환경 고부가 선박과 독자 엔진 기술을 결합해 글로벌 조선·해양·방산 시장을 선도하는, 압도적 자본효율성(ROIC 61%) 기반의 저평가 초우량 기업",
+    "business_overview": "HD현대중공업은 조선, 해양플랜트, 엔진기계 및 기타 사업의 4개 부문을 영위하는 글로벌 톱티어 종합 중공업 기업입니다. LNG·LPG·암모니아 추진선 등 고부가가치 상선과 구축함·잠수함 등 특수선 건조가 핵심 수익원이며, 자체 개발한 힘센(HiMSEN) 선박·발전용 엔진과 원전 비상발전기, SMR·CCUS·해상풍력 플랜트 등으로 에너지 솔루션 영역을 확장하고 있습니다.",
     "recent_issues": [
       {
-        "title": "[Focus] \"Following Hanwha Ocean, Now HD Heavy Industries\"... The Wind of 'High-Altitude Sit-ins' Sweeping the Shipbuilding Industry - 뉴스워치",
-        "detail": "출처: 뉴스워치 (Tue, 20 Oct 2026)"
+        "title": "노사 임금협상 결렬 및 파업·고공농성 장기화 우려",
+        "detail": "최근 임금협상안 부결 이후 노조의 파업 연장과 조선업계 전반의 고공농성 확산으로 생산 차질 및 인건비 상승 우려가 부각되었습니다. 이로 인해 견조한 실적 흐름에도 불구하고 단기 주가 조정과 투자심리 위축이 나타났습니다."
       },
       {
-        "title": "[리포트랩] 목표가 낮춘 HD현대중공업…발전용 엔진이 반전 열쇠 될까 - 블로그",
-        "detail": "출처: 블로그 (Mon, 02 Nov 2026)"
+        "title": "목표주가 하향 리포트 등장 및 발전용 엔진 반전 모멘텀 부각",
+        "detail": "주가 하락과 맞물려 일부 증권사에서 목표주가를 하향 조정한 가운데, 시장에서는 차기 실적 반전의 핵심 열쇠로 발전용 엔진 부문의 성장세에 주목하고 있습니다. 기존 상선 중심에서 육·해상 발전 플랜트 및 에너지 인프라향 엔진 공급 확대가 밸류에이션 방어 요인으로 거론됩니다."
       },
       {
-        "title": "HD Hyundai Heavy Industries Union Extends Strike After Wage Agreement Rejected - 알파경제",
-        "detail": "출처: 알파경제 (Thu, 22 Oct 2026)"
+        "title": "친환경 고부가 선박 수주 및 인도 성과 지속",
+        "detail": "BW LPG로부터 약 1조 3,000억 원 규모의 초대형 가스운반선(VLGC) 8척을 수주하고, 대형 암모니아 추진선을 성공적으로 인도하는 등 본업 경쟁력을 입증했습니다. 5개년 연평균 매출 성장률 20.6%의 견고한 수주 잔고와 인도 파이프라인이 유지되고 있습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "Gemini API가 일시적으로 혼잡하여 원문 링크만 수집되었습니다. 잠시 후 '재분석' 버튼을 누르면 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "노사 갈등 장기화에 따른 공정 지연 및 원가 부담",
+        "detail": "파업이 장기화될 경우 선박 인도 일정 지연에 따른 지체상금 발생 및 고정비·인건비 부담이 가중될 수 있습니다. 이는 현재 29.25%에 달하는 높은 ROE와 수익성 지표를 단기적으로 훼손하는 주요 리스크 요인입니다."
+      },
+      {
+        "title": "차기 EPS 추정치 편차 확대(40.4%)에 따른 실적 가시성 저하",
+        "detail": "매출과 이익의 우상향 방향성은 뚜렷하나 차기 EPS 전망치 상·하단 편차가 40.4%로 크게 벌어져 있어 시장의 눈높이 변동성이 큽니다. 파업 비용 반영 규모와 환율·원자재 가격 변동에 따라 분기별 실적 쇼크나 변동성이 확대될 위험이 있습니다."
+      },
+      {
+        "title": "조선 업황 피크아웃 우려 및 목표가 하향 압력",
+        "detail": "호실적 발표 이후에도 주가가 하락하거나 과매도 진단을 받는 등 시장이 신조선가 및 수주 모멘텀 둔화 가능성을 경계하고 있습니다. 신규 수주 강도가 약화될 경우 현재의 낮은 멀티플(Forward PER 7.71배) 상태가 장기화되는 밸류에이션 트랩에 빠질 수 있습니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 40.4%는 유의)"
+        "title": "엔진기계 부문의 고수익성 및 발전용 엔진·에너지 솔루션 확장",
+        "detail": "글로벌 시장 점유율이 높은 선박용 힘센 엔진뿐만 아니라 모듈형 발전 플랜트, 원자력 비상발전기, 글로벌 에너지 인프라 프로젝트향 발전용 엔진 수요가 새로운 성장축으로 부상하고 있습니다. 엔진 내재화 및 에너지 솔루션 다각화는 조선 경기 변동성을 완충하는 고마진 수익 모델입니다."
+      },
+      {
+        "title": "차세대 친환경 연료선 및 해양 탈탄소·SMR 기술 해자",
+        "detail": "암모니아 추진선 인도 실적과 LNG 벙커링선, 해상풍력 부유체, 탄소 포집·저장(CCS), 소형모듈원전(SMR) 등 미래 친환경 해양·에너지 기술 포트폴리오를 선제적으로 확보했습니다. 국제해사기구(IMO) 환경 규제 강화에 따라 고선가 친환경 선박 교체 수요를 독점적으로 흡수할 수 있습니다."
+      },
+      {
+        "title": "특수선(K-방산) 글로벌 수출 및 압도적 자본효율성",
+        "detail": "구축함·호위함·잠수함 등 해군 함정 건조 역량을 기반으로 글로벌 방산 시장 내 수주 기회 확대가 기대됩니다. 부채비율(D/E 0.05)이 매우 낮고 ROIC가 61.0%에 달하는 초우량 재무 구조를 바탕으로 추가 투자 및 주주환원 여력이 풍부합니다."
       }
     ],
     "multiple_expansion": {
       "verdict": "중립 (실적 검증 필요)",
       "score": "보통",
-      "summary": "Gemini API 일시 혼잡으로 원문 기반 기본 요약만 표시되었습니다. 잠시 후 재분석하시면 시장 기대감·멀티플 확장 매력도 분석이 자동 생성됩니다.",
+      "summary": "현재 주가는 PER 10.88배(Forward 7.71배), PEG 0.2배로 과거 평균(39.41배) 및 그레이엄 적정주가 대비 극심한 저평가 구간이며, ROIC 61%의 경제적 해자를 고려하면 구조적 리레이팅 잠재력이 큽니다. 다만 최근 노조 파업 장기화와 일부 목표가 하향, 높은 EPS 추정치 편차(40.4%)로 인해 당장 프리미엄 멀티플을 부여받기 위해서는 노사 안정과 차기 분기 마진 방어력 입증이 선행되어야 합니다.",
       "catalysts": [
-        "최근 기준 매수/강력 매수 비중이 90.5%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
-        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 40.4%는 유의)"
+        "Forward PER 7.71배·PEG 0.2배의 밸류에이션 매력과 애널리스트 90.5% 매수 컨센서스(평균 목표가 ₩610,773)",
+        "ROIC 61.0% 및 ROE 29.25%가 증명하는 초우량 자본효율성과 D/E 0.05의 무차입에 가까운 재무 건전성",
+        "발전용 엔진 수주 확대, 특수선 방산 모멘텀 및 암모니아 등 차세대 친환경 선박 시장 선도력"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "노조 파업 장기화로 인한 조업 일수 감소 및 인건비 급증이 분기 영업이익률 훼손으로 이어져 차기 EPS 컨센서스 하단을 하회할 경우, 낮은 밸류에이션에도 불구하고 디레이팅(주가 약세 장기화)이 심화될 수 있습니다."
     },
     "investment_thesis": {
-      "short_term": "최근 기준 매수/강력 매수 비중이 90.5%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
-      "long_term": "현재 ROIC 61.0% (기간 평균 13.86%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "파업 리스크와 일부 목표가 하향으로 단기 주가 변동성이 확대되었으나, Forward PER 7.71배 수준의 과매도 영역에 진입해 있어 노사 협상 진전 시 빠른 기술적 반등이 기대됩니다.",
+      "long_term": "5년 연평균 20.6%의 매출 성장과 ROIC 61%의 강력한 해자를 기반으로 친환경 선박 슈퍼사이클과 발전용 엔진·방산 특수선 성장이 맞물리며 중장기 적정 가치(₩610,773 이상)를 향한 구조적 재평가가 유력합니다.",
+      "strategy": "노사 불확실성 해소 과정을 확인하며 저평가 구간에서 분할 매수로 접근하는 전략이 유효하며, 임금협상 타결 여부와 발전용 엔진 수주 실적 및 분기 영업이익률 추이를 핵심 지표로 모니터링해야 합니다."
     },
+    "generated_by": "Gemini API (gemini-4-hydrogen)",
     "sec_filings": [],
     "news_en": [
       {
@@ -496,16 +513,16 @@
         "date": "Tue, 20 Oct 2026"
       },
       {
-        "title": "[리포트랩] 목표가 낮춘 HD현대중공업…발전용 엔진이 반전 열쇠 될까 - 블로그",
-        "publisher": "블로그",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HM1U1MHZxYnRUVnd4TUlsb3VWeHN1TGhCYjBjalFodVV5ZE5HemVTQ0YwdWlwdjhTX2UtRzUwbmJqMVNlWkpmQXk2aVRoMGpCTDJBWTUzSHA1eDdkQmdiSmdIV0JMY1h6T2xCbHhYNHNxS3J0d3BPY0Q1d2V3VWs?oc=5",
-        "date": "Mon, 02 Nov 2026"
-      },
-      {
         "title": "HD Hyundai Heavy Industries Union Extends Strike After Wage Agreement Rejected - 알파경제",
         "publisher": "알파경제",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zUjlyUHhOR2kwYTNFM1V3MjBLRlpEQzVGY3c4ajZyR0lSSnJOSG93VWdzRUwxbk9ZaENObUlhZkFJeERHOFN0dlR3QnY0MFEwN0NjZ0JlNmxtVWlxZE1MTWhaajFFQm83MFNKNmJB?oc=5",
         "date": "Thu, 22 Oct 2026"
+      },
+      {
+        "title": "[리포트랩] 목표가 낮춘 HD현대중공업…발전용 엔진이 반전 열쇠 될까 - 블로그",
+        "publisher": "블로그",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YVWpPRHlINnhXUjB4OTU0WGR0eVVqWVl3aGJLOWdreHRuRnIxNHR4N0FKSWxTNXpRYXZtNkh4OXV1SzlRRVVYQXJCU1R5NVZuY0o0blhxX3NNQQ?oc=5",
+        "date": "Mon, 02 Nov 2026"
       },
       {
         "title": "HD현대중, 1조3000억 '잭팟'...BW LPG, VLGC 8척 싹쓸이 - 해사신문",
@@ -514,37 +531,32 @@
         "date": "Sun, 31 May 2026"
       },
       {
-        "title": "[AsiaNet] 제9회 산둥-한국 경제 무역 협력 회의 및 옌타이 한국 주간 개막 - 연합뉴스",
-        "publisher": "연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KT2RFM29hc2dGVFBEMDQtNnc1ckJLUFBIcVhVVlE1TnV6ZFRfTXBVZmw3Z2dlNHFoNGpDWlJxWE1VZ2ZoR3lYV2RuOGZSOElIdk5paHlNMWZQdkE?oc=5",
-        "date": "Sat, 14 Nov 2026"
-      },
-      {
         "title": "HD Hyundai Heavy Industries Delivers Larger Ammonia-Fuelled Carrier to EPS - 한국면세뉴스",
         "publisher": "한국면세뉴스",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CcXlMSnZ5aHZYQ1J6emFMdEFzTFNhT3dXOTU3eEpqWjhOcTAyUnV4cmRYRldYLXJHMkpzdzY3LVBjU0NGNzJsMExoSlpWM2JFQUZvaXZWd05Zby1qcmFYVkhsNHduc2ZKRWc?oc=5",
         "date": "Thu, 22 Oct 2026"
+      },
+      {
+        "title": "Earnings call transcript: HD Korea Shipbuilding posts strong Q2 2026 profit, shares fall - Investing.com",
+        "publisher": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYTQ1a3ZFRk40VVZuR05QTjRyNktOdXVxX3ZDLW9NUWhxZlNKM0gyNVRrcm81dVd3NkNSZ1RrRkE2WldXeWRVcDZpdnVGOURMQnFncDFQY1JGZGt1WmFPQW9wUkViYlN0T1Q0Q3RBUUhFc2FaV2c5aXU2VGhOekpYdk5JSmU2eGtFckhPQjQ2SHNpSDEyVlBqRTJqcnMyQ1V2Q2xtanFPOExfSXlJTmhWNU9meWx3enc5ZWhrcDhHMnZsUnB3UEtKdnNxby0zSjM4NERhVWQ5SHpCUQ?oc=5",
+        "date": "Wed, 29 Jul 2026"
       }
     ]
   },
   "notion_published": false,
   "notion_url": null,
   "review": {
-    "status": "warn",
-    "reviewed_at": "2026-12-07 15:49 UTC",
+    "status": "pass",
+    "reviewed_at": "2026-12-08 15:51 KST",
     "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
-    "summary": "전반적인 정량 데이터와 밸류에이션 지표는 일관성을 유지하고 있으나, API 혼잡으로 인해 일부 정성적 리스크 항목과 멀티플 확장 분석에 플레이스홀더 문구가 남아있어 투자자 주의가 필요합니다.",
-    "source_verification": "제공된 뉴스 타이틀 및 수집 출처(StockAnalysis, Yahoo Finance 등)와 리포트 내 정량 수치가 대체로 부합하나, 일부 SEC 공시 및 세부 리스크 분석에서 API 일시 혼잡에 따른 누락이 존재합니다.",
+    "summary": "제공된 리포트는 정량적 지표와 정성적 분석 내용이 일치하며, 수치와 단위 및 계산식에 모순이나 오류가 없어 그대로 배포가 가능합니다.",
+    "source_verification": "수집된 뉴스 및 시장 데이터(매출 성장률, 밸류에이션, 수주 성과 등)가 리포트의 주요 주장과 부합하며 허위 사실이나 환각 증상은 발견되지 않았습니다.",
     "issues": [
       {
-        "severity": "medium",
-        "section": "key_risks",
-        "detail": "Gemini API 혼잡으로 인해 SEC 정기공시 리스크 팩터가 원문 링크 안내 문구로 대체되어 있어 추가적인 정성적 리스크 검토가 필요합니다."
-      },
-      {
         "severity": "low",
-        "section": "multiple_expansion",
-        "detail": "멀티플 확장 분석 영역에 시스템 일시 혼잡 안내 문구가 포함되어 있어 최종 배포 전 최신 정보로 갱신을 권장합니다."
+        "section": "step8_roe",
+        "detail": "ROE 29.25%와 기간 평균 6.43% 간의 괴리가 존재하나, 이는 최근 실적 급증에 기인한 것으로 리포트 내에서 적절히 언급 및 주의 조치되어 있어 'warn' 상태로 정상 반영되어 있습니다."
       }
     ]
   }
