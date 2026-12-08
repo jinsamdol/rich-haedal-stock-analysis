@@ -1,6 +1,6 @@
 {
   "ticker": "BE",
-  "generated_at": "2026-12-07 08:25 UTC",
+  "generated_at": "2026-12-08 15:47 KST",
   "profile": {
     "short_name": "Bloom Energy Corporation",
     "long_name": "Bloom Energy Corporation",
@@ -9,11 +9,11 @@
     "industry": "Electrical Equipment & Parts",
     "website": "https://www.bloomenergy.com",
     "currency": "USD",
-    "current_price": 215.51,
-    "market_cap_usd_b": 63.72,
+    "current_price": 195.27,
+    "market_cap_usd_b": 57.73,
     "week52_high": 351.28,
     "week52_low": 75.7,
-    "beta": 3.74,
+    "beta": 3.73,
     "summary_en": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales channels to utilities, data centers, retail, healthcare, education, telecom, manufacturing, and other industries. The company was formerly known as Ion America Corp. and changed its name to Bloom Energy Corporation in 2006. Bloom Energy Corporation was incorporated in 2001 and is headquartered in San Jose, California."
   },
   "scorecard": {
@@ -142,7 +142,7 @@
           "rating": "Hold",
           "action": "Maintains",
           "price_target": "$230",
-          "upside": "+6.72%",
+          "upside": "+17.79%",
           "date": "Dec 3, 2026"
         },
         {
@@ -150,7 +150,7 @@
           "rating": "Hold",
           "action": "Maintains",
           "price_target": "$306",
-          "upside": "+41.99%",
+          "upside": "+56.71%",
           "date": "Dec 3, 2026"
         },
         {
@@ -158,7 +158,7 @@
           "rating": "Hold",
           "action": "Maintains",
           "price_target": "$242 → $227",
-          "upside": "+5.33%",
+          "upside": "+16.25%",
           "date": "Dec 1, 2026"
         },
         {
@@ -166,7 +166,7 @@
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$335",
-          "upside": "+55.45%",
+          "upside": "+71.56%",
           "date": "Dec 1, 2026"
         },
         {
@@ -174,7 +174,7 @@
           "rating": "Hold",
           "action": "Maintains",
           "price_target": "$284",
-          "upside": "+31.78%",
+          "upside": "+45.44%",
           "date": "Dec 1, 2026"
         }
       ]
@@ -224,9 +224,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "warn",
-      "summary": "현재 PER 133.45배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
-      "current_pe": 133.45,
-      "forward_pe": 40.01,
+      "summary": "현재 PER 120.92배(과거 평균 N/A배)로 시장의 높은 성장 기대가 선반영되어 있습니다.",
+      "current_pe": 120.92,
+      "forward_pe": 36.25,
       "historical_avg_pe": null,
       "history": [
         {
@@ -257,15 +257,15 @@
         {
           "period": "Current",
           "pe": null,
-          "forward_pe": 44.2
+          "forward_pe": 40.05
         }
       ]
     },
     "step5_peg_dividend": {
       "title": "5. PEG (성장주) / 배당수익률 확인",
       "status": "pass",
-      "summary": "현재 PEG 0.32로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
-      "current_peg": 0.32,
+      "summary": "현재 PEG 0.29로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.29,
       "dividend_yield_pct": 0.0,
       "dividend_ttm_raw": "-",
       "history": [
@@ -296,7 +296,7 @@
         },
         {
           "period": "Current",
-          "peg": 0.48,
+          "peg": 0.44,
           "dividend_yield": null
         }
       ]
@@ -304,13 +304,13 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 $278.73 (현재가 대비 +29.3%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $278.73 (현재가 대비 +42.7%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 102.0,
         "average": 278.73,
         "median": 290.5,
         "high": 380.0,
-        "upside_pct": 29.34,
+        "upside_pct": 42.74,
         "num_analysts": 26
       },
       "dcf": {
@@ -329,10 +329,10 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "fail",
-      "summary": "현재 주가($215.51)가 그레이엄 적정가($94.47) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
+      "summary": "현재 주가($195.27)가 그레이엄 적정가($94.47) (장기 성장률 보수적 상한 25% 적용)를 크게 상회합니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 133.45,
-      "current_price": 215.51,
+      "pe_used": 120.92,
+      "current_price": 195.27,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 166.19,
@@ -340,7 +340,7 @@
         "capped": true,
         "fair_per": 58.5,
         "fair_price": 94.47,
-        "upside_pct": -56.16,
+        "upside_pct": -51.62,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -360,7 +360,7 @@
         "capped": true,
         "fair_per": 58.5,
         "fair_price": 94.47,
-        "upside_pct": -56.16,
+        "upside_pct": -51.62,
         "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
       }
     },
@@ -428,50 +428,55 @@
   },
   "name_ko": null,
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
-    "one_liner": "Bloom Energy Corporation (BE) — Industrials / Electrical Equipment & Parts",
-    "business_overview": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales",
+    "one_liner": "스마트한 탈탄소 발전 솔루션과 AI 데이터 센터 전력 인프라 수요가 맞물려 폭발적 성장이 기대되는 친환경 에너지 대장주입니다.",
+    "business_overview": "블룸에너지(Bloom Energy)는 고체산화물 연료전지(SOFC) 시스템을 설계·제조·설치하여 비연소 전기화학 방식으로 전력을 공급하는 기업입니다. 천연가스, 바이오가스, 수소 등을 청정 전기로 변환하며 데이터 센터와 유틸리티 등 다양한 산업에 전력 솔루션을 직접 및 간접 채널로 판매하고 있습니다.",
     "recent_issues": [
       {
-        "title": "블룸 에너지 3분기 매출 138% 증가…연간 실적 전망 상향 - 데이터투자",
-        "detail": "출처: 데이터투자 (Fri, 23 Oct 2026)"
+        "title": "3분기 실적 호조 및 연간 가이던스 상향",
+        "detail": "최근 분기 매출이 전년 대비 대폭 증가하며 시장 예상치를 크게 상회했고, 이에 힘입어 연간 실적 전망치를 상향 조정했습니다. 견고한 매출 성장세(CAGR 20.12%)와 더불어 실적 체력이 한층 강화되었음을 입증했습니다."
       },
       {
-        "title": "BE|Bloom Energy Corp|가격:215.510|Chg%:-11.670 - TradingKey",
-        "detail": "출처: TradingKey (Thu, 22 Oct 2026)"
-      },
-      {
-        "title": "애널리스트, 낸시 펠로시 최근 주식 매수 40% 수익 전망 - BeInCrypto",
-        "detail": "출처: BeInCrypto (Mon, 24 Aug 2026)"
+        "title": "AI 데이터 센터 및 스페이스X 관련 기대감 부각",
+        "detail": "AI 인프라 확장에 따른 막대한 전력 수요 속에서 스페이스X 관련 데이터 센터 프로젝트 제안과 맞물려 주가가 강한 모멘텀을 받았습니다. 전통적 전력망의 한계를 극복할 수 있는 온사이트(On-site) 발전 대안으로 시장의 이목이 집중되고 있습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "높은 밸류에이션 부담과 이익 변동성",
+        "detail": "현재 PER이 120.92배로 시장의 높은 기대가 선반영되어 있어 차기 EPS 편차 등 실적이 기대치에 미치지 못할 경우 급격한 멀티플 축소(디레이팅)가 발생할 수 있습니다. 그레이엄 적정가($94.47)를 크게 상회하는 현재 주가는 단기 조정을 유의해야 하는 대목입니다."
+      },
+      {
+        "title": "재무 구조 및 부채 비율 점검 필요",
+        "detail": "ROE가 40.09%로 단기적으로는 양호하나 과거 평균의 부진과 함께 부채비율(D/E 1.44)이 존재하므로 장기적인 수익성 지속성과 재무 건전성 관리를 지속적으로 모니터링해야 합니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 84.2%는 유의)"
+        "title": "AI 인프라 및 데이터 센터 전력 수요 급증",
+        "detail": "폭발적으로 증가하는 AI 데이터 센터는 즉각적이고 안정적인 전력을 필요로 하며, 블룸에너지의 고효율 연료전지 서버가 핵심 대안으로 자리 잡고 있습니다. 전력망 연결 대기 시간이 긴 현 상황에서 온사이트 발전 솔루션의 채택률이 가파르게 상승하고 있습니다."
+      },
+      {
+        "title": "수소 생태계 확장 및 블룸 엘리에이저(Electrolyzer)",
+        "detail": "연료전지 시스템뿐만 아니라 수소 생산을 위한 블룸 엘리에이저 사업을 통해 친환경 에너지 전환의 장기적 트렌드에 직접 수혜를 입고 있습니다. 다양한 연료(천연가스, 수소 등)를 유연하게 활용할 수 있는 기술적 해자가 향후 시장 확장을 주도할 것입니다."
       }
     ],
     "multiple_expansion": {
-      "verdict": "중립 (실적 검증 필요)",
-      "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 PER 120.92배라는 높은 수치는 부담이나, PEG 0.29로 성장성 대비 밸류에이션 매력이 충분하며 AI 인프라 시장에서 대체 불가능한 전력 공급자로서 프리미엄을 정당화하고 있습니다. 분기 실적의 퀀텀 점프와 구조적인 전력 부족 현상이 맞물려 멀티플 확장을 지지하고 있습니다.",
       "catalysts": [
-        "매수/강력 매수 비중은 58.6%이나, 보유(Hold) 또는 매도(6.9%) 의견 추이를 주시할 필요가 있습니다.",
-        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 84.2%는 유의)"
+        "AI 데이터 센터 향 온사이트 전력 공급 수요 급증",
+        "PEG 0.29를 기록하는 압도적인 이익 성장 모멘텀",
+        "애널리스트 평균 목표주가 $278.73 기반의 견고한 상승 여력 (+42.7%)"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "AI 인프라 투자 속도 둔화 및 예상치 못한 실적 성장세의 꺾임 현상"
     },
     "investment_thesis": {
-      "short_term": "매수/강력 매수 비중은 58.6%이나, 보유(Hold) 또는 매도(6.9%) 의견 추이를 주시할 필요가 있습니다.",
-      "long_term": "현재 ROIC 11.15% (기간 평균 11.15%) → [경쟁력 있는 기업 (10~15%)]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "최근 스페이스X 관련 모멘텀 및 실적 호조에 따른 주가 변동성을 활용하되, 단기 급등에 따른 밸류에이션 부담을 경계해야 합니다.",
+      "long_term": "AI 시대의 구조적 전력 부족 문제를 해결할 핵심 인프라 기업으로서, 장기적인 탈탄소 트렌드와 함께 ROIC(11.15%) 개선세를 주목하며 비중을 확대할 시점입니다.",
+      "strategy": "지지선 부근에서 분할 매수를 진행하고, 증권사 목표주가($278.73)를 참고하여 중장기 모니터링 지표(분기 실적, 데이터 센터 수주 공시)를 추적합니다."
     },
+    "generated_by": "Gemini API (gemini-flash-lite-latest)",
     "sec_filings": [
       {
         "form": "10-Q",
@@ -512,40 +517,40 @@
     ],
     "news_en": [
       {
-        "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-        "publisher": "Stocktwits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts",
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "publisher": "Investor's Business Daily",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/07/here-s-the-milestone-that-would-change-my-mind-about-bloom-energy-stock/",
         "date": "2026-12-07"
       },
       {
-        "title": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
-        "publisher": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html",
+        "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
+        "publisher": "Investor's Business Daily",
+        "url": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
         "date": "2026-12-07"
       },
       {
-        "title": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
-        "publisher": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/06/bloom-energy-makes-the-power-vertiv-protects-it-which-part-of-the-ai-data-center-power-stack-has-more-to-gain/",
-        "date": "2026-12-06"
-      },
-      {
-        "title": "Why FuelCell Energy Stock Surged 28.6% This Week",
-        "publisher": "Motley Fool",
-        "url": "https://www.fool.com/coverage/market-movers/2026/12/06/why-fuelcell-energy-stock-surged-28-6-this-week/",
-        "date": "2026-12-06"
-      },
-      {
-        "title": "Dear FuelCell Energy Stock Fans, Mark Your Calendars for December 17",
+        "title": "Bloom Energy Is Up 60% on a SpaceX Contract That Doesn’t Exist Yet",
         "publisher": "Barchart",
-        "url": "https://www.barchart.com/story/news/9161818/dear-fuelcell-energy-stock-fans-mark-your-calendars-for-december-17",
-        "date": "2026-12-06"
+        "url": "https://www.barchart.com/story/news/9171748/bloom-energy-is-up-60-on-a-spacex-contract-that-doesnt-exist-yet",
+        "date": "2026-12-07"
       },
       {
-        "title": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
-        "publisher": "Motley Fool",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/06/bloom-energy-vs-constellation-energy-which-energy-stock-is-a-better-buy/",
-        "date": "2026-12-06"
+        "title": "5 AI Infrastructure Stocks on Sale Right Now",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-ai-infrastructure-stocks-sale-153500894.html",
+        "date": "2026-12-07"
       },
       {
         "title": "BLOOM ENERGY CORP (BE.NE) analyst ratings, estimates and forecasts - Yahoo Finance UK",
@@ -561,6 +566,12 @@
       }
     ],
     "news_ko": [
+      {
+        "title": "씽크풀 : 비나텍(126340)저점을 줄때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략. - ThinkPool",
+        "publisher": "ThinkPool",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPR0JFQWhDcnFwRDFBUFVadEYzUUNUZjVyMzJkMVMxV0QtQk5JclJMRnpfS2xzSWNNc3JFTm9rRExMOER4U3d2dTVSN2RHbnFpUy1UQmFUTmN1dTZE?oc=5",
+        "date": "Tue, 07 Jul 2026"
+      },
       {
         "title": "블룸 에너지 3분기 매출 138% 증가…연간 실적 전망 상향 - 데이터투자",
         "publisher": "데이터투자",
@@ -590,23 +601,28 @@
         "publisher": "데이터투자",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVlJ2Ympha052WF9MM19hTEJFOUswZmZBejgya09hUnVSMy1VdE9FOU1qYXRHTUJ3aTZtbUZDczFlQ1NGbnV0VVcyZ3pCZ0IyM0U1c2EweDliY0dFeXhoMVlNTjYtanFkMGhfbTRxbmszLTA?oc=5",
         "date": "Wed, 29 Jul 2026"
-      },
-      {
-        "title": "씽크풀 : 비나텍(126340)저점을 줄때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략. - ThinkPool",
-        "publisher": "ThinkPool",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPR0JFQWhDcnFwRDFBUFVadEYzUUNUZjVyMzJkMVMxV0QtQk5JclJMRnpfS2xzSWNNc3JFTm9rRExMOER4U3d2dTVSN2RHbnFpUy1UQmFUTmN1dTZE?oc=5",
-        "date": "Tue, 07 Jul 2026"
       }
     ]
   },
   "notion_published": false,
   "notion_url": null,
   "review": {
-    "status": "pass",
-    "reviewed_at": "2026-12-07 08:25 UTC",
-    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
-    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
-    "issues": []
+    "status": "warn",
+    "reviewed_at": "2026-12-08 15:47 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "전반적인 데이터 정합성은 양호하나, Graham 적정가 대비 현재 주가의 괴리 및 높은 PER 부담에 대해 투자자 주의가 요구됩니다.",
+    "source_verification": "SEC 공시 및 뉴스 타이틀(실적 호조, 스페이스X 모멘텀 등)이 리포트 내 정성 분석과 일치하며 출처 근거가 충분합니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "step7_graham",
+        "detail": "현재 주가($195.27)가 그레이엄 적정가($94.47)를 크게 상회하여 밸류에이션 부담이 명백히 존재하므로 투자 시 유의가 필요합니다."
+      },
+      {
+        "severity": "low",
+        "section": "step4_per",
+        "detail": "PER 120.92배로 시장 기대감이 선반영되어 있어 향후 실적 변동 시 멀티플 축소 위험을 모니터링해야 합니다."
+      }
+    ]
   }
 }

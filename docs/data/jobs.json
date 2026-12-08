@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 15:44 KST",
+  "updated_at": "2026-12-08 15:47 KST",
   "jobs": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "status": "success",
+      "reason": "전반적인 데이터 정합성은 양호하나, Graham 적정가 대비 현재 주가의 괴리 및 높은 PER 부담에 대해 투자자 주의가 요구됩니다.",
+      "updated_at": "2026-12-08 15:47 KST"
+    },
     {
       "ticker": "278470.KS",
       "name": "에이피알",
@@ -98,13 +105,6 @@
       "status": "success",
       "reason": "리포트 내 주요 정량 지표와 정성 분석 내용 간 모순이 없으며, 최근 수집된 뉴스 및 공시 출처와 일치하여 배포에 적합합니다.",
       "updated_at": "2026-12-08 01:13 KST"
-    },
-    {
-      "ticker": "003230.KS",
-      "name": "삼양식품",
-      "status": "success",
-      "reason": "제출된 삼양식품(003230.KS) 리포트는 정량적 재무 지표와 정성적 분석 내용 간의 모순이 없고, 높은 ROE, ROIC 및 성장률 수치가 정확히 반영되어 있습니다.",
-      "updated_at": "2026-12-08 01:12 KST"
     }
   ]
 }

@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 15:44 KST",
+  "updated_at": "2026-12-08 15:47 KST",
   "reports": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "name_ko": null,
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "currency": "USD",
+      "current_price": 195.27,
+      "market_cap_usd_b": 57.73,
+      "generated_at": "2026-12-08 15:47 KST",
+      "scorecard": {
+        "pass": 4,
+        "warn": 4,
+        "fail": 1,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 120.92,
+      "forward_pe": 36.25,
+      "peg": 0.29,
+      "roe_pct": 40.09,
+      "roic_pct": 11.15,
+      "target_price": 278.73,
+      "target_upside_pct": 42.74,
+      "graham_price": 94.47,
+      "one_liner": "스마트한 탈탄소 발전 솔루션과 AI 데이터 센터 전력 인프라 수요가 맞물려 폭발적 성장이 기대되는 친환경 에너지 대장주입니다.",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "278470.KS",
       "name": "APR",
@@ -665,35 +694,6 @@
       "target_upside_pct": 142.37,
       "graham_price": 1396022.73,
       "one_liner": "HD HYUNDAI HEAVY INDUSTRIES (329180.KS) — Industrials / Aerospace & Defense",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "name_ko": null,
-      "sector": "Industrials",
-      "industry": "Electrical Equipment & Parts",
-      "currency": "USD",
-      "current_price": 215.51,
-      "market_cap_usd_b": 63.72,
-      "generated_at": "2026-12-07 08:25 UTC",
-      "scorecard": {
-        "pass": 4,
-        "warn": 4,
-        "fail": 1,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 133.45,
-      "forward_pe": 40.01,
-      "peg": 0.32,
-      "roe_pct": 40.09,
-      "roic_pct": 11.15,
-      "target_price": 278.73,
-      "target_upside_pct": 29.34,
-      "graham_price": 94.47,
-      "one_liner": "Bloom Energy Corporation (BE) — Industrials / Electrical Equipment & Parts",
       "notion_published": false,
       "notion_url": null
     }
