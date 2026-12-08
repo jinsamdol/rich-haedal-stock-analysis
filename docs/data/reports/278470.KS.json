@@ -1,6 +1,6 @@
 {
   "ticker": "278470.KS",
-  "generated_at": "2026-12-07 08:01 UTC",
+  "generated_at": "2026-12-08 15:44 KST",
   "profile": {
     "short_name": "APR",
     "long_name": "APR Co., Ltd.",
@@ -9,8 +9,8 @@
     "industry": "Household & Personal Products",
     "website": "https://www.apr-in.com",
     "currency": "KRW",
-    "current_price": 303500.0,
-    "market_cap_usd_b": 11362.48,
+    "current_price": 292000.0,
+    "market_cap_usd_b": 10931.94,
     "week52_high": 475000.0,
     "week52_low": 210000.0,
     "beta": 1.33,
@@ -183,9 +183,9 @@
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 24.33배(Forward 14.67배)로 과거 평균(23.58배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 24.33,
-      "forward_pe": 14.67,
+      "summary": "현재 PER 23.41배(Forward 14.11배)로 과거 평균(23.58배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 23.41,
+      "forward_pe": 14.11,
       "historical_avg_pe": 23.58,
       "history": [
         {
@@ -200,8 +200,8 @@
         },
         {
           "period": "Current",
-          "pe": 24.33,
-          "forward_pe": 16.11
+          "pe": 23.41,
+          "forward_pe": 15.9
         }
       ]
     },
@@ -210,7 +210,7 @@
       "status": "pass",
       "summary": "현재 PEG 0.36로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
       "current_peg": 0.36,
-      "dividend_yield_pct": 1.68,
+      "dividend_yield_pct": 1.74,
       "dividend_ttm_raw": null,
       "history": [
         {
@@ -226,20 +226,20 @@
         {
           "period": "Current",
           "peg": 0.36,
-          "dividend_yield": 1.68
+          "dividend_yield": 1.74
         }
       ]
     },
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 ₩466,346 (현재가 대비 +53.7%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 ₩466,346 (현재가 대비 +59.7%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 330000.0,
         "average": 466346.0,
         "median": 470000.0,
         "high": 600000.0,
-        "upside_pct": 53.66,
+        "upside_pct": 59.71,
         "num_analysts": 26
       },
       "dcf": {
@@ -252,7 +252,7 @@
           "terminal_growth_pct": 3.0
         },
         "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
-        "upside_pct": -62.1
+        "upside_pct": -60.6
       },
       "financial_health": {
         "grade": "강함",
@@ -264,18 +264,18 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가(₩729,747) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩303,500) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가(₩729,688) (장기 성장률 보수적 상한 25% 적용)가 현재 주가(₩292,000) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 24.33,
-      "current_price": 303500.0,
+      "pe_used": 23.41,
+      "current_price": 292000.0,
       "method1_geom_avg": {
         "available": true,
         "growth_pct": 63.72,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 729747.23,
-        "upside_pct": 140.44,
+        "fair_price": 729688.17,
+        "upside_pct": 149.89,
         "inputs": [
           {
             "period": "FY Current (0Y)",
@@ -388,50 +388,55 @@
   },
   "name_ko": "에이피알",
   "qualitative": {
-    "generated_by": "자동 수집 모드 (GEMINI_API_KEY 미설정 — 원문 참고 링크 제공)",
-    "one_liner": "APR (278470.KS) — Consumer Defensive / Household & Personal Products",
-    "business_overview": "APR Co., Ltd. manufactures and sells cosmetic products for men and women. The company also offers medical cosmetics and diet products. In addition, it provides electronic beauty products; and clothes through its online store. Additionally, the company operates an instant photo booth. It sells its products under the APRILSKIN, medicube, GLAM.D Bio, Forment, and NDY brand names. APR Co., Ltd. was founded in 2014 and is based in Seoul, South Korea.",
+    "one_liner": "압도적인 ROE와 글로벌 뷰티·디바이스 성장을 바탕으로 K-뷰티의 새로운 왕좌를 향해 질주하는 초우량 성장주.",
+    "business_overview": "에이피알(APR)은 메디큐브, 에이프릴스킨 등 차별화된 뷰티 브랜드와 홈 뷰티 디바이스를 제조·판매하는 글로벌 뷰티테크 기업입니다. 온라인 자사몰과 글로벌 플랫폼을 통한 직접 판매 구조를 구축해 높은 수익성을 확보하고 있습니다.",
     "recent_issues": [
       {
-        "title": "The 10 Beauty Brands That Won Black Friday on TikTok Shop",
-        "detail": "출처: WWD (2026-11-30)"
+        "title": "2026년 상반기 및 3분기 누적 실적 신기록 달성",
+        "detail": "에이피알은 2026년 상반기 매출 1조 3,609억 원을 기록한 데 이어, 3분기 누적 매출 2조 원을 돌파하며 이미 지난해 연간 실적을 훌쩍 뛰어넘었습니다. 글로벌 시장에서의 폭발적인 수요 확대로 분기 최대 실적 행진을 이어가고 있습니다."
       },
       {
-        "title": "APR Co Ltd (XKRX:278470) (Q2 2026) Earnings Call Highlights: Record Revenue Surges 134% as ...",
-        "detail": "출처: GuruFocus.com (2026-08-05)"
-      },
-      {
-        "title": "APR Co Ltd (XKRX:278470) Q1 2026 Earnings Call Highlights: Record Revenue and Strategic ...",
-        "detail": "출처: GuruFocus.com (2026-05-08)"
+        "title": "글로벌 무대(TikTok Shop 및 월마트)에서의 브랜드 파워 입증",
+        "detail": "미국 블랙프라이데이 기간 틱톡 숍에서 메디큐브 등 주요 브랜드가 최고 인기 브랜드로 선정되며 북미 시장 침투력을 높이고 있습니다. 또한, 전미 3,200여 개 월마트 매장 입점을 추진하며 온·오프라인을 아우르는 유통망 확장을 가속화하고 있습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "SEC 정기공시(10-K / S-1) 리스크 팩터 확인 필요",
-        "detail": "GEMINI_API_KEY를 GitHub Secrets에 등록하면 최신 공시와 증권사 리포트를 바탕으로 한국어 리스크 분석이 자동 생성됩니다."
+        "title": "단기 순이익 컨센서스 하회 및 실적 변동성",
+        "detail": "견조한 매출 성장세에도 불구하고 일부 분기에는 순이익이 시장 예상치를 소폭 하회하는 등 비용 집행에 따른 단기 이익 변동성이 나타났습니다. 차기 EPS 편차가 다소 존재하므로 마케팅 비용 효율화 여부를 지속 모니터링해야 합니다."
+      },
+      {
+        "title": "글로벌 경쟁 심화 및 뷰티 트렌드 변화",
+        "detail": "K-뷰티의 글로벌 흥행 속에서 유사 홈 뷰티 디바이스 및 화장품 경쟁 브랜드가 급증하고 있습니다. 급변하는 글로벌 소비자 트렌드에 대응하지 못할 경우 성장 모멘텀이 둔화될 우려가 있습니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "향후 실적 컨센서스 및 IR 자료 참고",
-        "detail": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 47.6%는 유의)"
+        "title": "메디큐브 뷰티 디바이스의 글로벌 대중화",
+        "detail": "독자적인 기술력을 갖춘 홈 뷰티 디바이스가 국내를 넘어 북미와 아시아 등 글로벌 시장에서 프리미엄 스킨케어 도구로 자리 잡고 있습니다. 고마진 디바이스 판매 확대는 전체 수익성 개선을 강력하게 견인합니다."
+      },
+      {
+        "title": "북미 대형 유통망(월마트 등) 본격 입점 효과",
+        "detail": "온라인 중심의 매출 구조에서 벗어나 미국 전역의 오프라인 거점(월마트 등)으로 판매 채널이 대거 확장되고 있습니다. 오프라인 매장 침투율 상승은 브랜드 인지도 제고와 함께 중장기 매출의 가파른 도약을 이끌어낼 것입니다."
       }
     ],
     "multiple_expansion": {
-      "verdict": "중립 (실적 검증 필요)",
-      "score": "보통",
-      "summary": "GEMINI_API_KEY를 설정하면 최신 시장 기대감과 멀티플 확장(리레이팅) 매력도 분석이 자동 생성됩니다.",
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 Forward PER 14.11배 및 PEG 0.36 수준으로, 연 50%를 상회하는 폭발적인 매출 성장성과 90%를 넘는 ROE를 감안할 때 프리미엄 멀티플 부여가 충분히 정당화됩니다. 글로벌 확장 속도가 시장 기대치를 압도하고 있어 밸류에이션 매력이 높습니다.",
       "catalysts": [
-        "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
-        "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 47.6%는 유의)"
+        "연평균 50%를 넘는 독보적인 매출 성장률(CAGR 55.81%)",
+        "ROE 92.38%, ROIC 86.77%에 달하는 강력한 수익성 및 자본 효율성",
+        "틱톡 숍 및 월마트 입점을 통한 북미 대형 유통 채널 다변화"
       ],
-      "watch_out": "컨센서스 하회 실적 또는 가이던스 하향 시 멀티플 축소 가능성"
+      "watch_out": "글로벌 마케팅 비용 급증으로 인한 이익률 둔화 또는 북미 시장에서의 성장세가 예상치를 밑돌 경우 밸류에이션 디레이팅이 발생할 수 있습니다."
     },
     "investment_thesis": {
-      "short_term": "최근 기준 매수/강력 매수 비중이 100.0%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
-      "long_term": "현재 ROIC 86.77% (기간 평균 66.74%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
-      "strategy": "정량 9단계 점수와 그레이엄 적정주가, 아래 참고 리포트 링크를 함께 점검해 분할 접근 여부를 판단하세요."
+      "short_term": "분기 매출 2조 돌파 및 글로벌 블랙프라이데이 흥행 모멘텀을 바탕으로 견조한 주가 흐름이 예상됩니다.",
+      "long_term": "북미 오프라인 대형 유통망 진입과 뷰티 디바이스 생태계 확장을 통해 K-뷰티 대장주로서의 구조적 리레이팅이 기대됩니다.",
+      "strategy": "분기별 해외 매출 성장세와 뷰티 디바이스 판매 추이를 모니터링하며 비중을 확대하는 전략이 유효합니다."
     },
+    "generated_by": "Gemini API (gemini-flash-lite-latest)",
     "sec_filings": [],
     "news_en": [
       {
@@ -471,10 +476,10 @@
         "date": "Thu, 07 May 2026"
       },
       {
-        "title": "APR Co., Ltd. (278470.KS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "publisher": "Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSE1sRldkR3BDX3FyQk5FOVlLazRxOVFVRUFuX2JiN3ZSRUU2ck5mTm9wdUhYX0thOG9QWFEyZzF4WVRmd1NQUy1LUDBXQ2szRl9Zd3IwVnU?oc=5",
-        "date": "Tue, 12 Mar 2024"
+        "title": "APR Co., Ltd. (278470.KS) stock price, news, quote and history - Yahoo Finance UK",
+        "publisher": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iaWRva1d6YnpGalJqdHI2cmYwbW1mSHdoRGdCRkF1azZiLTBUOTd3SkdFOG4tS25laEV2SktiS0RxYU5YOWRlQkFaRS1pTnc4bGNQdW9pRUk?oc=5",
+        "date": "Wed, 03 Jul 2024"
       },
       {
         "title": "278470 Stock Price and Chart — KRX:278470 - TradingView",
@@ -483,16 +488,59 @@
         "date": "Sun, 25 Feb 2024"
       }
     ],
-    "news_ko": []
+    "news_ko": [
+      {
+        "title": "APR Co.,Ltd. (278470/KRW) 실적 발표일, 실적 보고서 및 전망 - Traders Union",
+        "publisher": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LMGQ4cTBmcnl5TmMxTVNvX2VTSHZLS3hzSUtRTl9ZZXo1a2dTckJGSmdzN2ktNmo5eE1HTVU2angzWnBjNUFDV21XMld0QnVhODMtUFZmSFBXajFuVFdlaWZ2dnBOUQ?oc=5",
+        "date": "Sat, 05 Dec 2026"
+      },
+      {
+        "title": "실적발표: APR, 2026년 3분기 매출 신기록에도 순이익 예상치 하회 - Investing.com 한국어",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMnp3cU5TZTBMdDFCRjg1TEM0SkpvRlpzS3FVX29jLXdWRE4xTnZqdHFlRlRiMG9CMXBjLWJuSmIyU3VJbWZyejZUMHp6NDF0SkE1ZnZWdXFLTENVSXJZc21jSXpPVVVNTXJfdC1jMA?oc=5",
+        "date": "Sun, 01 Nov 2026"
+      },
+      {
+        "title": "[에이피알] 에이피알, 2026년 상반기 매출 1조 3,609억 원 기록… 글로벌 성장세 이어가며 분기 최대 실적 달성 - 에이피알 공식 블로그",
+        "publisher": "에이피알 공식 블로그",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lSzhCVmRLbUlibGhEc1ZyWTZ2enl6QnpmbWJRTE44ZGJDZmJUSUtEMUFhLS1JYU5OVUlZMkhndy1US1hCd2E2Y0F4WWY?oc=5",
+        "date": "Wed, 05 Aug 2026"
+      },
+      {
+        "title": "에이피알, 3분기 누적 매출 2조 돌파…지난해 연간 실적 추월 - 블로그",
+        "publisher": "블로그",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2WFFBN3lReEFVWjZjVi1COXlWclllajk4aDdVNndhR1k4ajMtcC1UeThQRDZKQkViWkliNHBETENISERUWkFuS0pCd21Nd19BWEJIUjVMNl9ZZw?oc=5",
+        "date": "Mon, 02 Nov 2026"
+      },
+      {
+        "title": "'아모레 비켜라'… 새 강자 APR, K-뷰티 '왕좌' 탈환 눈앞 - 논객닷컴",
+        "publisher": "논객닷컴",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SOWkzNXFSNTR2b0pQaGxEMlVES2FSdUdRcjkwbUZzMUhYbzZyYUNfU2h5ZS1CRFhwVy1QYVNBdXYtbXhJRG5TQjh5SFEtTUNHOHVGcHlHSE93WjVOZUZfMWtiMy1qTlHSAWtBVV95cUxPME9reE9WVE85a2VTZ1ZRX1h1VDlTR3ZoUkk2SF9nNndmQ1VOR25qMVBaeVZaQ2J2YklmOEt1Skl0TXJwMWFyZmtuSXBUMFYtOGo5RkJxVi1GZHJIN0JOLTdCNmtnUHVsOGE5MA?oc=5",
+        "date": "Mon, 02 Nov 2026"
+      },
+      {
+        "title": "[컨콜-APR] 신재하 부사장 \"26년 매출 2.1조 전망\" - fetv.co.kr",
+        "publisher": "fetv.co.kr",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UZTI1cmJfbFg4Nng2Vl9YbHlrd3JiVVlieUpIdU5NMXlDa3FOMjRnS195SDdhSklEYzhiMDdmN2ZNY1RMcV9jNjRTSlozS05DRm12S18xRmpBREwwLXFrZHFqLVo0RkRJ?oc=5",
+        "date": "Wed, 04 Feb 2026"
+      }
+    ]
   },
   "notion_published": false,
   "notion_url": null,
   "review": {
     "status": "pass",
-    "reviewed_at": "2026-12-07 08:01 UTC",
-    "reviewer": "Rule Engine (Gemini API 일시 오류 — 규칙 기반 검사로 대체)",
-    "summary": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-    "source_verification": "StockAnalysis·Yahoo Finance 원천 URL 및 스코어카드 정합성 확인 완료 (GEMINI_API_KEY 등록 시 LLM 출처·문맥 교차 검토 활성화)",
-    "issues": []
+    "reviewed_at": "2026-12-08 15:44 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "제출된 에이피알(APR) 리포트는 정량적 지표와 정성적 분석 내용이 일치하며, 2026년 실적 및 뉴스 출처를 충실히 반영하고 있어 중대한 오류 없이 배포 가능합니다.",
+    "source_verification": "매출 성장률, ROE, ROIC 및 2026년 3분기 누적 실적 등 주요 수치가 공식 블로그 및 뉴스 출처의 내용과 정확히 부합합니다.",
+    "issues": [
+      {
+        "severity": "low",
+        "section": "step3_analyst_estimates",
+        "detail": "차기 EPS 상하단 편차(47.6%)에 대한 유의 사항이 언급되어 있으나, 실적 변동성에 대비한 모니터링 포인트를 투자 전략에 지속 반영할 필요가 있습니다."
+      }
+    ]
   }
 }
