@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-08 15:52 KST",
+  "updated_at": "2026-12-10 23:25 KST",
   "reports": [
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "name_ko": "램리서치",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "currency": "USD",
+      "current_price": 191.72,
+      "market_cap_usd_b": 239.49,
+      "generated_at": "2026-12-10 23:25 KST",
+      "scorecard": {
+        "pass": 8,
+        "warn": 1,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 27.58,
+      "forward_pe": 15.35,
+      "peg": 0.44,
+      "roe_pct": 70.12,
+      "roic_pct": 92.32,
+      "target_price": 355.4,
+      "target_upside_pct": 85.37,
+      "graham_price": 406.66,
+      "one_liner": "AI 메모리 및 초고단 3D NAND 공정의 핵심인 식각·증착 장비 시장을 지배하는 초우량 장비주",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "GEV",
       "name": "GEV",

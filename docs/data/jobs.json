@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08 15:55 KST",
+  "updated_at": "2026-12-10 23:27 KST",
   "jobs": [
+    {
+      "ticker": "LRCX",
+      "name": "램리서치",
+      "status": "success",
+      "reason": "전반적인 재무 데이터와 정성 분석 간 모순이 없으며, 제시된 밸류에이션 및 수익성 지표가 출처와 정확히 일치하여 배포하기에 적합합니다.",
+      "updated_at": "2026-12-10 23:27 KST"
+    },
     {
       "ticker": "GEV",
       "name": "GEV",
@@ -97,13 +104,6 @@
       "name": "Waste Management, Inc.",
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-08 01:23 KST"
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies ",
-      "status": "success",
-      "reason": "PER 566배 이상의 극단적 고밸류에이션과 그레이엄 적정가($13.46) 대비 현격한 괴리가 존재하며, 180일 보호예수(락업) 해제 및 테슬라 합병 무산 등 단기 오버행 및 변동성 리스크가 뚜렷합니다.",
       "updated_at": "2026-12-08 01:23 KST"
     }
   ]

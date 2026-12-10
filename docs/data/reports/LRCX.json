@@ -1,0 +1,654 @@
+{
+  "ticker": "LRCX",
+  "generated_at": "2026-12-10 23:25 KST",
+  "profile": {
+    "short_name": "Lam Research Corporation",
+    "long_name": "Lam Research Corporation",
+    "exchange": "NMS",
+    "sector": "Technology",
+    "industry": "Semiconductor Equipment & Materials",
+    "website": "https://www.lamresearch.com",
+    "currency": "USD",
+    "current_price": 191.72,
+    "market_cap_usd_b": 239.49,
+    "week52_high": 438.5,
+    "week52_low": 153.6,
+    "beta": 2.07,
+    "summary_en": "Lam Research Corporation designs, manufactures, markets, refurbishes, and services semiconductor processing equipment used in the fabrication of integrated circuits in the United States, China, Korea, Taiwan, Japan, Southeast Asia, and Europe. The company offers ALTUS systems to deposit conformal or selective films for tungsten or molybdenum metallization applications; SABRE electrochemical deposition products for copper interconnect transition, which support copper damascene manufacturing; Striker single-wafer atomic layer deposition products for dielectric film solutions; and VECTOR plasma-enhanced chemical vapor deposition (CVD) products. It also provides Akara, a conductor etch system designed to enhance etch precision, selectivity, and defect control; Argos, Prevos, and Selis, which are selective etch systems used in the fabrication of advanced logic and memory devices that require precise control at nanoscale dimensions; Flex for dielectric etch applications; Vantex, a dielectric etch system that provides RF technology and repeatable wafer-to-wafer performance enabled by Equipment Intelligence solutions; Kiyo for conductor etch applications; Syndion for deep silicon etch; and Versys metal products for metal etch processes. In addition, the company offers Coronus bevel clean products to enhance die yield and Da Vinci, DV-Prime, EOS, and SP series products to address various wafer cleaning applications. Further, it provides Reliant deposition, etch, and clean products; Sense.i platform products; and customer service, spares, and upgrades. Lam Research Corporation was incorporated in 1980 and is headquartered in Fremont, California."
+  },
+  "scorecard": {
+    "pass": 8,
+    "warn": 1,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 7.76%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 7.76,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 17227.0,
+          "revenue_growth_pct": 17.78,
+          "net_income_usd_m": 4605.0,
+          "eps": 3.27
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 17429.0,
+          "revenue_growth_pct": 1.17,
+          "net_income_usd_m": 4511.0,
+          "eps": 3.32
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 14905.0,
+          "revenue_growth_pct": -14.48,
+          "net_income_usd_m": 3828.0,
+          "eps": 2.9
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 18436.0,
+          "revenue_growth_pct": 23.68,
+          "net_income_usd_m": 5358.0,
+          "eps": 4.15
+        },
+        {
+          "period": "FY 2026",
+          "revenue_usd_m": 23233.0,
+          "revenue_growth_pct": 26.02,
+          "net_income_usd_m": 7265.0,
+          "eps": 5.76
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 26128.0,
+          "revenue_growth_pct": 33.36,
+          "net_income_usd_m": 8450.0,
+          "eps": 6.71
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 88.2%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 88.2,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 25,
+          "buy": 4,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 35
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 25,
+          "buy": 4,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 35
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 25,
+          "buy": 4,
+          "hold": 6,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 35
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 25,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 34
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 25,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 34
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 25,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 34
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Citi",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$435 → $335",
+          "upside": "+74.73%",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "firm": "Needham",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$290 → $230",
+          "upside": "+19.97%",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "firm": "New Street",
+          "rating": "Buy",
+          "action": "Upgrades",
+          "price_target": "$270",
+          "upside": "+40.83%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$339 → $248",
+          "upside": "+29.36%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Bernstein",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$350",
+          "upside": "+82.56%",
+          "date": "Nov 30, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 45.0%는 유의)",
+      "eps_spread_pct": 45.0,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 34545.0,
+          "avg_usd_m": 35390.89,
+          "high_usd_m": 36691.0,
+          "growth_pct": 52.33,
+          "num_analysts": 31
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 34900.0,
+          "avg_usd_m": 42502.95,
+          "high_usd_m": 47400.0,
+          "growth_pct": 20.1,
+          "num_analysts": 28
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 9.2,
+          "avg": 9.66,
+          "high": 10.3,
+          "growth_pct": 65.91,
+          "num_analysts": 31
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 9.62,
+          "avg": 12.22,
+          "high": 15.12,
+          "growth_pct": 26.58,
+          "num_analysts": 28
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 27.58배(Forward 15.35배)로 과거 평균(31.3배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 27.58,
+      "forward_pe": 15.35,
+      "historical_avg_pe": 31.3,
+      "history": [
+        {
+          "period": "FY 2022",
+          "pe": 13.56,
+          "forward_pe": 12.42
+        },
+        {
+          "period": "FY 2023",
+          "pe": 18.13,
+          "forward_pe": 25.81
+        },
+        {
+          "period": "FY 2024",
+          "pe": 36.37,
+          "forward_pe": 31.65
+        },
+        {
+          "period": "FY 2025",
+          "pe": 23.2,
+          "forward_pe": 23.7
+        },
+        {
+          "period": "FY 2026",
+          "pe": 65.25,
+          "forward_pe": 50.2
+        },
+        {
+          "period": "Current",
+          "pe": 28.57,
+          "forward_pe": 18.64
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.44로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.44,
+      "dividend_yield_pct": 0.69,
+      "dividend_ttm_raw": "1.18 (0.64%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "peg": 1.19,
+          "dividend_yield": 1.32
+        },
+        {
+          "period": "FY 2023",
+          "peg": 12.29,
+          "dividend_yield": 1.13
+        },
+        {
+          "period": "FY 2024",
+          "peg": 2.35,
+          "dividend_yield": 0.75
+        },
+        {
+          "period": "FY 2025",
+          "peg": 1.59,
+          "dividend_yield": 0.94
+        },
+        {
+          "period": "FY 2026",
+          "peg": 2.27,
+          "dividend_yield": 0.27
+        },
+        {
+          "period": "Current",
+          "peg": 0.62,
+          "dividend_yield": 0.69
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $355.40 (현재가 대비 +85.4%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 230.0,
+        "average": 355.4,
+        "median": 350.0,
+        "high": 500.0,
+        "upside_pct": 85.37,
+        "num_analysts": 30
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 142.39,
+        "assumptions": {
+          "fcf_ttm_usd_b": 4.55,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -25.73
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.27,
+        "current_ratio": 2.48,
+        "fcf_margin_pct": 17.4
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($406.66) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($191.72) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 27.58,
+      "current_price": 191.72,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 44.92,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 406.66,
+        "upside_pct": 112.11,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 65.91
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 26.58
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 34.81,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 406.66,
+        "upside_pct": 112.11,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 70.12% (기간 평균 62.71%), 부채비율 0.27로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 70.12,
+      "avg_roe_pct": 62.71,
+      "std_roe_pct": 9.28,
+      "debt_to_equity": 0.27,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2022",
+          "roe": 74.85,
+          "debt_to_equity": 0.83
+        },
+        {
+          "period": "FY 2023",
+          "roe": 62.27,
+          "debt_to_equity": 0.64
+        },
+        {
+          "period": "FY 2024",
+          "roe": 45.71,
+          "debt_to_equity": 0.62
+        },
+        {
+          "period": "FY 2025",
+          "roe": 58.24,
+          "debt_to_equity": 0.48
+        },
+        {
+          "period": "FY 2026",
+          "roe": 65.07,
+          "debt_to_equity": 0.33
+        },
+        {
+          "period": "Current",
+          "roe": 70.12,
+          "debt_to_equity": 0.27
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 92.32% (기간 평균 68.39%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 92.32,
+      "avg_roic_pct": 68.39,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": 71.72
+        },
+        {
+          "period": "FY 2023",
+          "roic": 58.56
+        },
+        {
+          "period": "FY 2024",
+          "roic": 47.22
+        },
+        {
+          "period": "FY 2025",
+          "roic": 65.56
+        },
+        {
+          "period": "FY 2026",
+          "roic": 74.95
+        },
+        {
+          "period": "Current",
+          "roic": 92.32
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/lrcx/",
+      "financials": "https://stockanalysis.com/stocks/lrcx/financials/",
+      "ratios": "https://stockanalysis.com/stocks/lrcx/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/lrcx/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=LRCX",
+    "yahoo_finance": "https://finance.yahoo.com/quote/LRCX/"
+  },
+  "name_ko": "램리서치",
+  "qualitative": {
+    "one_liner": "AI 메모리 및 초고단 3D NAND 공정의 핵심인 식각·증착 장비 시장을 지배하는 초우량 장비주",
+    "business_overview": "램리서치(Lam Research)는 글로벌 반도체 제조 공정에 필수적인 식각(Etch) 및 증착(Deposition) 장비를 개발·제조하는 세계적인 반도체 장비 기업입니다. 삼성전자, SK하이닉스, TSMC 등 글로벌 주요 팹에 핵심 생산 장비를 공급하며, 장비 판매뿐만 아니라 유지보수 및 부품 교체(CSBG)를 통해 지속적이고 높은 마진의 수익 체계를 갖추고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "AI 메모리(HBM/3D NAND) 수요 증대에 따른 수혜 집중",
+        "detail": "AI 서버 확대로 고대역폭 메모리(HBM) 및 고단화 메모리 반도체 제조 난이도가 상승하면서 램리서치의 고정밀 식각 장비 수요가 크게 확대되고 있습니다. 주가 변동성에도 불구하고 AI 메모리 사이클의 핵심 장비 공급사로서 양호한 실적 성장을 증명하고 있습니다."
+      },
+      {
+        "title": "목표주가 현실화 조정 속 88% 이상의 매수 의견 유지",
+        "detail": "최근 씨티, 모건스탠리 등 주요 증권사들이 목표주가를 다소 하향 조정했으나 이는 단기 센티멘털을 반영한 수치 조정일 뿐, 압도적인 매수(Buy) 투자의견(88.2%)을 유지하며 장기 성장성에 대한 강한 신뢰를 보여주고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "글로벌 대중국 반도체 장비 수출 규제 여파",
+        "detail": "미국의 첨단 반도체 장비 대중국 수출 제한 조치가 지속 강화됨에 따라 중국 향 매출 비중 축소 우려가 상존하며, 단기 실적 변동성을 유발할 수 있습니다."
+      },
+      {
+        "title": "메모리 반도체 업황 사이클 및 빅테크 CAPEX 변동성",
+        "detail": "글로벌 빅테크의 AI CAPEX 집행 속도가 조절되거나 메모리 반도체 업체의 설비투자가 지연될 경우 장비 수주잔고 증가세가 둔화될 리스크가 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "메모리 고단화·고밀도화에 따른 식각 공정 스텝 수 급증",
+        "detail": "3D NAND 고단화와 차세대 DRAM 공정에서는 고난도 깊은 실리콘 식각(Deep Silicon Etch) 기술이 필수적이며, 램리서치는 이 분야에서 압도적 기술 해자를 바탕으로 장비 단가 상승과 수량 증가를 동시에 누리고 있습니다."
+      },
+      {
+        "title": "고마진 고정 매출원(CSBG)의 지속적인 확대",
+        "detail": "글로벌 팹에 설치된 대규모 인스톨드 베이스(Installed Base)를 바탕으로 한 부품, 개조, 서비스 매출(CSBG)이 경기 침체기에도 안정적인 현금흐름을 창출하며 70% 이상의 높은 ROE와 90% 이상의 ROIC를 지탱합니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 12개월 선행 PER은 15.35배 수준으로 과거 평균(31.3배) 대비 현저히 할인되어 있으며, PEG 역시 0.44로 극심한 저평가 구간입니다. ROIC 92.32%에 달하는 독점적 경제적 해자와 AI 메모리 장비 성장성을 고려할 때 밸류에이션 프리미엄 재평가가 유력합니다.",
+      "catalysts": [
+        "HBM 및 차세대 3D NAND 공정 내 식각 장비 독점력 심화",
+        "Forward PER 15배 수준의 강력한 밸류에이션 안전마진 및 PEG 0.44",
+        "ROIC 90% 상회 등 독보적인 수익성 기반의 자본 효율성"
+      ],
+      "watch_out": "글로벌 빅테크의 AI 설비투자 축소 발표 또는 미·중 반도체 갈등 격화로 인한 대중국 장비 매출 차질"
+    },
+    "investment_thesis": {
+      "short_term": "애널리스트들의 목표주가 하향 조정과 단기 수급 변동성으로 주가가 눌려 있으나, 실적 성장성과 Forward PER 15배 수준의 밸류에이션 매력이 매수 기회를 제공합니다.",
+      "long_term": "AI 반도체 생태계 확장에 따라 식각 장비의 구조적 수요 증가가 담보되어 있어, 독보적 기술 해자를 바탕으로 중장기 주가 우상향 가능성이 매우 높습니다.",
+      "strategy": "현재 주가는 그레이엄 공식 적정가($406.66) 대비 크게 저평가된 상태이므로, 분할 매수 관점에서 접근하며 주요 메모리 팹의 CAPEX 집행 추이를 모니터링하는 전략을 추천합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-05",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-10-22",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-21",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-08-27",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000043/lrcx-20260824.htm"
+      },
+      {
+        "form": "10-K",
+        "date": "2026-08-07",
+        "description": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-07-29",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000033/lrcx-20260729.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "What Are Lam Research Stock Bears Missing?",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/lrcx/articles/633544/what-are-lam-research-stock-bears-missing/2026-12-10",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+        "publisher": "Barrons.com",
+        "url": "https://www.barrons.com/articles/spacex-stock-tsmc-tesla-terafab-asml-820af31e?siteid=yhoof2&yptr=yahoo",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "What Is Next For Lam Research Stock?",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/lrcx/articles/632379/what-is-next-for-lam-research-stock/2026-12-10",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Needham Cut Its Lam Research Target to $230 From $290. It Still Sees 20% Upside",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/needham-cut-its-lam-research-target-to-230-from-290-it-still-sees-20-upside?ref=yahoofinance&tlnk=yf-261210-23896542",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "5 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/technology/articles/5-semiconductor-stocks-benefiting-supply-231438326.html",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Lam Research (LRCX) Could Be 55% Undervalued Following Its AI Memory Narrative",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-could-55-220917577.html",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Lam Research Corporation (LRCX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "publisher": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fYnRPaFY2SlJHZUQ0dTJIZUY3LWNzTF9FNmxmYUZiZnpXM2dpVFFRRjYyTW5SV3B4djYwS21fbVphSDU4MUQ2blBUbmo2V09ISHc?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      },
+      {
+        "title": "Lam Research Short Interest Climbs After Q1 Earnings - Benzinga",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2U2V2lYeDk4TGlQU2pIMW9CMGRuVk02QWZPb2xmczk2ekNPNXdBcjhQUURLbDZEM3F1REdzRkgwd2stTTZxRzJIWmdRMmtxd2JaWU11RGlPX0U1QnZWSlBpS1V3S3Ytc0QzRndOdEw5Q3lZMW90QnhQU0F4dkk3d3R2QzhIVTVVWTZOYm9hM21mdGZPVGhEV3dRVV80djU3dTZZMk1kN2pPUFZlcGNJcmgzb1FRdHhUaHc?oc=5",
+        "date": "Thu, 26 Nov 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "램 리서치(Lam Research Corporation, 나스닥: LRCX)의 1분기 실적이 발표되었으며, 애널리스트들은 새로운 전망치를 내놓았다. - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWNlN2ZQeHVZbU1RY0FfWkxwTTVpTTlNMnV0NUNXMVZ6YzlMMEpBczlQLXppVG02RkY5clp2TUFHREFzNGF0UWMtbUhCRVc2SnBPaWpRd3lTQ3EwQnVpYktEZVFpd29TLW1iblh4XzdnQndLc1pNc2gweThNdHluQUhPSEd2RExuMWpaVnBTSG9KNXJNbklMaUVocGHSAaIBQVVfeXFMTzFpb01mUFBvS0N1N19oQ1dzN2JxcjdoZGJOdi1XRGhkQkgtTXAzUld1NlY2TEpqaHF1T08zVUdScmRCX0hteUV5QUNrVTd2LUpLdnpHRTMwRkJEbEZjdXFkYjBqcEpYZWdCRk1yR1hwQ0ZXZ2xWZzZqM0JFVFZGWElWcmM0V0NkZ0ZtQ3E3WVJ5a09qOHd4V0FFMm5ZUVZ3ZVN3?oc=5",
+        "date": "Sun, 25 Oct 2026"
+      },
+      {
+        "title": "#264 램 리서치(LRCX), AI 장비 사이클의 핵심 수혜주? 실적은 강하지만 밸류에이션 안전마진은 줄었다 - 네이버 프리미엄콘텐츠",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnVmOG9vM1o3enJHT2xhajhXdVRtWVdxVGZfQ2hmbHcwLUZ6X3FhdW5jNm1jOFRmR2NDRXAxckxtZTZSN1lpNloyYy1pVUlUTGdEZUtuMjZTbDVLY3FpdTZxUEtqM1pDclU4bWJyQjVmRlRmVU1VVUE4dDBsTEpaTUsxV0pyMUJSVWtkUTFLZEE?oc=5",
+        "date": "Fri, 24 Apr 2026"
+      },
+      {
+        "title": "Lam Research Corp (LRCX) 주식 시작했습니다 상승 3.20%에 10월28일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDQ2TFlCQkg1RWNsdzZVbjE3ZmtINldiWW5NTDhGR09SRnFqM24zZ0NCQmtJXzBfY3lfUVJhY0czWUtMU21yQkZlVWlRVDVtZHoyM0xwamhSUG5JQWhzVnlkNFhidWhVNHNkT21nb3FjdE9tdGhERnhiU3FDcHpqQ1VtdXpSVk1RQmlRMThyTQ?oc=5",
+        "date": "Wed, 28 Oct 2026"
+      },
+      {
+        "title": "Lam Research Corp (LRCX) 주식 움직였습니다 상승 3.00%에 6월12일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHYydUFNdlRaQnVLenowUG10YnR0YzRGaV9IYmhUZ1hIV2s2QUpMTUYzbFNZLUNEaGphcHc4bkJ0QTRFejdhSU43WWQ3Vnc3NlgtSkpBMmhSMzMwTnFFV3YzN3JOcHM3eEh5ZU82TVkyZWpyazd0Y3lHbUhfRzFPLXU2SXVwR1hSSExqaGhnMA?oc=5",
+        "date": "Fri, 12 Jun 2026"
+      },
+      {
+        "title": "Lam Research Corp (LRCX) 주식 움직였습니다 하락 9.80%에 10월22일: 변동을 뒷받침하는 사실 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWN4ZldsYW9QaVF5Ti1CZDZpU3NFVjlHOUkxRGRhc2pKWXpTektjRGlwNGJ5aU1ST2o3QWFoaC1vYllaTWdFRE1hYWxhQVdGYU9UUUVFS1lYakFIZGE1Ry1RXzNjcFNsZFpERjU2U0R1UEp3c0w0XzlPNGtVUGstTWpJcTg2cE50a1RINklpOA?oc=5",
+        "date": "Thu, 22 Oct 2026"
+      },
+      {
+        "title": "Lam Research Corp (LRCX) 주식 시작했습니다 상승 4.53%에 10월19일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVmp4dVZHa2dpVVYyMFhvTGd4b1dqWFVKeXh6bzJfLTVUdXd4eC1sYzM0RUg2R1FWN3VWMG4wZEVYTFJkUkdWd1BuWnZLeHhSZ2pRYS1lRkdQLUVyRjZ1bkJNODh0TGNmQlhqNkRjWkRNbHB5MlRzSmxTUjZtX0xCY3dvcEYxd192b2k1VVZicw?oc=5",
+        "date": "Mon, 19 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "pass",
+    "reviewed_at": "2026-12-10 23:26 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "전반적인 재무 데이터와 정성 분석 간 모순이 없으며, 제시된 밸류에이션 및 수익성 지표가 출처와 정확히 일치하여 배포하기에 적합합니다.",
+    "source_verification": "StockAnalysis, Finviz, Yahoo Finance 등의 주요 재무 지표 및 애널리스트 컨센서스가 리포트 내 정량 수치와 유기적으로 잘 연계되어 있습니다.",
+    "issues": [
+      {
+        "severity": "low",
+        "section": "step1_revenue",
+        "detail": "매출 성장세와 관련해 연도별 변동성을 유의하라는 주의사항이 포함되어 있으나, 투자 참고용으로 적절한 수준입니다."
+      }
+    ]
+  }
+}
