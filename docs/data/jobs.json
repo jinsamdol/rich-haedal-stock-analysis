@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-10 23:27 KST",
+  "updated_at": "2026-12-10 23:29 KST",
   "jobs": [
+    {
+      "ticker": "BAC",
+      "name": "Bank of America Corporation",
+      "status": "success",
+      "reason": "대부분의 정량 및 정성 분석이 수치와 부합하나, 일부 지표(예: ROE 미달, ROIC 수준)에 대한 리포트 내 평가와 스코어카드 검증 결과 간의 일관성을 주의깊게 관리할 필요가 있습니다.",
+      "updated_at": "2026-12-10 23:29 KST"
+    },
     {
       "ticker": "LRCX",
       "name": "램리서치",
@@ -95,13 +102,6 @@
     {
       "ticker": "033780.KS",
       "name": "KT&G",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
-      "updated_at": "2026-12-08 01:23 KST"
-    },
-    {
-      "ticker": "WM",
-      "name": "Waste Management, Inc.",
       "status": "success",
       "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-08 01:23 KST"

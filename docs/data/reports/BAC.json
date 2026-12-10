@@ -1,0 +1,591 @@
+{
+  "ticker": "BAC",
+  "generated_at": "2026-12-10 23:28 KST",
+  "profile": {
+    "short_name": "Bank of America Corporation",
+    "long_name": "Bank of America Corporation",
+    "exchange": "NYQ",
+    "sector": "Financial Services",
+    "industry": "Banks - Diversified",
+    "website": "https://www.bankofamerica.com",
+    "currency": "USD",
+    "current_price": 46.44,
+    "market_cap_usd_b": 320.45,
+    "week52_high": 65.23,
+    "week52_low": 45.95,
+    "beta": 1.2,
+    "summary_en": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina."
+  },
+  "scorecard": {
+    "pass": 6,
+    "warn": 2,
+    "fail": 1,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "warn",
+      "summary": "매출 성장세는 확인되나(CAGR 3.47%), 연도별 변동성 또는 짧은 상장 이력을 함께 살펴야 합니다.",
+      "cagr_pct": 3.47,
+      "history": [
+        {
+          "period": "FY 2021",
+          "revenue_usd_m": 93707.0,
+          "revenue_growth_pct": 26.28,
+          "net_income_usd_m": 30557.0,
+          "eps": 3.57
+        },
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 92407.0,
+          "revenue_growth_pct": -1.39,
+          "net_income_usd_m": 26015.0,
+          "eps": 3.19
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 98375.0,
+          "revenue_growth_pct": 6.46,
+          "net_income_usd_m": 24656.0,
+          "eps": 3.05
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 100035.0,
+          "revenue_growth_pct": 1.69,
+          "net_income_usd_m": 25344.0,
+          "eps": 3.19
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 107422.0,
+          "revenue_growth_pct": 7.38,
+          "net_income_usd_m": 29055.0,
+          "eps": 3.81
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 114875.0,
+          "revenue_growth_pct": 6.14,
+          "net_income_usd_m": 30763.0,
+          "eps": 4.2
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 80.8%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 80.8,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 15,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 24
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 15,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 24
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 15,
+          "buy": 6,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 24
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 16,
+          "buy": 6,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 25
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 16,
+          "buy": 6,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 16,
+          "buy": 5,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Deutsche Bank",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$67",
+          "upside": "+44.27%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Wells Fargo",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$64 → $58",
+          "upside": "+24.89%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Hold",
+          "action": "Downgrades",
+          "price_target": "$61 → $58",
+          "upside": "+24.89%",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "firm": "Rothschild & Co Redburn",
+          "rating": "Hold",
+          "action": "Initiates",
+          "price_target": "$54",
+          "upside": "+16.28%",
+          "date": "Nov 30, 2026"
+        },
+        {
+          "firm": "RBC Capital",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$60",
+          "upside": "+29.20%",
+          "date": "Nov 19, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다.",
+      "eps_spread_pct": 14.1,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 121672.1,
+          "avg_usd_m": 122535.34,
+          "high_usd_m": 124694.43,
+          "growth_pct": 8.35,
+          "num_analysts": 11
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 127718.0,
+          "avg_usd_m": 130136.67,
+          "high_usd_m": 133958.25,
+          "growth_pct": 6.2,
+          "num_analysts": 10
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 4.27,
+          "avg": 4.37,
+          "high": 4.72,
+          "growth_pct": 14.73,
+          "num_analysts": 19
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 4.58,
+          "avg": 5.09,
+          "high": 5.3,
+          "growth_pct": 16.46,
+          "num_analysts": 17
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 10.97배(Forward 9.01배)로 과거 평균(12.01배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 10.97,
+      "forward_pe": 9.01,
+      "historical_avg_pe": 12.01,
+      "history": [
+        {
+          "period": "FY 2021",
+          "pe": 11.92,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2022",
+          "pe": 10.21,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2023",
+          "pe": 10.81,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2024",
+          "pe": 13.31,
+          "forward_pe": null
+        },
+        {
+          "period": "FY 2025",
+          "pe": 13.82,
+          "forward_pe": null
+        },
+        {
+          "period": "Current",
+          "pe": 11.05,
+          "forward_pe": null
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.61로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.61,
+      "dividend_yield_pct": 2.76,
+      "dividend_ttm_raw": "1.20 (2.61%)",
+      "history": [
+        {
+          "period": "FY 2021",
+          "peg": null,
+          "dividend_yield": 1.73
+        },
+        {
+          "period": "FY 2022",
+          "peg": null,
+          "dividend_yield": 2.59
+        },
+        {
+          "period": "FY 2023",
+          "peg": null,
+          "dividend_yield": 2.73
+        },
+        {
+          "period": "FY 2024",
+          "peg": null,
+          "dividend_yield": 2.26
+        },
+        {
+          "period": "FY 2025",
+          "peg": null,
+          "dividend_yield": 1.94
+        },
+        {
+          "period": "Current",
+          "peg": null,
+          "dividend_yield": 2.76
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $61.59 (현재가 대비 +32.6%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 54.0,
+        "average": 61.59,
+        "median": 60.0,
+        "high": 71.0,
+        "upside_pct": 32.62,
+        "num_analysts": 23
+      },
+      "dcf": {
+        "available": false,
+        "fair_value": null,
+        "note": "잉여현금흐름(FCF)이 음수이거나 미공시되어 DCF 산출 불가",
+        "upside_pct": null
+      },
+      "financial_health": {
+        "grade": "주의",
+        "debt_to_equity": 2.39,
+        "current_ratio": 0.99,
+        "fcf_margin_pct": null
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($160.87)가 현재 주가($46.44) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 10.97,
+      "current_price": 46.44,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 15.59,
+        "growth_used_pct": 15.59,
+        "capped": false,
+        "fair_per": 39.68,
+        "fair_price": 167.98,
+        "upside_pct": 261.71,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 14.73
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 16.46
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 14.75,
+        "growth_used_pct": 14.75,
+        "capped": false,
+        "fair_per": 38.0,
+        "fair_price": 160.87,
+        "upside_pct": 246.4,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "fail",
+      "summary": "ROE(10.73%)가 버핏 기준(15% 이상)에 미달합니다.",
+      "current_roe_pct": 10.73,
+      "avg_roe_pct": 10.23,
+      "std_roe_pct": 0.87,
+      "debt_to_equity": 2.39,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2021",
+          "roe": 11.78,
+          "debt_to_equity": 2.06
+        },
+        {
+          "period": "FY 2022",
+          "roe": 10.13,
+          "debt_to_equity": 2.06
+        },
+        {
+          "period": "FY 2023",
+          "roe": 9.31,
+          "debt_to_equity": 2.34
+        },
+        {
+          "period": "FY 2024",
+          "roe": 9.21,
+          "debt_to_equity": 2.44
+        },
+        {
+          "period": "FY 2025",
+          "roe": 10.22,
+          "debt_to_equity": 2.53
+        },
+        {
+          "period": "Current",
+          "roe": 10.73,
+          "debt_to_equity": 2.56
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "warn",
+      "summary": "현재 ROIC 5.21% (기간 평균 5.21%) → [평균 또는 약간 미달 (5~10%)]",
+      "current_roic_pct": 5.21,
+      "avg_roic_pct": 5.21,
+      "grade": "평균 또는 약간 미달 (5~10%)",
+      "history": []
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/bac/",
+      "financials": "https://stockanalysis.com/stocks/bac/financials/",
+      "ratios": "https://stockanalysis.com/stocks/bac/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/bac/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=BAC",
+    "yahoo_finance": "https://finance.yahoo.com/quote/BAC/"
+  },
+  "name_ko": null,
+  "qualitative": {
+    "one_liner": "강력한 뱅킹 프랜차이즈와 높은 밸류에이션 매력을 보유한 미국 2대 대형 종합 금융그룹",
+    "business_overview": "Bank of America는 리테일 소매금융, 글로벌 자산관리(GWIM), 기업금융, 글로벌 마켓 등 4개 핵심 부문으로 구성된 글로벌 종합 금융기관입니다. 안정적인 예금 기반과 다각화된 사업 포트폴리오를 바탕으로 순이자이익과 자산관리 및 IB 수수료 등 비이자이익을 균형 있게 창출하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "목표주가 하향 조정 속 저평가 부각",
+        "detail": "최근 웰스파고, 모건스탠리 등 주요 IB들이 목표주가를 $58 수준으로 소폭 하향했으나 여전히 20% 이상의 상승 여력을 제시하고 있습니다. 시장에서는 최근 주가 하락이 과도하여 선행 PER 9배 수준의 높은 가격 매력도가 형성되었다고 평가합니다."
+      },
+      {
+        "title": "비이자 수익 부문의 체질 개선",
+        "detail": "금리 변동에 따른 순이자마진(NIM) 불확실성에 대응해 자산관리(GWIM)와 글로벌 마켓 부문의 수수료 이익을 확대하고 있습니다. 시장 변동성 확대 속에서 웰스매니지먼트 고객 자산 유입이 실적 안전판 역할을 하고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "금리 인하 기조에 따른 순이자마진(NIM) 둔화",
+        "detail": "향후 연준의 금리 인하가 본격화될 경우 예대금리차가 축소되며 핵심 수익원인 순이자이익 증가세가 정체될 가능성이 있습니다."
+      },
+      {
+        "title": "경기 불확실성에 따른 대손충당금 부담",
+        "detail": "소비자 신용 대출 및 상업용 부동산(CRE) 관련 연체율 상승 시 충당금 적립 부담이 늘어나 단기 이익 추정치가 하향될 수 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "성장성 대비 탁월한 밸류에이션(PEG 0.61)",
+        "detail": "Forward PER 9.01배 및 PEG 0.61 수준으로 대형 은행주 중 밸류에이션 매력이 매우 뛰어납니다. 실적 정상화에 따른 재평가 모멘텀이 유효합니다."
+      },
+      {
+        "title": "디지털 뱅킹 효율화 및 배당·자사주 매입 강화",
+        "detail": "모바일 플랫폼 확대를 통해 지점 운영 비용을 절감하는 동시에 지속적인 배당 증액과 자사주 매입으로 주주가치를 제고하고 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "중립 (실적 검증 필요)",
+      "score": "보통",
+      "summary": "현재 주가는 12개월 선행 PER 9배 수준으로 역사적 평균 대비 할인되어 있어 추가적인 디레이팅 위험은 낮습니다. 다만 전통 은행업 특성상 ROE(10.73%)의 획기적 개선이 전제되어야 지속적인 멀티플 확장이 가능합니다.",
+      "catalysts": [
+        "예상 EPS 성장의 안정적 달성을 통한 밸류에이션 갭 메우기",
+        "비이자 수수료(자산관리 및 IB) 비중 확대를 통한 수익 구조 다각화",
+        "자사주 매입 규모 확대를 통한 주주환원 수익률 증가"
+      ],
+      "watch_out": "급격한 금리 인하로 인한 NIM 훼손 및 연체율 증가에 따른 대손충당금 폭증"
+    },
+    "investment_thesis": {
+      "short_term": "최근 밸류에이션 하단까지 진입한 주가는 선행 PER 9배 수준으로, 단기적으로 $58~$60 부근을 목표로 한 밸류에이션 복원 반등이 기대됩니다.",
+      "long_term": "다각화된 사업 구조와 견고한 예금 기반을 갖추고 있어 장기적인 배당 성장과 함께 미국 금융 시장 성장의 수혜를 누릴 수 있습니다.",
+      "strategy": "금리 향방과 대손충당금 추이를 모니터링하면서 PER 9~10배 하단 구간에서 분할 매수로 접근하는 전략이 바람직합니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [],
+    "news_en": [
+      {
+        "title": "BofA names top European tech stock picks for 2027",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/technology/articles/bofa-names-top-european-tech-071959851.html",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Intercontinental Exchange (ICE) Stock Gets Fair Value Bump As Analyst Targets Shift",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-stock-gets-052520158.html",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "A Texas Gold Trader Paid $1.8 Million For Michael Jackson’s “Thriller” Jacket In 2011. 15 Years Later It Sold For 7x More. Here’s What Every Investor Needs To Know About Including Collectibles In Their Portfolios",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/personal-finance/2026/12/09/a-texas-gold-trader-paid-1-8-million-for-michael-jacksons-thriller-jacket-in-2011-15-years-later-it-sold-for-7x-more-heres-what-every-investor-needs-to-know-about-including-collectibles-in/",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "BofA spots trouble ahead for Vera Therapeutics",
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/investing/stocks/bofa-spots-trouble-ahead-for-vera-therapeutics",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Pay the Bills or Save for Retirement? Many U.S. Adults Say They Cut or Stopped Contributions to Cover Daily Expenses",
+        "publisher": "Benzinga",
+        "url": "https://finance.yahoo.com/economy/policy/articles/pay-bills-save-retirement-many-233006529.html",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Wells Fargo Cut Its Bank of America Target to $58. It Still Sees 24% Upside",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/wells-fargo-cut-its-bank-of-america-target-to-58-it-still-sees-24-upside?ref=yahoofinance&tlnk=yf-261210-mg2j965h",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "BAC vs. MS: Which Banking Giant Is the Smarter Pick for 2027? - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnY4OFBvTGo5MGRFN3NhS1lBQ1NjOEY0ZDBpN1M1UkJGSmMtbGxDUnp5Y0JOUHpuNGlmUTlLcHc4SXBybEpvU1h1dXU1R2syUURSU2pHblFnTEQ3b3RZWC02V3ZlQ3VKeTZLWDBzWXppUFlXNHhxNmVwVE9ZMF9lWHdnaUdWQmc5aElTWWNCay1DMG5xOWpGelFxc3BzaXUzZ1hLQ2l1X0RVLXU5bmdRSnVZckM?oc=5",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "title": "Bank of America: At 9.3 Times 2027 Earnings, The Selloff Has Gone Too Far - Seeking Alpha",
+        "publisher": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUFwS0FET1kwZ0hfSkdvQkFwNlJfTy0tdG9HYmRJQWJNbGliWUJFa09JRF9LU3pEVEdFTG1uUHRVWlIxcEVrQk1ENW8yck8yTF8zUVB3Y2pPOFBiOWl5REdyWUI0SXZxQ2ZQb2tQQUQzSzdpUHJ2eWNQNlo5TzVmWUtoS1NoMUZTbjMzb2VZbDdwYzAxYnJTNlBlWU1Ca2pGbU5kUFc0RXZiR2tKU3BPR19B?oc=5",
+        "date": "Fri, 04 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "Bank of America Corporation 12개월 목표주가 61.8달러로 하향, 상승 여력 26% - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81V0dYZnd1MVM2Vk5uYW1xZjlHa2IxMTRVZ0lMTTZuaGdVdFZsLU12eWVyVTctNGhhUzUyUS1ka1dMNWZ4c0hCQlh2NkNac29DM1UybVpJUEw5U2ZyOF8tb0NRcHladU8ycUNYag?oc=5",
+        "date": "Mon, 30 Nov 2026"
+      },
+      {
+        "title": "[PRNewswire] 뱅크오브아메리카, 2026년 3분기 실적 발표 - 연합뉴스",
+        "publisher": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tLXlpTTdtcEtvam5PS2tzWDM0X2Z0SFNDaWNDd0JXS0VMZENsQXE2LW13WTRyYnBWTTZLRGwyTDlHUzVKRExlMUpLVWRRSE96OURiODlNVC03dlE?oc=5",
+        "date": "Thu, 15 Oct 2026"
+      },
+      {
+        "title": "Bank of America Stock Is Up 23% in Three Months. Here’s Why Analysts Still See 10% More. - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWMwVXRIWGFobUtINnJkS3NxeGx2amlMSnVucnFqWTF3Qk42VHliSk5wWUlqQmEzRk5qTi1tS2tuSWtNSW5QeU4yTHd3R3ZJZS0yZGdWalNJeC1EaWdFdWdDNmZ6Z1hORTRqMmpNS1ZtajFETkNXd2VsV2J4MGpmOTg0NG1XanlJYW0zVWpJalVnZ1dKQTExT01ZTmJkVzB3TTNWb0NNd0x5MUY5YnBOYTNR?oc=5",
+        "date": "Mon, 31 Aug 2026"
+      },
+      {
+        "title": "뱅크 오브 아메리카, 2026년 1분기 재무 실적 발표 - MTN 머니투데이방송",
+        "publisher": "MTN 머니투데이방송",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMjZvcnR6ZkJjc1Znd1lkZmNVbEJsOElPTW5jeElKYWl0dV82YWFIaDJyUXFyOGp5SElVNmNWOGtBZDFfUy1KUnNDeUtJRlNRUGRMTXc0amhsaUlTUlFUX0VWdFZtc0k?oc=5",
+        "date": "Thu, 16 Apr 2026"
+      },
+      {
+        "title": "“연준, 금리 5% 이상으로 올릴 수도”...BofA의 경고 - 매일경제",
+        "publisher": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TbG1GLU1weThtMktHVWpJNjY1SElKUjg4LURKZklVS1VZQ0NiT3dZTDJuYTJxdzNnMG04R2xYRUw0UjhRU0RPMWEzYXhLaVJhU2c?oc=5",
+        "date": "Tue, 22 Sep 2026"
+      },
+      {
+        "title": "[PRNewswire] 뱅크 오브 아메리카, 2026년 2분기 재무 실적 발표 - 연합뉴스",
+        "publisher": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TFVWTDh4N3BCU0hXMzRfNWhmVHpGS1ZTcVp2R0wtaFRXTmZPRk1sSWhtSzhzOE9qVDFlaG5nOUFMMWw2T0ZxVU1sMjItTGJVYm1tUFhHblRlRmM?oc=5",
+        "date": "Wed, 15 Jul 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "warn",
+    "reviewed_at": "2026-12-10 23:29 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "대부분의 정량 및 정성 분석이 수치와 부합하나, 일부 지표(예: ROE 미달, ROIC 수준)에 대한 리포트 내 평가와 스코어카드 검증 결과 간의 일관성을 주의깊게 관리할 필요가 있습니다.",
+    "source_verification": "수집된 뉴스 및 애널리스트 목표주가 데이터($61.59, 20% 이상 상승 여력 등)가 리포트 내용과 대조적 일치를 보이며 환각 현상은 발견되지 않았습니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "step8_roe",
+        "detail": "ROE가 10.73%로 버핏 기준(15%)에 미달한다고 명시되어 있으나, 은행업 특성상 자본건전성과 레버리지를 감안한 추가적인 맥락 보완이 투자자 참고용으로 필요합니다."
+      },
+      {
+        "severity": "low",
+        "section": "step9_roic",
+        "detail": "ROIC(5.21%) 지표에 대해 괄호 안의 표현이 기계적으로 출력된 부분이 있어 자연스러운 문장 다듬기가 권장됩니다."
+      }
+    ]
+  }
+}

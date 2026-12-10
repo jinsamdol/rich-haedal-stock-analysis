@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-10 23:25 KST",
+  "updated_at": "2026-12-10 23:28 KST",
   "reports": [
+    {
+      "ticker": "BAC",
+      "name": "Bank of America Corporation",
+      "name_ko": null,
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "currency": "USD",
+      "current_price": 46.44,
+      "market_cap_usd_b": 320.45,
+      "generated_at": "2026-12-10 23:28 KST",
+      "scorecard": {
+        "pass": 6,
+        "warn": 2,
+        "fail": 1,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 10.97,
+      "forward_pe": 9.01,
+      "peg": 0.61,
+      "roe_pct": 10.73,
+      "roic_pct": 5.21,
+      "target_price": 61.59,
+      "target_upside_pct": 32.62,
+      "graham_price": 160.87,
+      "one_liner": "강력한 뱅킹 프랜차이즈와 높은 밸류에이션 매력을 보유한 미국 2대 대형 종합 금융그룹",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "LRCX",
       "name": "Lam Research Corporation",
