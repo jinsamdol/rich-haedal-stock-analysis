@@ -1,0 +1,648 @@
+{
+  "ticker": "WDC",
+  "generated_at": "2026-12-11 00:55 KST",
+  "profile": {
+    "short_name": "Western Digital Corporation",
+    "long_name": "Western Digital Corporation",
+    "exchange": "NMS",
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "website": "https://www.westerndigital.com",
+    "currency": "USD",
+    "current_price": 311.48,
+    "market_cap_usd_b": 116.59,
+    "week52_high": 799.87,
+    "week52_low": 165.47,
+    "beta": 2.32,
+    "summary_en": "Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California."
+  },
+  "scorecard": {
+    "pass": 8,
+    "warn": 0,
+    "fail": 1,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "fail",
+      "summary": "최근 매출 성장 흐름이 감소 또는 불안정하거나 (CAGR -8.94%) 충분한 연간 실적 데이터가 확보되지 않았습니다.",
+      "cagr_pct": -8.94,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 18793.0,
+          "revenue_growth_pct": 11.06,
+          "net_income_usd_m": 1546.0,
+          "eps": 4.89
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 6255.0,
+          "revenue_growth_pct": -66.72,
+          "net_income_usd_m": -1708.0,
+          "eps": -5.37
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 6317.0,
+          "revenue_growth_pct": 0.99,
+          "net_income_usd_m": -852.0,
+          "eps": -2.61
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 9520.0,
+          "revenue_growth_pct": 50.7,
+          "net_income_usd_m": 1844.0,
+          "eps": 5.14
+        },
+        {
+          "period": "FY 2026",
+          "revenue_usd_m": 12919.0,
+          "revenue_growth_pct": 35.7,
+          "net_income_usd_m": 9286.0,
+          "eps": 24.28
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 14482.0,
+          "revenue_growth_pct": 43.02,
+          "net_income_usd_m": 9913.0,
+          "eps": 25.77
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 84.6%로 압도적이며, 매도 의견 비중(0.0%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 84.6,
+      "latest_sell_share_pct": 0.0,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 18,
+          "buy": 4,
+          "hold": 3,
+          "sell": 1,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 17,
+          "buy": 4,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 17,
+          "buy": 4,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 17,
+          "buy": 4,
+          "hold": 5,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 17,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 17,
+          "buy": 5,
+          "hold": 4,
+          "sell": 0,
+          "strong_sell": 0,
+          "total": 26
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "Morgan Stanley",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$668 → $620",
+          "upside": "+98.28%",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "firm": "Goldman Sachs",
+          "rating": "Hold",
+          "action": "Reiterates",
+          "price_target": "$540 → $400",
+          "upside": "+27.92%",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "firm": "Evercore ISI",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$575 → $400",
+          "upside": "+27.92%",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "firm": "Citi",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$660",
+          "upside": "+111.07%",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "firm": "UBS",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "$435 → $300",
+          "upside": "-4.06%",
+          "date": "Nov 24, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 59.3%는 유의)",
+      "eps_spread_pct": 59.3,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 20537.39,
+          "avg_usd_m": 21287.01,
+          "high_usd_m": 22280.0,
+          "growth_pct": 64.77,
+          "num_analysts": 22
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 24936.79,
+          "avg_usd_m": 29593.21,
+          "high_usd_m": 35430.0,
+          "growth_pct": 39.02,
+          "num_analysts": 23
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 19.14,
+          "avg": 24.68,
+          "high": 27.3,
+          "growth_pct": 141.52,
+          "num_analysts": 23
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 27.3,
+          "avg": 39.7,
+          "high": 50.83,
+          "growth_pct": 60.82,
+          "num_analysts": 23
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 12.1배(Forward 7.68배)로 과거 평균(13.59배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 12.1,
+      "forward_pe": 7.68,
+      "historical_avg_pe": 13.59,
+      "history": [
+        {
+          "period": "FY 2022",
+          "pe": 8.8,
+          "forward_pe": 5.07
+        },
+        {
+          "period": "FY 2023",
+          "pe": null,
+          "forward_pe": 255.67
+        },
+        {
+          "period": "FY 2024",
+          "pe": null,
+          "forward_pe": 10.52
+        },
+        {
+          "period": "FY 2025",
+          "pe": 11.97,
+          "forward_pe": 11.37
+        },
+        {
+          "period": "FY 2026",
+          "pe": 20.01,
+          "forward_pe": 34.08
+        },
+        {
+          "period": "Current",
+          "pe": 12.13,
+          "forward_pe": 10.83
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.1로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.1,
+      "dividend_yield_pct": 0.22,
+      "dividend_ttm_raw": "0.60 (0.19%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "peg": 0.35,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2023",
+          "peg": 170.45,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2024",
+          "peg": 170.45,
+          "dividend_yield": null
+        },
+        {
+          "period": "FY 2025",
+          "peg": 170.45,
+          "dividend_yield": 0.16
+        },
+        {
+          "period": "FY 2026",
+          "peg": 0.46,
+          "dividend_yield": 0.1
+        },
+        {
+          "period": "Current",
+          "peg": 0.14,
+          "dividend_yield": 0.22
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $569.50 (현재가 대비 +82.8%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 300.0,
+        "average": 569.5,
+        "median": 607.5,
+        "high": 900.0,
+        "upside_pct": 82.84,
+        "num_analysts": 24
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 280.23,
+        "assumptions": {
+          "fcf_ttm_usd_b": 2.73,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": -10.03
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.1,
+        "current_ratio": 1.43,
+        "fcf_margin_pct": 18.8
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($1,505.92) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($311.48) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 12.1,
+      "current_price": 311.48,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 97.08,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 1505.92,
+        "upside_pct": 383.47,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 141.52
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 60.82
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 73.64,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 1505.92,
+        "upside_pct": 383.47,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 130.38% (기간 평균 46.59%), 부채비율 0.1로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 130.38,
+      "avg_roe_pct": 46.59,
+      "std_roe_pct": 59.96,
+      "debt_to_equity": 0.1,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2022",
+          "roe": 13.48,
+          "debt_to_equity": 0.57
+        },
+        {
+          "period": "FY 2023",
+          "roe": -7.5,
+          "debt_to_equity": 0.62
+        },
+        {
+          "period": "FY 2024",
+          "roe": -6.69,
+          "debt_to_equity": 0.69
+        },
+        {
+          "period": "FY 2025",
+          "roe": 19.81,
+          "debt_to_equity": 0.88
+        },
+        {
+          "period": "FY 2026",
+          "roe": 130.85,
+          "debt_to_equity": 0.13
+        },
+        {
+          "period": "Current",
+          "roe": 129.6,
+          "debt_to_equity": 0.1
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 66.3% (기간 평균 24.5%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 66.3,
+      "avg_roic_pct": 24.5,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": 11.46
+        },
+        {
+          "period": "FY 2023",
+          "roic": -2.22
+        },
+        {
+          "period": "FY 2024",
+          "roic": 0.66
+        },
+        {
+          "period": "FY 2025",
+          "roic": 17.09
+        },
+        {
+          "period": "FY 2026",
+          "roic": 53.69
+        },
+        {
+          "period": "Current",
+          "roic": 66.3
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/wdc/",
+      "financials": "https://stockanalysis.com/stocks/wdc/financials/",
+      "ratios": "https://stockanalysis.com/stocks/wdc/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/wdc/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=WDC",
+    "yahoo_finance": "https://finance.yahoo.com/quote/WDC/"
+  },
+  "name_ko": null,
+  "qualitative": {
+    "one_liner": "AI 데이터센터 수요 폭발 속 저평가된 밸류에이션과 압도적 ROIC를 보유한 글로벌 데이터 저장장치 리더",
+    "business_overview": "웨스턴 디지털은 하드디스크 드라이브(HDD) 및 데이터센터용 대용량 스토리지 솔루션을 개발·제조하는 글로벌 IT 하드웨어 기업입니다. 클라우드 서비스 제공업체(CSP) 및 기업용 데이터센터를 중심으로 고용량 eHDD 및 엔터프라이즈 스토리지 분야에서 강력한 시장 지배력을 확보하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "메모리/스토리지 업황 우려와 저평가 밸류에이션의 공존",
+        "detail": "메모리 및 스토리지 업황의 사이클적 하강 가능성에 대한 시장 우려로 주가 변동성이 확대되었으나, 시장에서는 64% 수준의 매출 성장세 대비 Forward PER 7.68배에 머문 현 주가를 극도의 저평가 구간으로 평가하고 있습니다."
+      },
+      {
+        "title": "증권사 목표주가 하향 조정 속 강력한 매수 투자의견 유지",
+        "detail": "모건스탠리와 뷰에 따라 목표주가를 소폭 하향 조정했음에도 불구하고 주요 투자은행의 84.6%가 매수 의견을 유지하고 있으며, 평균 목표주가($569.50) 기준 80% 이상의 높은 상승 여력이 확인됩니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "과거 실적 변동성 및 차기 EPS 불확실성",
+        "detail": "과거 연평균 매출 성장률(CAGR -8.94%)이 보여주듯 IT 전방 산업 사이클에 따른 매출 변동 폭이 크며, 차기 EPS 예상치 편차가 59.3%에 달해 단기 실적 가시성에 주의가 필요합니다."
+      },
+      {
+        "title": "빅테크 AI 투자(CapEx) 지연 및 스토리지 판가 압박",
+        "detail": "주요 데이터센터 고객사들의 AI 관련 거시적 자본 지출이 속도 조절에 들어가거나 스토리지 공급 과잉이 발생할 경우 제품 판가(ASP) 하락으로 이익률이 압박받을 리스크가 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "AI 데이터센터 폭발에 따른 고용량 엔터프라이즈 스토리지 수요",
+        "detail": "생성형 AI 모델 학습과 추론 과정에서 발생하는 대규모 데이터를 저장하기 위한 고성능·고용량 데이터센터 드라이브 수요가 장기적인 구조적 성장세를 이끌고 있습니다."
+      },
+      {
+        "title": "압도적인 자본 효율성(ROIC 66.3%) 및 탄탄한 재무 구조",
+        "detail": "현재 ROIC 66.3%, ROE 130.38%를 기록하며 강력한 경제적 해자와 자본 효율성을 증명하고 있으며, 부채비율 0.1 수준의 안정된 재무 상태를 바탕으로 차세대 기술 투자를 지속하고 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "현재 Forward PER 7.68배, PEG 0.1로 실적 성장에 비해 극심하게 할인되어 있습니다. 60%를 넘는 높은 ROIC와 AI 스토리지의 구조적 성장에 힘입어 밸류에이션 리레이팅(멀티플 상향) 가능성이 매우 높습니다.",
+      "catalysts": [
+        "AI 데이터센터 가동률 증가에 따른 고용량 eHDD/SSD 출하량 호조",
+        "Forward PER 7.68배 및 PEG 0.1 수준의 과도한 저평가 갭 메우기",
+        "양자 오류 수정 기술 협력 등 차세대 스토리지 기술 리더십 강화"
+      ],
+      "watch_out": "빅테크 자본지출 축소에 따른 스토리지 판가 급락 및 차기 실적 컨센서스 미달"
+    },
+    "investment_thesis": {
+      "short_term": "업황 우려 및 목표가 하향 여파로 단기 주가 변동성이 확대될 수 있으나, 80% 이상의 목표가 상승 여력을 갖춘 저점 매수 구간입니다.",
+      "long_term": "AI 데이터 폭발 트렌드와 뛰어난 ROIC 기반의 이익 창출 능력을 바탕으로 중장기 밸류에이션 재평가가 확실시되는 가치주입니다.",
+      "strategy": "Forward PER 8배 이하 구간에서 분할 매수로 접근하며, 데이터센터용 스토리지 판가 추이와 차기 분기 EPS 달성 여부를 모니터링할 필요가 있습니다."
+    },
+    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-11-20",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026075289/wdc-20261120.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-16",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000119312526463554/d162653d8k.htm"
+      },
+      {
+        "form": "10-Q",
+        "date": "2026-10-23",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-10-22",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026066882/wdc-20261022.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-14",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000119312526389859/d23939d8k.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/10/bears-predict-another-memory-glut-for-micron-yet-customers-just-wired-32-billion-in-deposits-and-im-buying/",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Neoclouds and chip stocks decline as market digests AI financing concerns, hawkish Fed signals",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "What Did Western Digital Investors Miss Before The Run?",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/wdc/articles/633589/what-did-western-digital-investors-miss-before-the-run/2026-12-10",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market",
+        "publisher": "Barrons.com",
+        "url": "https://www.barrons.com/articles/stock-movers-61955ff2?siteid=yhoof2&yptr=yahoo",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Western Digital (NASDAQ:WDC): Affordable Growth at a Discounted Forward Valuation - ChartMill",
+        "publisher": "ChartMill",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdEJzVXJPbnVSX0VnOHo0anozalhPVEl4cmk0X3gtTnh6dkY0eFUzWGQzR3VPWG40RGh6TG5VeDctMTFVOVNRc0duRnFpY1N6cWJBakI4Z005dXdDYlNJcktlVGhfNjRPQXhwSy1WZEhRZENhOEJOSTRVMDRMcVRnQnlzVjhGOW9waXZRUmoybE5tck5YYUxWYUFQSldZVHhULXlzRlZhSzJ4U3lxTUlGcUNubVZRLURqNk5HS3U0QlpJcWpnV0hj?oc=5",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "title": "Sandisk Or Western Digital? One Storage Giant Deserves Your Capital On The Dip (WDC) - Seeking Alpha",
+        "publisher": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWGFaNDNtTlhCSW4wUUZWS2lrR0FsU2Jqc2dfcld6Yll4N0k0bjNaS3ZyWThYY2hnNXdGeWNENndhdjN3VlczTGZheHdjajJtUExiUFBvS3oxdW9ILWl1ZG1FMEhwMDZDUkQ1S2hPZVNweVRzYm1FN1pGM1FfOW43d2dUZllqd082YWcxZEdCRHVzcDk4OUtNOGR4dU5JdlFZR1JUQ0p3LUdLS29PWkZhMUw1b0tZOVdXbVE?oc=5",
+        "date": "Mon, 07 Dec 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "Western Digital Corp (WDC) 주식 움직였습니다 상승 3.20%에 4월17일: 변동을 뒷받침하는 사실 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHIwU3E0M29oV2ljUVBndnQ2bU0xalFmc2dfdF9qNkJlNUxPenZxOC15ZktadDFaemtZRlZDRjVyWEg5UGVBaFRMN0xkczkxbkkwMzVWVWVWQXRnODVYVUZJelF0cHNQal84NTllZ2tpZmRWRG1PMk05S05ja2tGVFBpbWk5SG5hNHlpeENB?oc=5",
+        "date": "Fri, 17 Apr 2026"
+      },
+      {
+        "title": "WDC 주식에 무슨 일이 일어나고 있나요? - OneBullEx",
+        "publisher": "OneBullEx",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLURGdmktUkZjOWJlQktNNGdfS2M3Z0xZRklyaDBhT0swb3dObjMxbUY0bU53aTN0Z2ZOc3ZLdGh6dTNoZ0o1TTRUWDJZcGU0VklxMURUVm5oQ0JYQ1FKQVE2ejBTU1k0a0dNblVLWVo5eFhGd09FWDh2MDZKNFBQWEVkUXRlWE5BMHZaeXhhUkFheXVXLWRQbTc5MlU?oc=5",
+        "date": "Thu, 13 Aug 2026"
+      },
+      {
+        "title": "Western Digital Corp (WDC) 주식 움직였습니다 상승 3.50%에 6월17일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzlyRHlTeFZ1QVZZTjhjc2NJNkxjNlRvMDd4Z2VPdDI3SjdFU1lhZ0Y4Rk02SF9CVHhoc3RCbkhwckhMSFplMDI0RU1iUk9VdGVRR0pNXzBOa3d5clRqRmFpZG1LdnlQTGM1TGRubmlkaVY5UTZkb3RQOVd6MWpvTU5FRGVaSHBkS0kyUUFn?oc=5",
+        "date": "Wed, 17 Jun 2026"
+      },
+      {
+        "title": "Western Digital Corp (WDC) 주식 움직였습니다 상승 4.79%에 8월12일: 전체 분석 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnVOYkRvOFVMY243dWwteTB4QVJ5SXp0WWJRUU8xNzRTeXNBa0NkRk9jMEdUYkZUakhiY3h3eHNmZk9SV0wwUmJGNVZaeUljakNDczdHU29uc3NQLW81ekQ0c3oxX0tVc2s5VkFneDlFZDVrVlRKS0VWZWZ4eURFY3NvcnlQaVljdFRLb1R3?oc=5",
+        "date": "Wed, 12 Aug 2026"
+      },
+      {
+        "title": "Western Digital Corp (WDC) 주식 움직였습니다 상승 3.70%에 7월20일: 핵심 원인 공개 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWjRMVDRuSllPcnc2SVFEU1I5a2lGRmF0VzdWblYtZklYRlFRTzBtc2FKZkdEZUx2c0tDd3lfYlVaRDZaSE9yemFlSU9MQzZHWWlaWTh5bWN0ZUZxTjdqNkNrX2o0UTh4U00zT0YwMXQtZmFUWlhZMnkzNTFsdHlIeGNLd0htX2V1QU5wYzdn?oc=5",
+        "date": "Mon, 20 Jul 2026"
+      },
+      {
+        "title": "Western Digital Corp (WDC) 주식 움직였습니다 상승 3.74%에 7월31일: 어떤 신호인가요? - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjJaMndjcG9wanh1X2laTktvSXJTVzZRaFJDOG1rUEdtSEhXSXFLWTJlNC1pUW11czNUSVNpbVBQaTJCZWowLUh6Tm91Mk1yVmxreDJYbW5wUmNsSF9xVEYtQ2k3cTZSRURUaVE3Y0xsREN2TlVWd2tXMmRRWThDQmpnTnNrRGlwYkdSYnBR?oc=5",
+        "date": "Fri, 31 Jul 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "warn",
+    "reviewed_at": "2026-12-11 00:56 KST",
+    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
+    "summary": "대체로 정량 지표와 정성 분석이 일치하나, 과거 매출 성장률의 마이너스(-) 추세와 본문의 긍정적 서술 간에 다소 괴리가 있어 투자자 참고가 필요합니다.",
+    "source_verification": "StockAnalysis 및 Finviz 등 제공된 지표(PER, ROE, ROIC, 목표주가 등)는 리포트 내 수치와 정확히 일치하나, 매출 CAGR 감소(-8.94%)에 대한 리스크가 일부 본문에서 과소평가 경향이 있습니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "recent_issues",
+        "detail": "매출 CAGR이 -8.94%로 감소세를 보였음에도 '64% 수준의 매출 성장세'라고 서술된 부분은 향후 예상 성장률과 과거 실적 간 혼동을 줄 수 있어 보완이 필요합니다."
+      }
+    ]
+  }
+}

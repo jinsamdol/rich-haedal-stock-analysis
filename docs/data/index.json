@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-10 23:28 KST",
+  "updated_at": "2026-12-11 00:55 KST",
   "reports": [
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "name_ko": null,
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "currency": "USD",
+      "current_price": 311.48,
+      "market_cap_usd_b": 116.59,
+      "generated_at": "2026-12-11 00:55 KST",
+      "scorecard": {
+        "pass": 8,
+        "warn": 0,
+        "fail": 1,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 12.1,
+      "forward_pe": 7.68,
+      "peg": 0.1,
+      "roe_pct": 130.38,
+      "roic_pct": 66.3,
+      "target_price": 569.5,
+      "target_upside_pct": 82.84,
+      "graham_price": 1505.92,
+      "one_liner": "AI 데이터센터 수요 폭발 속 저평가된 밸류에이션과 압도적 ROIC를 보유한 글로벌 데이터 저장장치 리더",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "BAC",
       "name": "Bank of America Corporation",

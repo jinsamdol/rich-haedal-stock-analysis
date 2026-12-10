@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-10 23:29 KST",
+  "updated_at": "2026-12-11 00:57 KST",
   "jobs": [
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "status": "success",
+      "reason": "대체로 정량 지표와 정성 분석이 일치하나, 과거 매출 성장률의 마이너스(-) 추세와 본문의 긍정적 서술 간에 다소 괴리가 있어 투자자 참고가 필요합니다.",
+      "updated_at": "2026-12-11 00:57 KST"
+    },
     {
       "ticker": "BAC",
       "name": "Bank of America Corporation",
@@ -97,13 +104,6 @@
       "name": "셰브론",
       "status": "success",
       "reason": "전반적인 정량 수치와 출처 뉴스는 정성 분석 내용과 대체로 일치하지만, Step 3(실적 추정)의 'fail' 판정과 일방적으로 긍정적인 투자 서술 간의 간극에 대해 보완이 필요합니다.",
-      "updated_at": "2026-12-08 01:23 KST"
-    },
-    {
-      "ticker": "033780.KS",
-      "name": "KT&G",
-      "status": "success",
-      "reason": "핵심 수치·통화·스코어카드·출처 URL 무결성 검사를 통과했습니다.",
       "updated_at": "2026-12-08 01:23 KST"
     }
   ]
