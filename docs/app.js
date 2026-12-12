@@ -15,8 +15,36 @@ const STATE = {
   dismissedJobs: new Set(),
   archivedTickers: new Set(),
   viewTab: "active",
+  groupMode: "flat", // "flat" | "sector"
+  collapsedSectors: new Set(),
   currentReport: null,
 };
+
+const SECTOR_META = {
+  Technology: { icon: "💻", ko: "기술" },
+  "Financial Services": { icon: "🏦", ko: "금융" },
+  Healthcare: { icon: "🧬", ko: "헬스케어" },
+  "Consumer Cyclical": { icon: "🛒", ko: "경기소비재" },
+  "Consumer Defensive": { icon: "🧺", ko: "필수소비재" },
+  Industrials: { icon: "🏭", ko: "산업재" },
+  "Communication Services": { icon: "📡", ko: "통신·미디어" },
+  Energy: { icon: "⚡", ko: "에너지" },
+  "Basic Materials": { icon: "🧱", ko: "소재" },
+  "Real Estate": { icon: "🏢", ko: "부동산" },
+  Utilities: { icon: "💡", ko: "유틸리티" },
+};
+
+function getSectorInfo(rawSector) {
+  const sec = String(rawSector || "").trim();
+  if (!sec || sec === "N/A" || sec === "-") {
+    return { key: "기타", icon: "📁", label: "기타 (미분류)" };
+  }
+  const meta = SECTOR_META[sec];
+  if (meta) {
+    return { key: sec, icon: meta.icon, label: `${sec} · ${meta.ko}` };
+  }
+  return { key: sec, icon: "🏷️", label: sec };
+}
 
 const STATUS_META = {
   pass: { label: "충족", icon: "✅", cls: "badge-pass", callout: "callout-pass" },
@@ -206,6 +234,10 @@ function loadUserPrefs() {
     STATE.archivedTickers = new Set(Array.isArray(arc) ? arc.map((x) => String(x).toUpperCase()) : []);
   } catch {
     STATE.archivedTickers = new Set();
+  }
+  const savedMode = localStorage.getItem("haedal_group_mode");
+  if (savedMode === "sector" || savedMode === "flat") {
+    STATE.groupMode = savedMode;
   }
 }
 
@@ -500,6 +532,17 @@ function renderDashboard() {
     tabArchived.setAttribute("aria-selected", String(STATE.viewTab === "archived"));
   }
 
+  const btnFlat = document.getElementById("btnViewFlat");
+  const btnSector = document.getElementById("btnViewSector");
+  if (btnFlat) {
+    btnFlat.classList.toggle("active", STATE.groupMode === "flat");
+    btnFlat.setAttribute("aria-pressed", String(STATE.groupMode === "flat"));
+  }
+  if (btnSector) {
+    btnSector.classList.toggle("active", STATE.groupMode === "sector");
+    btnSector.setAttribute("aria-pressed", String(STATE.groupMode === "sector"));
+  }
+
   const baseList = STATE.viewTab === "archived" ? archivedAll : activeAll;
   const list = baseList.filter((r) => {
     if (!q) return true;
@@ -537,28 +580,28 @@ function renderDashboard() {
       : STATE.viewTab === "archived"
       ? "아카이브된 리포트가 없습니다. 리포트 목록이나 상세 화면에서 📦 아카이브 버튼을 눌러 숨길 수 있습니다."
       : "표시할 리포트가 없습니다. 상단 검색창에서 종목을 입력해 첫 리포트를 생성해 보세요.";
+    grid.className = "cards-grid";
     grid.innerHTML = `<div class="card"><p class="muted">${emptyMsg}</p></div>`;
     tbody.innerHTML = `<tr><td colspan="10" class="muted">데이터 없음</td></tr>`;
     return;
   }
 
-  grid.innerHTML = list
-    .map((r) => {
-      const sc = normalizeScorecard(r.scorecard);
-      const scoreBadgeCls = sc.pass >= 6 ? "badge-pass" : sc.pass >= 4 ? "badge-warn" : "badge-fail";
-      const tk = String(r.ticker || "");
-      const tkEsc = escHtml(tk);
-      const tkHash = encodeURIComponent(tk);
-      const displayName = getDisplayName(tk, r.name, r.name_ko);
-      const ym = fmtYyMm(r.generated_at);
-      const ymPrefix = ym ? `[${escHtml(ym)}] ` : "";
-      const notionHref = safeNotionUrl(r.notion_url);
-      const notionBadge = notionHref
-        ? `<a class="btn btn-outline btn-sm" href="${escHtml(notionHref)}" target="_blank" rel="noopener noreferrer">Notion</a>`
-        : r.notion_published
-        ? `<span class="badge badge-neutral" title="비공개 Notion 워크스페이스에 발행 완료">📝 Notion 발행됨</span>`
-        : "";
-      return `
+  const renderCardHtml = (r) => {
+    const sc = normalizeScorecard(r.scorecard);
+    const scoreBadgeCls = sc.pass >= 6 ? "badge-pass" : sc.pass >= 4 ? "badge-warn" : "badge-fail";
+    const tk = String(r.ticker || "");
+    const tkEsc = escHtml(tk);
+    const tkHash = encodeURIComponent(tk);
+    const displayName = getDisplayName(tk, r.name, r.name_ko);
+    const ym = fmtYyMm(r.generated_at);
+    const ymPrefix = ym ? `[${escHtml(ym)}] ` : "";
+    const notionHref = safeNotionUrl(r.notion_url);
+    const notionBadge = notionHref
+      ? `<a class="btn btn-outline btn-sm" href="${escHtml(notionHref)}" target="_blank" rel="noopener noreferrer">Notion</a>`
+      : r.notion_published
+      ? `<span class="badge badge-neutral" title="비공개 Notion 워크스페이스에 발행 완료">📝 Notion 발행됨</span>`
+      : "";
+    return `
       <article class="report-card">
         <div class="rc-top">
           <div>
@@ -589,8 +632,50 @@ function renderDashboard() {
           </div>
         </div>
       </article>`;
-    })
-    .join("");
+  };
+
+  if (STATE.groupMode === "sector") {
+    const groupsMap = new Map();
+    for (const r of list) {
+      const info = getSectorInfo(r.sector);
+      if (!groupsMap.has(info.key)) {
+        groupsMap.set(info.key, { info, items: [] });
+      }
+      groupsMap.get(info.key).items.push(r);
+    }
+    const groups = [...groupsMap.values()].sort(
+      (a, b) => b.items.length - a.items.length || a.info.key.localeCompare(b.info.key)
+    );
+    grid.className = "sector-groups-wrap";
+    grid.innerHTML = groups
+      .map(({ info, items }) => {
+        const avgPass = (
+          items.reduce((acc, it) => acc + normalizeScorecard(it.scorecard).pass, 0) / items.length
+        ).toFixed(1);
+        const collapsed = STATE.collapsedSectors.has(info.key);
+        return `
+        <section class="sector-group${collapsed ? " collapsed" : ""}">
+          <button type="button" class="sector-group-head" data-action="toggle-sector" data-sector="${escHtml(info.key)}" aria-expanded="${!collapsed}">
+            <span class="sector-group-title">
+              <span>${info.icon}</span>
+              <span>${escHtml(info.label)}</span>
+              <span class="badge badge-neutral">${items.length}개</span>
+            </span>
+            <span class="sector-group-meta">
+              <span class="badge badge-pass">평균 ${avgPass}/9 충족</span>
+              <span class="muted">${collapsed ? "▸" : "▾"}</span>
+            </span>
+          </button>
+          <div class="sector-group-body cards-grid">
+            ${items.map(renderCardHtml).join("")}
+          </div>
+        </section>`;
+      })
+      .join("");
+  } else {
+    grid.className = "cards-grid";
+    grid.innerHTML = list.map(renderCardHtml).join("");
+  }
 
   tbody.innerHTML = list
     .map((r) => {
@@ -1717,8 +1802,28 @@ document.addEventListener("DOMContentLoaded", () => {
     STATE.viewTab = "archived";
     renderDashboard();
   });
+  document.getElementById("btnViewFlat")?.addEventListener("click", () => {
+    STATE.groupMode = "flat";
+    localStorage.setItem("haedal_group_mode", "flat");
+    renderDashboard();
+  });
+  document.getElementById("btnViewSector")?.addEventListener("click", () => {
+    STATE.groupMode = "sector";
+    localStorage.setItem("haedal_group_mode", "sector");
+    renderDashboard();
+  });
 
   document.addEventListener("click", (e) => {
+    const secBtn = e.target.closest("[data-action='toggle-sector']");
+    if (secBtn) {
+      const sec = secBtn.dataset.sector || "";
+      if (sec) {
+        if (STATE.collapsedSectors.has(sec)) STATE.collapsedSectors.delete(sec);
+        else STATE.collapsedSectors.add(sec);
+        renderDashboard();
+      }
+      return;
+    }
     const dismissBtn = e.target.closest("[data-action='dismiss-job']");
     if (dismissBtn) {
       const key = dismissBtn.dataset.jobKey || "";
