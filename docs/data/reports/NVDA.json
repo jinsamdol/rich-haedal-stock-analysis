@@ -1,0 +1,673 @@
+{
+  "ticker": "NVDA",
+  "generated_at": "2026-12-12 20:10 KST",
+  "profile": {
+    "short_name": "NVIDIA Corporation",
+    "long_name": "NVIDIA Corporation",
+    "exchange": "NMS",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "website": "https://www.nvidia.com",
+    "currency": "USD",
+    "current_price": 127.53,
+    "market_cap_usd_b": 3060.72,
+    "week52_high": 243.37,
+    "week52_low": 123.88,
+    "beta": 2.42,
+    "summary_en": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California."
+  },
+  "scorecard": {
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "neutral": 0,
+    "total": 9
+  },
+  "steps": {
+    "step1_revenue": {
+      "title": "1. 매출 성장·안정성",
+      "status": "pass",
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 68.3%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 68.3,
+      "history": [
+        {
+          "period": "FY 2022",
+          "revenue_usd_m": 26914.0,
+          "revenue_growth_pct": 61.4,
+          "net_income_usd_m": 9752.0,
+          "eps": 0.39
+        },
+        {
+          "period": "FY 2023",
+          "revenue_usd_m": 26974.0,
+          "revenue_growth_pct": 0.22,
+          "net_income_usd_m": 4368.0,
+          "eps": 0.17
+        },
+        {
+          "period": "FY 2024",
+          "revenue_usd_m": 60922.0,
+          "revenue_growth_pct": 125.86,
+          "net_income_usd_m": 29760.0,
+          "eps": 1.19
+        },
+        {
+          "period": "FY 2025",
+          "revenue_usd_m": 130497.0,
+          "revenue_growth_pct": 114.2,
+          "net_income_usd_m": 72880.0,
+          "eps": 2.94
+        },
+        {
+          "period": "FY 2026",
+          "revenue_usd_m": 215938.0,
+          "revenue_growth_pct": 65.47,
+          "net_income_usd_m": 120067.0,
+          "eps": 4.9
+        },
+        {
+          "period": "TTM",
+          "revenue_usd_m": 361808.0,
+          "revenue_growth_pct": 93.33,
+          "net_income_usd_m": 226257.0,
+          "eps": 9.31
+        }
+      ]
+    },
+    "step2_analyst_ratings": {
+      "title": "2. 애널리스트 매수/매도 의견 추이",
+      "status": "pass",
+      "summary": "최근 기준 매수/강력 매수 비중이 78.5%로 압도적이며, 매도 의견 비중(3.1%)은 매우 낮습니다.",
+      "latest_buy_share_pct": 78.5,
+      "latest_sell_share_pct": 3.1,
+      "monthly": [
+        {
+          "month": "Jul '26",
+          "strong_buy": 48,
+          "buy": 10,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 61
+        },
+        {
+          "month": "Aug '26",
+          "strong_buy": 48,
+          "buy": 9,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 60
+        },
+        {
+          "month": "Sep '26",
+          "strong_buy": 49,
+          "buy": 10,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 62
+        },
+        {
+          "month": "Oct '26",
+          "strong_buy": 49,
+          "buy": 10,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 1,
+          "total": 62
+        },
+        {
+          "month": "Nov '26",
+          "strong_buy": 39,
+          "buy": 11,
+          "hold": 12,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 64
+        },
+        {
+          "month": "Dec '26",
+          "strong_buy": 40,
+          "buy": 11,
+          "hold": 12,
+          "sell": 0,
+          "strong_sell": 2,
+          "total": 65
+        }
+      ],
+      "recent_actions": [
+        {
+          "firm": "StoneX",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$270 → $200",
+          "upside": "+56.83%",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "firm": "Canaccord Genuity",
+          "rating": "Buy",
+          "action": "Initiates",
+          "price_target": "$180",
+          "upside": "+41.14%",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "firm": "UBS",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$170",
+          "upside": "+33.30%",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "firm": "William Blair",
+          "rating": "Hold",
+          "action": "Maintains",
+          "price_target": "n/a",
+          "upside": "n/a",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "firm": "Stifel Nicolaus",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$205",
+          "upside": "+60.75%",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    "step3_analyst_estimates": {
+      "title": "3. 애널리스트 예상 실적",
+      "status": "pass",
+      "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다. (다만 차기 EPS 상·하단 편차 39.2%는 유의)",
+      "eps_spread_pct": 39.2,
+      "revenue_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low_usd_m": 400640.7,
+          "avg_usd_m": 423218.22,
+          "high_usd_m": 431684.0,
+          "growth_pct": 95.99,
+          "num_analysts": 56
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low_usd_m": 546002.0,
+          "avg_usd_m": 726526.68,
+          "high_usd_m": 778471.0,
+          "growth_pct": 71.67,
+          "num_analysts": 58
+        }
+      ],
+      "eps_estimates": [
+        {
+          "period": "FY Current (0Y)",
+          "low": 9.31,
+          "avg": 9.66,
+          "high": 10.1,
+          "growth_pct": 102.42,
+          "num_analysts": 53
+        },
+        {
+          "period": "FY Next (+1Y)",
+          "low": 12.27,
+          "avg": 16.65,
+          "high": 18.79,
+          "growth_pct": 72.46,
+          "num_analysts": 56
+        }
+      ]
+    },
+    "step4_per": {
+      "title": "4. PER 수준 확인",
+      "status": "pass",
+      "summary": "현재 PER 13.7배(Forward 7.76배)로 과거 평균(61.97배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 13.7,
+      "forward_pe": 7.76,
+      "historical_avg_pe": 61.97,
+      "history": [
+        {
+          "period": "FY 2022",
+          "pe": 58.55,
+          "forward_pe": 45.52
+        },
+        {
+          "period": "FY 2023",
+          "pe": 114.74,
+          "forward_pe": 52.57
+        },
+        {
+          "period": "FY 2024",
+          "pe": 50.65,
+          "forward_pe": 31.19
+        },
+        {
+          "period": "FY 2025",
+          "pe": 47.93,
+          "forward_pe": 36.24
+        },
+        {
+          "period": "FY 2026",
+          "pe": 37.98,
+          "forward_pe": 26.73
+        },
+        {
+          "period": "Current",
+          "pe": 13.7,
+          "forward_pe": 8.83
+        }
+      ]
+    },
+    "step5_peg_dividend": {
+      "title": "5. PEG (성장주) / 배당수익률 확인",
+      "status": "pass",
+      "summary": "현재 PEG 0.12로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.12,
+      "dividend_yield_pct": 0.78,
+      "dividend_ttm_raw": "0.76 (0.60%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "peg": 1.87,
+          "dividend_yield": 0.07
+        },
+        {
+          "period": "FY 2023",
+          "peg": 2.42,
+          "dividend_yield": 0.08
+        },
+        {
+          "period": "FY 2024",
+          "peg": 0.74,
+          "dividend_yield": 0.03
+        },
+        {
+          "period": "FY 2025",
+          "peg": 0.95,
+          "dividend_yield": 0.02
+        },
+        {
+          "period": "FY 2026",
+          "peg": 0.71,
+          "dividend_yield": 0.02
+        },
+        {
+          "period": "Current",
+          "peg": 0.19,
+          "dividend_yield": 0.78
+        }
+      ]
+    },
+    "step6_fair_value": {
+      "title": "6. 적정 주가 자료 확인",
+      "status": "pass",
+      "summary": "애널리스트 평균 목표주가 $233.16 (현재가 대비 +82.8%)로 상승 여력이 확인됩니다.",
+      "analyst_target": {
+        "low": 135.0,
+        "average": 233.16,
+        "median": 230.0,
+        "high": 350.0,
+        "upside_pct": 82.83,
+        "num_analysts": 58
+      },
+      "dcf": {
+        "available": true,
+        "fair_value": 159.34,
+        "assumptions": {
+          "fcf_ttm_usd_b": 98.34,
+          "growth_rate_used_pct": 25.0,
+          "wacc_pct": 9.5,
+          "terminal_growth_pct": 3.0
+        },
+        "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
+        "upside_pct": 24.94
+      },
+      "financial_health": {
+        "grade": "강함",
+        "debt_to_equity": 0.15,
+        "current_ratio": 4.08,
+        "fcf_margin_pct": 27.2
+      }
+    },
+    "step7_graham": {
+      "title": "7. 벤저민 그레이엄 적정 주가 공식",
+      "status": "pass",
+      "summary": "그레이엄 적정 주가($544.56) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($127.53) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "pe_basis_label": "현재 PER(TTM)",
+      "pe_used": 13.7,
+      "current_price": 127.53,
+      "method1_geom_avg": {
+        "available": true,
+        "growth_pct": 86.84,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 544.56,
+        "upside_pct": 327.01,
+        "inputs": [
+          {
+            "period": "FY Current (0Y)",
+            "growth_pct": 102.42
+          },
+          {
+            "period": "FY Next (+1Y)",
+            "growth_pct": 72.46
+          }
+        ],
+        "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
+      },
+      "method2_finviz_5y": {
+        "available": true,
+        "growth_pct": 66.12,
+        "growth_used_pct": 25.0,
+        "capped": true,
+        "fair_per": 58.5,
+        "fair_price": 544.56,
+        "upside_pct": 327.01,
+        "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
+      }
+    },
+    "step8_roe": {
+      "title": "8. ROE (자기자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROE 117.36% (기간 평균 82.04%), 부채비율 0.15로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 117.36,
+      "avg_roe_pct": 82.04,
+      "std_roe_pct": 37.83,
+      "debt_to_equity": 0.15,
+      "distorted": false,
+      "history": [
+        {
+          "period": "FY 2022",
+          "roe": 44.83,
+          "debt_to_equity": 0.45
+        },
+        {
+          "period": "FY 2023",
+          "roe": 17.93,
+          "debt_to_equity": 0.54
+        },
+        {
+          "period": "FY 2024",
+          "roe": 91.46,
+          "debt_to_equity": 0.26
+        },
+        {
+          "period": "FY 2025",
+          "roe": 119.18,
+          "debt_to_equity": 0.13
+        },
+        {
+          "period": "FY 2026",
+          "roe": 101.48,
+          "debt_to_equity": 0.07
+        },
+        {
+          "period": "Current",
+          "roe": 117.36,
+          "debt_to_equity": 0.14
+        }
+      ]
+    },
+    "step9_roic": {
+      "title": "9. ROIC (투하자본이익률)",
+      "status": "pass",
+      "summary": "현재 ROIC 144.64% (기간 평균 115.65%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 144.64,
+      "avg_roic_pct": 115.65,
+      "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
+      "history": [
+        {
+          "period": "FY 2022",
+          "roic": 65.31
+        },
+        {
+          "period": "FY 2023",
+          "roic": 29.3
+        },
+        {
+          "period": "FY 2024",
+          "roic": 118.71
+        },
+        {
+          "period": "FY 2025",
+          "roic": 190.56
+        },
+        {
+          "period": "FY 2026",
+          "roic": 145.39
+        },
+        {
+          "period": "Current",
+          "roic": 144.64
+        }
+      ]
+    }
+  },
+  "sources": {
+    "stockanalysis": {
+      "overview": "https://stockanalysis.com/stocks/nvda/",
+      "financials": "https://stockanalysis.com/stocks/nvda/financials/",
+      "ratios": "https://stockanalysis.com/stocks/nvda/financials/ratios/",
+      "forecast": "https://stockanalysis.com/stocks/nvda/forecast/"
+    },
+    "finviz": "https://finviz.com/quote.ashx?t=NVDA",
+    "yahoo_finance": "https://finance.yahoo.com/quote/NVDA/"
+  },
+  "name_ko": "엔비디아",
+  "qualitative": {
+    "one_liner": "글로벌 AI 가속 컴퓨팅 생태계를 독점적으로 장악한 독보적 인프라 지배자",
+    "business_overview": "엔비디아는 AI 가속 컴퓨팅 및 데이터센터 인프라 전반을 설계·공급하는 글로벌 반도체 기업입니다. 풀스택 가속 컴퓨팅 플랫폼과 CUDA 소프트웨어 생태계를 기반으로 한 Compute & Networking 부문이 압도적인 매출과 이익을 견인하고 있으며, 게이밍 및 엔터프라이즈 그래픽 솔루션이 안정적인 캐시카우 역할을 뒷받침하고 있습니다.",
+    "recent_issues": [
+      {
+        "title": "고점 대비 주가 급락과 극단적 밸류에이션 매력 부각",
+        "detail": "최근 AI 거품론 및 시장 변동성 확대로 주가가 고점 대비 40% 이상 하락하며 $126~$127선 지지 테스트를 받고 있습니다. 그러나 이로 인해 선행 PER이 7~10배 수준, PEG가 0.12까지 급락하면서 밸류에이션 리레이팅 기대감이 강력하게 부각되고 있습니다."
+      },
+      {
+        "title": "경영진 및 거버넌스 관련 이슈와 시장 우려",
+        "detail": "CEO 리더십 관련 보도 및 협력사/임원 관련 거버넌스 노이즈가 보도되며 단기 투자심리에 부담 요인으로 작용하고 있습니다. 다만 분기 실적은 사상 최대 수준을 경신하고 있어 본질적인 펀더멘털 훼손보다는 심리적 조정 성격이 짙습니다."
+      },
+      {
+        "title": "월가 목표주가 하향 조정 속 압도적 매수 의견 유지",
+        "detail": "StoneX 등 일부 기관이 목표주가를 소폭 낮췄으나(StoneX $200, Canaccord $180 등), 여전히 대다수 애널리스트(78.5%)가 매수 의견을 유지하며 평균 목표주가 $233선(상승 여력 +80% 이상)을 제시하고 있습니다."
+      }
+    ],
+    "key_risks": [
+      {
+        "title": "빅테크 CSP의 자체 AI 칩(ASIC) 전환 및 칩 내재화",
+        "detail": "주요 클라우드 서비스 제공업체들이 엔비디아 의존도를 낮추기 위해 자체 가속기 개발을 가속화할 경우 장기 마진율 하락 압력이 발생할 수 있습니다."
+      },
+      {
+        "title": "차기 실적 추정치 편차(39.2%) 및 빅테크 CapEx 감축 위험",
+        "detail": "차기 EPS 추정치 상·하단 편차가 39%를 넘는 등 실적 가시성에 대한 시각차가 존재하며, AI 인프라 투자 회수 지연으로 빅테크의 설비투자가 둔화될 경우 성장세가 일시 정체될 수 있습니다."
+      }
+    ],
+    "growth_drivers": [
+      {
+        "title": "차세대 블랙웰(Blackwell) 및 루빈(Rubin) 플랫폼의 본격 양산",
+        "detail": "차세대 AI 가속기 공급이 본격화되며 CSP 및 엔터프라이즈 고객의 업그레이드 수요를 독점적으로 흡수, 강력한 실적 재가속을 이끌 전망입니다."
+      },
+      {
+        "title": "미디어텍·시스코 등 전략적 파트너십을 통한 엣지 AI 및 네트워크 확장",
+        "detail": "미디어텍과의 차세대 AI 컴퓨팅 협력, 시스코와의 고밀도 광트랜시버(USFP) 개발 등을 통해 데이터센터 내부를 넘어 엣지 및 인프라 전반으로 생태계 해자를 강화하고 있습니다."
+      }
+    ],
+    "multiple_expansion": {
+      "verdict": "상승 (높은 멀티플 정당화 가능)",
+      "score": "높음",
+      "summary": "117%에 달하는 ROE와 144%의 ROIC를 기록하며 독점적 해자를 유지 중인 반면, 선행 PER은 한 자릿수~10배 초반으로 역사적 최저 수준까지 압축되었습니다. 실적 성장이 지속되는 한 극단적인 저평가 해소와 함께 가파른 멀티플 확장이 정당화되는 구간입니다.",
+      "catalysts": [
+        "차세대 블랙웰 플랫폼의 공급 가속화 및 분기 실적 서프라이즈 지속",
+        "소프트웨어(NVIDIA AI Enterprise) 라이선스 및 네트워킹 부문 고마진 비중 확대",
+        "초거대 AI 모델의 추론(Inference) 시장 개화로 인한 신규 칩 수요 폭발"
+      ],
+      "watch_out": "하이퍼스케일러들의 AI 데이터센터 CapEx 가이던스 하향 또는 대중국 수출 추가 규제에 따른 매출 타격"
+    },
+    "investment_thesis": {
+      "short_term": "기술적 주요 지지선인 $125~$127 구간에서 바닥을 다지는 과정이며, 밸류에이션 매력에 기반한 기술적 반등 가능성이 높습니다.",
+      "long_term": "하드웨어와 쿠다(CUDA) 생태계로 구축된 경제적 해자는 여전히 견고하며, AI 산업의 구조적 성장에 힘입어 전고점 돌파 및 목표가 수렴 흐름이 기대됩니다.",
+      "strategy": "역사적 저점 수준인 PER 13배 부근에서 분할 매수로 비중을 확대하되, 주요 빅테크의 AI 설비투자 추이와 차기 분기 데이터센터 매출 증가율을 핵심 지표로 모니터링해야 합니다."
+    },
+    "generated_by": "Gemini API (gemini-flash-latest)",
+    "sec_filings": [
+      {
+        "form": "10-Q",
+        "date": "2026-12-09",
+        "description": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-12-09",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-23",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-17",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-11-12",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+      },
+      {
+        "form": "8-K",
+        "date": "2026-09-03",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+      }
+    ],
+    "news_en": [
+      {
+        "title": "Anthropic is winning as cracks emerge in the AI boom",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/12/down-47-from-its-high-is-nvidia-a-must-buy-heading-into-2027/",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/12/if-you-had-invested-usd5-000-in-nvidia-at-the-beginning-of-the-year-here-s-how-much-you-d-have-today-and-how-much-you-could-have-by-2028/",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "There’s No Derailing the AI Revolution - Here’s Why",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Exclusive-Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well",
+        "publisher": "Reuters",
+        "url": "https://ca.finance.yahoo.com/news/exclusive-alice-boss-huang-ran-100407475.html",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.",
+        "publisher": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTTVGdHRXd3A2NGlhMVlkbE0xYmRQSi1QUk9rSC1mODJPZG5uN2VRS2MxTmVhOFNYSHZfZktZVy1BZnBxX3FrLUotZm11WHRmcHJmOWJ4bXpfRlhYQ3RpSFlfMm1NWG81NEtVZWUzVmtVb0pEWG93UTRJMUJSSkpDWWkwTmdpSlJ0Z1NqU2FVaS10Nll6UU53clZaV0R3cWJYM29IcHFDTTJLRGNuUnNrUDh3S25hbWtOQ0VBXzVpN2phdkFwY0s0Tk1CdXE?oc=5",
+        "date": "Sat, 12 Dec 2026"
+      },
+      {
+        "title": "NVIDIA Corporation Q3 2027 Earnings Call: Recap of $NVDA Earnings, Stock Forecast - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX015YnN1VDI3bkxGUkhSYWdCMndiLXJKNFNnVnNyTGtYWWF1a3VfYkRYODUxN0NuRy1uTnduaUlRVHFXTHl4NWV1Vk5mdGUxbURjbjJZZm5CWmV1cnpSN1UxNW5aVHkxdWV5MUJTaDdLT2J3eVNzLVUyeDNzQ0p2b3QwcWlUTUZ6U1dKaFpINno1aElUTF9oNGNwYWZkQWhJTmc?oc=5",
+        "date": "Tue, 17 Nov 2026"
+      }
+    ],
+    "news_ko": [
+      {
+        "title": "“80 Percent of It Is Tech”: The S&P 500’s 2027 Earnings Hinge on Nvidia and Micron - TIKR.com",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaU5CaHNMNTBuSEltcTFOM20wV2U0bFpPdndGX3ZWUm5Jb2x4c2o5SXJoRE9Tc1AxamZ1TlhrZDN1YU8yNEVkWEYwenNlTnJ5X1Nmc1ppZ1ZFNkNuaFhBMGt1QnBCZ3NNSWpSaXlhZmtUM1NlOTNLbmllODFETFBucFFsM3pZZUM0VjJZLTBhUl9oN015dC1NRTczRC1PRmhIWFY1bHBQTl85UQ?oc=5",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "title": "NVIDIA Corporation 12개월 목표주가 238.32달러로 하향, 상승 여력 72% - TradingView",
+        "publisher": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVkhNMzZodzlvTEdtWVRNNWxEU2RPeVJ6NVM5TkZJcS1xTjlLVmdNNDhnRUt0YndQaUtZVXFHYVdaUnpTTFpDVkpZSFNjMlcwR1RxejFBbE9leW55NWdxclUwVEFuUUlkWTkxcw?oc=5",
+        "date": "Sat, 05 Dec 2026"
+      },
+      {
+        "title": "엔비디아, 젠슨 황 없이 사상 최대 실적 발표... “새 CEO 찾는다” - 매일경제",
+        "publisher": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6aEt5TXdMajRxSjNCN1MzSzRmVkRjR19xQllrYllrOUtuNTBtTXU2SkJTZktzNTA3dnphaUlKWW02NkVzbms2Q1lhRS1qdw?oc=5",
+        "date": "Wed, 18 Nov 2026"
+      },
+      {
+        "title": "엔비디아 주간 주가 전망: 약세 추세가 이어지는 가운데 $126.54 지지선 부근에서 가격 유지 - Traders Union",
+        "publisher": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVNxZjMtd0hyeDhoQ2RjS3R2QkpMUXJtZmE0MHdFRjlZN1YyTWdDd2JYZGIwTDMwY1dnS042eU0wd25keW8wMmNjWWJOY0xzc2pES2w1MkNCd0IzbFpTOXJyZl9yZ3NOcDNoc09nRUI4b2lmbTJmclU4MmVJc2VISmpWQm43bDRwaHFVU1VYQW1Ndw?oc=5",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "title": "NVDA 실적 발표 ~ 구리 가격 급락｜大橋ひろこ - note",
+        "publisher": "note",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xRUVxTXpnSmRXNjNKMXpXY3ZKY2NFRDdqR29sSVN0TThFeWdSSUZUbEwtdXM4T2VtU2ItaWRLMEpLSlNvaEJtSk9xUlJ0VFMteEJyb1ZnZkFhUHpHZ253TlZn?oc=5",
+        "date": "Thu, 19 Nov 2026"
+      },
+      {
+        "title": "엔비디아(NVDA), 시총 6조 달러 턱밑까지 껑충...\"실적 30% 더 뛴다\" - 코인리더스",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wVnZyTG9JX3RpMXF0Y3BXNTBuUmt6VEZXZTRYMkd6TVFTTXR2YldnRF81ZGNXT0Eya2pmZmFrRElCYUcwdU82MThn?oc=5",
+        "date": "Wed, 07 Oct 2026"
+      }
+    ]
+  },
+  "notion_published": false,
+  "notion_url": null,
+  "review": {
+    "status": "warn",
+    "reviewed_at": "2026-12-12 20:11 KST",
+    "reviewer": "Gemini API (gemini-4-hydrogen) + Rule Engine",
+    "summary": "주요 정량 지표, 밸류에이션 산식, 통화(USD) 및 요약 서술 간 내적 일관성은 양호하여 배포는 가능하나, 일부 정성 서술의 출처 미확인 사항과 핵심 리스크 반영 보완이 필요합니다.",
+    "source_verification": "주가($127.53), PER(13.7배), 목표주가($233.16, +82.8%), 그레이엄 적정주가($544.56, +327.01%) 등 핵심 수치는 상호 일치하며 고점 대비 급락·CEO 교체·거버넌스 노이즈 등 주요 이슈는 수집된 뉴스 목록으로 뒷받침됩니다. 다만 일부 증권사 목표가 및 기업 간 협력 사례는 제공된 뉴스 및 출처 목록에서 직접 확인되지 않습니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "qualitative.recent_issues",
+        "detail": "월가 목표주가 하향 예시로 언급된 'StoneX $200, Canaccord $180' 수치는 제공된 뉴스 목록(TradingView $238.32 하향 보도만 존재) 및 정량 데이터에서 확인되지 않아 출처 검증 또는 표현 수정이 필요합니다."
+      },
+      {
+        "severity": "medium",
+        "section": "qualitative.growth_drivers",
+        "detail": "미디어텍과의 AI 컴퓨팅 협력, 시스코와의 고밀도 광트랜시버(USFP) 개발, 블랙웰·루빈 플랫폼 양산 등 구체적 사업·제품 서술이 제공된 뉴스 목록에 포함되어 있지 않아 SEC 공시(6건) 또는 별도 근거 확인이 필요합니다."
+      },
+      {
+        "severity": "medium",
+        "section": "qualitative.key_risks",
+        "detail": "뉴스 목록에 포함된 CEO 교체('새 CEO 찾는다') 및 임원 관련 거버넌스 이슈(Megaspeed 관련 보도)가 recent_issues에는 단기 노이즈로만 축소 서술되었고 key_risks 항목에서는 누락되어 있어 리스크 요인으로 보완 기재하는 것이 적절합니다."
+      },
+      {
+        "severity": "low",
+        "section": "key_metrics.dcf_fair_value",
+        "detail": "DCF 적정주가($159.34, 현재가 대비 +24.9%)가 애널리스트 평균 목표주가($233.16) 및 그레이엄 적정주가($544.56) 대비 크게 낮으나 본문 해석에서 생략되어 있으며, 차기 EPS 추정치 편차(39.2%)가 큰 점이 scorecard에 주의(warn)로 반영되지 않았으므로 투자자 유의사항 안내가 권장됩니다."
+      }
+    ]
+  }
+}

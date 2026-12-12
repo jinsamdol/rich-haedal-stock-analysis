@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-12 20:05 KST",
+  "updated_at": "2026-12-12 20:10 KST",
   "reports": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "name_ko": "엔비디아",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "currency": "USD",
+      "current_price": 127.53,
+      "market_cap_usd_b": 3060.72,
+      "generated_at": "2026-12-12 20:10 KST",
+      "scorecard": {
+        "pass": 9,
+        "warn": 0,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 13.7,
+      "forward_pe": 7.76,
+      "peg": 0.12,
+      "roe_pct": 117.36,
+      "roic_pct": 144.64,
+      "target_price": 233.16,
+      "target_upside_pct": 82.83,
+      "graham_price": 544.56,
+      "one_liner": "글로벌 AI 가속 컴퓨팅 생태계를 독점적으로 장악한 독보적 인프라 지배자",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
