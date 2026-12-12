@@ -1,6 +1,6 @@
 {
   "ticker": "AMZN",
-  "generated_at": "2026-12-08 01:11 KST",
+  "generated_at": "2026-12-12 20:38 KST",
   "profile": {
     "short_name": "Amazon.com, Inc.",
     "long_name": "Amazon.com, Inc.",
@@ -9,11 +9,11 @@
     "industry": "Internet Retail",
     "website": "https://www.amazon.com",
     "currency": "USD",
-    "current_price": 255.53,
-    "market_cap_usd_b": 2763.19,
+    "current_price": 252.39,
+    "market_cap_usd_b": 2729.13,
     "week52_high": 287.2,
     "week52_low": 196.0,
-    "beta": 1.49,
+    "beta": 1.48,
     "summary_en": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington."
   },
   "scorecard": {
@@ -128,54 +128,54 @@
         },
         {
           "month": "Dec '26",
-          "strong_buy": 45,
+          "strong_buy": 46,
           "buy": 14,
           "hold": 3,
           "sell": 0,
           "strong_sell": 0,
-          "total": 62
+          "total": 63
         }
       ],
       "recent_actions": [
         {
-          "firm": "Deutsche Bank",
+          "firm": "J.P. Morgan",
+          "rating": "Buy",
+          "action": "Reiterates",
+          "price_target": "$365",
+          "upside": "+44.62%",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "firm": "Wells Fargo",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$326",
+          "upside": "+29.17%",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "firm": "Susquehanna",
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$325",
-          "upside": "+27.14%",
-          "date": "Dec 7, 2026"
+          "upside": "+28.77%",
+          "date": "Dec 10, 2026"
         },
         {
-          "firm": "Jefferies",
+          "firm": "Monness",
           "rating": "Buy",
           "action": "Maintains",
           "price_target": "$330",
-          "upside": "+29.10%",
-          "date": "Dec 7, 2026"
+          "upside": "+30.75%",
+          "date": "Dec 10, 2026"
         },
         {
           "firm": "TD Cowen",
           "rating": "Buy",
           "action": "Reiterates",
           "price_target": "$340 → $360",
-          "upside": "+40.84%",
+          "upside": "+42.64%",
           "date": "Dec 7, 2026"
-        },
-        {
-          "firm": "Wedbush",
-          "rating": "Buy",
-          "action": "Maintains",
-          "price_target": "$298",
-          "upside": "+16.58%",
-          "date": "Dec 7, 2026"
-        },
-        {
-          "firm": "Cantor Fitzgerald",
-          "rating": "Buy",
-          "action": "Reiterates",
-          "price_target": "$280",
-          "upside": "+9.54%",
-          "date": "Dec 5, 2026"
         }
       ]
     },
@@ -188,18 +188,18 @@
         {
           "period": "FY Current (0Y)",
           "low_usd_m": 824285.0,
-          "avg_usd_m": 829231.79,
+          "avg_usd_m": 829225.16,
           "high_usd_m": 837435.0,
-          "growth_pct": 15.67,
-          "num_analysts": 57
+          "growth_pct": 15.66,
+          "num_analysts": 58
         },
         {
           "period": "FY Next (+1Y)",
           "low_usd_m": 902078.0,
-          "avg_usd_m": 960554.15,
+          "avg_usd_m": 960557.02,
           "high_usd_m": 984051.0,
           "growth_pct": 15.84,
-          "num_analysts": 61
+          "num_analysts": 62
         }
       ],
       "eps_estimates": [
@@ -208,25 +208,25 @@
           "low": 12.04,
           "avg": 12.8,
           "high": 13.08,
-          "growth_pct": 78.5,
-          "num_analysts": 53
+          "growth_pct": 78.47,
+          "num_analysts": 54
         },
         {
           "period": "FY Next (+1Y)",
           "low": 9.03,
-          "avg": 10.67,
+          "avg": 10.69,
           "high": 12.95,
-          "growth_pct": -16.61,
-          "num_analysts": 58
+          "growth_pct": -16.44,
+          "num_analysts": 59
         }
       ]
     },
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 20.66배(Forward 23.77배)로 과거 평균(43.25배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 20.66,
-      "forward_pe": 23.77,
+      "summary": "현재 PER 20.4배(Forward 23.5배)로 과거 평균(43.25배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 20.4,
+      "forward_pe": 23.5,
       "historical_avg_pe": 43.25,
       "history": [
         {
@@ -256,16 +256,16 @@
         },
         {
           "period": "Current",
-          "pe": 20.66,
-          "forward_pe": 25.83
+          "pe": 20.4,
+          "forward_pe": 25.48
         }
       ]
     },
     "step5_peg_dividend": {
       "title": "5. PEG (성장주) / 배당수익률 확인",
       "status": "pass",
-      "summary": "현재 PEG 0.89로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
-      "current_peg": 0.89,
+      "summary": "현재 PEG 0.88로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.88,
       "dividend_yield_pct": 0.0,
       "dividend_ttm_raw": "-",
       "history": [
@@ -296,7 +296,7 @@
         },
         {
           "period": "Current",
-          "peg": 1.09,
+          "peg": 1.05,
           "dividend_yield": null
         }
       ]
@@ -304,14 +304,14 @@
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 $326.67 (현재가 대비 +27.8%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $326.65 (현재가 대비 +29.4%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
         "low": 230.0,
-        "average": 326.67,
-        "median": 328.0,
+        "average": 326.65,
+        "median": 326.0,
         "high": 405.0,
-        "upside_pct": 27.84,
-        "num_analysts": 60
+        "upside_pct": 29.42,
+        "num_analysts": 61
       },
       "dcf": {
         "available": false,
@@ -329,38 +329,38 @@
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가($723.55) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($255.53) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가($723.77) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($252.39) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 20.66,
-      "current_price": 255.53,
+      "pe_used": 20.4,
+      "current_price": 252.39,
       "method1_geom_avg": {
         "available": true,
-        "growth_pct": 22.0,
-        "growth_used_pct": 22.0,
+        "growth_pct": 22.12,
+        "growth_used_pct": 22.12,
         "capped": false,
-        "fair_per": 52.5,
-        "fair_price": 649.34,
-        "upside_pct": 154.11,
+        "fair_per": 52.74,
+        "fair_price": 652.5,
+        "upside_pct": 158.53,
         "inputs": [
           {
             "period": "FY Current (0Y)",
-            "growth_pct": 78.5
+            "growth_pct": 78.47
           },
           {
             "period": "FY Next (+1Y)",
-            "growth_pct": -16.61
+            "growth_pct": -16.44
           }
         ],
         "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
       },
       "method2_finviz_5y": {
         "available": true,
-        "growth_pct": 26.62,
+        "growth_pct": 26.59,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 723.55,
-        "upside_pct": 183.16,
+        "fair_price": 723.77,
+        "upside_pct": 186.77,
         "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
       }
     },
@@ -453,53 +453,53 @@
   },
   "name_ko": "아마존",
   "qualitative": {
-    "one_liner": "클라우드(AWS)와 압도적인 이커머스 인프라를 바탕으로 AI 생태계 확장을 주도하는 글로벌 빅테크 혁신 기업",
-    "business_overview": "Amazon.com은 북미 및 국제 시장에서의 온라인·오프라인 이커머스 소매 판매를 비롯해, 고마익 사업인 클라우드 컴퓨팅(AWS)과 광고, 구독 서비스(Amazon Prime)를 영위하고 있습니다. 특히 AWS는 인공지능(AI), 데이터베이스, 머신러닝 서비스를 통합 제공하며 전사적 수익성의 핵심 엔진 역할을 담당하고 있습니다.",
+    "one_liner": "압도적인 클라우드(AWS)와 이커머스 생태계를 바탕으로 AI 인프라 수혜를 극대화하는 글로벌 플랫폼 지배자",
+    "business_overview": "아마존은 북미 및 글로벌 이커머스 소매 판매를 비롯하여, 세계 1위 클라우드 컴퓨팅 서비스인 AWS, 그리고 광고 및 구독 서비스까지 아우르는 다각화된 포트폴리오를 구축하고 있습니다. 특히 고마진의 AWS와 광고 사업이 전사 수익성을 견인하며 안정적인 현금 창출력을 보여주고 있습니다.",
     "recent_issues": [
       {
-        "title": "주요 증권사들의 잇따른 목표주가 상향 및 탑픽 선정",
-        "detail": "TD Cowen이 AMZN을 2027년 탑 팩 메가캡 인터넷 종목으로 선정하고 목표주가를 $360로 상향 조정하는 등 월가 주요 애널리스트들의 낙관적 전망이 이어지고 있습니다. 이는 AI 스택 확장과 견조한 이커머스 경쟁력이 주가 상승 모멘텀으로 작용하고 있음을 방증합니다."
+        "title": "주요 증권사들의 긍정적 목표주가 상향 및 탑픽 선정",
+        "detail": "J.P. Morgan, TD Cowen 등 주요 월가 투자은행들이 2027년 탑픽(Top Pick)으로 아마존을 선정하며 목표주가를 상향 조정했습니다. 이는 생성형 AI 트렌드 속에서 AWS의 경쟁력이 재평가받고 있으며, 주가 상승 여력이 충분하다는 시장의 기대를 반영합니다."
       },
       {
-        "title": "테크 시장 변동성 속 견조한 상대적 아웃퍼폼 기록",
-        "detail": "최근 전반적인 테크 스탁 슬럼프 국면에서도 애플, 알파벳과 함께 하방 경직성을 보이며 뚜렷한 주가 회복력과 상승 흐름을 나타냈습니다. 이는 강력한 펀더멘털과 다각화된 사업 포트폴리오가 시장의 신뢰를 얻고 있음을 보여줍니다."
+        "title": "차세대 에너지 인프라(원자력) 확보 추진",
+        "detail": "아마존이 지원하는 차세대 원자력 기업 X-energy가 텍사스 석유화학 콤플렉스 인근에 소형 원전 건설을 추진하고 있습니다. 이는 급증하는 AI 데이터센터 전력 수요를 안정적으로 확보하고 친환경 에너지를 선점하기 위한 전략적 행보로 평가받습니다."
       }
     ],
     "key_risks": [
       {
-        "title": "거대 AI 인프라 투자 비용에 따른 단기 마진 압박 우려",
-        "detail": "생성형 AI 및 클라우드 데이터센터 확장 경쟁이 격화되면서 대규모 자본적 지출(CapEx)이 지속될 경우 단기적인 현금 흐름 및 수익성에 부담을 줄 수 있습니다. 향후 투자 대비 실질적인 클라우드 및 AI 수익화 속도를 면밀히 모니터링해야 합니다."
+        "title": "빅테크 간 AI 인프라 투자 경쟁에 따른 비용 부담",
+        "detail": "마이크로소프트, 구글, 메타 등과의 치열한 AI 데이터센터 및 인프라 구축 경쟁으로 인해 자본적 지출(CapEx)이 급증하고 있습니다. 단기적으로는 현금 흐름 압박 및 투자 대비 수익률(ROI)에 대한 시장의 검증 요구가 리스크로 작용할 수 있습니다."
       },
       {
-        "title": "글로벌 규제 환경 및 거시경제 불확실성",
-        "detail": "글로벌 이커머스 및 광고 시장은 거시경제 소비 심리에 민감하게 반응하며, 반독점 및 데이터 프라이버시와 관련된 규제 리스크가 상존합니다. 거시 침체 시 소매 부문의 마진 둔화가 전체 실적에 변동성을 확대할 수 있습니다."
+        "title": "이커머스 본업의 경기 민감도",
+        "detail": "글로벌 소비 경기 둔화나 인플레이션 압력이 지속될 경우, 핵심 사업인 소매 및 이커머스 매출 성장세가 둔화될 수 있습니다. 이는 고마진 사업으로의 이익 믹스 개선 속도를 일시적으로 제어하는 요인이 됩니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "AWS 기반의 AI 스택 확장 및 클라우드 가속화",
-        "detail": "기업들의 클라우드 전환과 AI 인프라 수요가 급증하는 가운데, AWS는 컴퓨팅, 스토리지, 머신러닝 서비스를 아우르는 통합 생태계를 통해 고마진 성장을 지속하고 있습니다. Wedbush 등 주요 기관은 아마존이 확장되는 AI 스택의 최대 수혜주가 될 것으로 평가하고 있습니다."
+        "title": "AWS를 중심의 생성형 AI 및 클라우드 수요 폭발",
+        "detail": "기업들의 클라우드 전환과 AI 모델 학습·추론 수요가 급증함에 따라 AWS의 성장 가속화가 기대됩니다. 맞춤형 AI 칩(Trainium, Inferentia)과 베드락(Bedrock) 서비스를 통해 고마진 클라우드 생태계 지배력을 더욱 공고히 하고 있습니다."
       },
       {
-        "title": "광고 및 구독 서비스 등 고마진 사업 포트폴리오 다각화",
-        "detail": "플랫폼 트래픽을 기반으로 한 디지털 광고 사업과 Amazon Prime 구독 모델은 전통 소매업 대비 월등히 높은 이익률을 기록하며 전사 마진 구조를 지속적으로 개선하고 있습니다. 제3자 셀러 프로그램과 연계된 부가 서비스 역시 강력한 락인(Lock-in) 효과를 창출합니다."
+        "title": "고수익 디지털 광고 및 구독 서비스 확장",
+        "detail": "아마존 플랫폼 내 검색 광고와 동영상 스트리밍(Prime Video) 광고 인벤토리가 빠르게 확대되면서 고마진 광고 수익이 전사 마진율 개선을 주도하고 있습니다. 프라임 멤버십 기반의 탄탄한 충성 고객층이 이러한 선순환 구조를 뒷받침합니다."
       }
     ],
     "multiple_expansion": {
       "verdict": "상승 (높은 멀티플 정당화 가능)",
       "score": "높음",
-      "summary": "현재 PER 20.66배, PEG 0.89배로 역사적 평균 및 성장성 대비 합리적인 밸류에이션 구간에 위치해 있습니다. 견조한 ROE(27.42%)와 AWS의 구조적 성장, AI 인프라 수혜 기대감이 결합되어 프리미엄 멀티플을 정당화하고 있습니다.",
+      "summary": "현재 Forward PER 23.5배 및 PEG 0.88의 수치는 과거 역사적 밸류에이션 평균 대비 매력적인 구간입니다. AWS의 AI 모멘텀과 광고 사업의 고마진 성장이 구조적으로 이어지면서 프리미엄 멀티플을 정당화하고 있습니다.",
       "catalysts": [
-        "과거 평균 대비 매력적인 포워드 밸류에이션 및 0.89의 낮은 PEG 비율",
-        "고마진 사업부(AWS 및 광고)의 가파른 이익 기여도 확대",
-        "월가 애널리스트 95% 이상의 강력 매수 의견 및 평균 목표주가($326.67) 대비 높은 상승 여력"
+        "AWS를 통한 생성형 AI 시장의 가시적 실적 기여",
+        "광고 및 구독 등 고마진 사업 비중 확대에 따른 영업이익률 개선",
+        "주요 애널리스트들의 지속적인 목표주가 상향 및 강력한 매수 의견 비중(95.2%)"
       ],
-      "watch_out": "AI 관련 대규모 자본 지출 대비 클라우드 매출 성장률이 시장 기대치를 하회하거나, 거시경제 악화로 소매 소비가 급감하여 전사 실적 모멘텀이 둔화될 경우"
+      "watch_out": "AI 관련 대규모 투자 대비 클라우드 매출 성장세가 기대에 미치지 못하거나, 글로벌 경기 침체로 이커머스 이익이 급감할 경우 밸류에이션 디레이팅이 발생할 수 있습니다."
     },
     "investment_thesis": {
-      "short_term": "연말 쇼핑 시즌 실적 모멘텀과 월가 리포트의 우호적인 목표가 상향 흐름을 바탕으로 안정적인 주가 우상향이 기대됩니다.",
-      "long_term": "AWS를 축으로 한 AI 생태계 주도권 강화와 고마진 광고·구조적 이커머스 효율화를 통해 장기적인 기업 가치 극대화가 가능합니다.",
-      "strategy": "현재가($255.53) 부근은 적정주가 및 PEG 기준 매력적인 분할 매수 구간이며, AWS 매출 성장률과 자본적 지출(CapEx) 효율성을 핵심 지표로 모니터링해야 합니다."
+      "short_term": "연말 쇼핑 시즌 실적 모멘텀과 월가 주요 기관의 탑픽 선정 효과가 주가 하방을 탄탄하게 지지할 것입니다.",
+      "long_term": "AI 인프라 패권을 쥔 AWS의 구조적 성장과 광고 사업의 마진 레버리지가 기업 가치를 한 단계 더 도약시킬 것입니다.",
+      "strategy": "조정 시 분할 매수 관점을 유지하며, AWS의 매출 성장률과 CapEx 대비 수익성(ROIC) 변화를 핵심 모니터링 지표로 활용합니다."
     },
     "generated_by": "Gemini API (gemini-flash-lite-latest)",
     "sec_filings": [
@@ -536,46 +536,46 @@
     ],
     "news_en": [
       {
-        "title": "Amazon.com Should Benefit From Expanding Artificial Intelligence Stack, Wedbush Says",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-benefit-expanding-artificial-160707740.html",
-        "date": "2026-12-07"
+        "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+        "date": "2026-12-12"
       },
       {
-        "title": "IBM Well Positioned to Benefit From Transition to Post-Quantum Cryptography, Wedbush Says",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-well-positioned-benefit-transition-154748131.html",
-        "date": "2026-12-07"
+        "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
+        "date": "2026-12-12"
       },
       {
-        "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump",
-        "publisher": "Barrons.com",
-        "url": "https://www.barrons.com/articles/amazon-apple-alphabet-tech-stocks-6d7aab3a?siteid=yhoof2&yptr=yahoo",
-        "date": "2026-12-07"
+        "title": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant—and it would go next to a Texas petrochemical complex",
+        "publisher": "Fortune",
+        "url": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html",
+        "date": "2026-12-12"
       },
       {
-        "title": "Blue Origin aims for 10,000 federally licensed rocket launches by 2035",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/blue-origin-aims-for-10000-federally-licensed-rocket-launches-by-2035-152322848.html",
-        "date": "2026-12-07"
+        "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+        "publisher": "Stocktwits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+        "date": "2026-12-12"
       },
       {
-        "title": "Oracle Has Lofty AI Ambitions but a Potential $120 Billion Problem Hanging Over the Stock",
-        "publisher": "Barrons.com",
-        "url": "https://www.barrons.com/articles/oracle-stock-ai-spending-be7d7ac2?siteid=yhoof2&yptr=yahoo",
-        "date": "2026-12-07"
+        "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/",
+        "date": "2026-12-12"
       },
       {
-        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
-        "date": "2026-12-07"
+        "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html",
+        "date": "2026-12-12"
       },
       {
-        "title": "Amazon.com, Inc. (AMZN) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
+        "title": "Amazon (AMZN) Exceeds Market Returns: Some Facts to Consider - Yahoo Finance",
         "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHlnelcySDhTZjlDUFUxSDcwMnBjZEdOcEY1MjN4a3IzRUtSUFN1WDdmSERVWEQxYWpjUmV6ZkRWTWF4NC02SWZ4TjlzbEE1VHdQcUVxbGlJcm5NbW1lYXF2TjdtRjlWXzRRdEpQckhEQ2FlTW9NMFZzQjkxdHB4enllM2EzM2tJaVhCTzk2X25mM3M4d25jYm9nZw?oc=5",
-        "date": "Mon, 07 Dec 2026"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmxkU21pbFhuenlfTzZjRlplWlFLWU1HNDNXeHVKRk93RFRSWXFpRGFoVklpR3BjeE83Ym1DR01QaWVsVEdqWWxnVExyNmpnd3pMQW1RYWJUbWtzekd5c21pVTh0clVHbUZ1RUFGN3N6c0h3a0MtRzAzUW1lZC01SHh0S1Y2cDA0R0ZkQ3RqQjF3Tll2MHd1c0gtTl9KQ0hl?oc=5",
+        "date": "Fri, 11 Dec 2026"
       },
       {
         "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects - TradingView",
@@ -592,12 +592,6 @@
         "date": "Fri, 27 Nov 2026"
       },
       {
-        "title": "넷플릭스(NFLX), 1년 사이 주가 '반토막'...빅테크 공세에 부진 - 코인리더스",
-        "publisher": "코인리더스",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GQkxNTlNQei1wMEhXU1pSOUEyb2tPd08tbnZZYS1McHBuNGVXUmtLUUx3ZjBRU2pDZGpKRVJKMXFwZ3ptYi1zdUpR?oc=5",
-        "date": "Mon, 05 Oct 2026"
-      },
-      {
         "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 하락 3.50%에 10월22일: 핵심 원인 공개 - TradingKey",
         "publisher": "TradingKey",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWZVWXdiZ3NxV0oyRDA4RUZMMzVjWFg4c0s5a2VCNnM5M2ZuNUxKZU5BTVlWTGVuNGtZdTh4endNV3BOQnBGOE5LREFPcmowZTVoblhiUHBhLTI4SXlWRHN4RmEzWHhRRXBtT1d5aUJWMm80VGs2UEhpWWtEVzFsTjVZT1Fvb01td3RkQ3J1TQ?oc=5",
@@ -610,37 +604,48 @@
         "date": "Mon, 02 Nov 2026"
       },
       {
+        "title": "Amazon.com Inc (AMZN) 주식 움직였습니다 상승 4.50%에 7월30일: 핵심 원인 공개 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObm51NGJydG0xZE1VNXJRZjZBdndad1lqR1dnek9fSUZLcTVBb1E0b2p4Q01YMXpaZllIenBtWXAyMkcxaHkwN0JiRXhWLUNidklnV0Z6V3JWTGd1bFExeTc4YmVlazNiV0Vnc25vcXhfZUp0TEtUY0RTRHhMRV9Sai1SZ01tYzVfeXhzRFJWQQ?oc=5",
+        "date": "Thu, 30 Jul 2026"
+      },
+      {
         "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 상승 7.24%에 11월4일: 전체 분석 - TradingKey",
         "publisher": "TradingKey",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRFdSSnFSY2NlZVJjd1hITEkwSkh3M0VhR1EzZExCSC1XV0xPeFdwaERudzRHMUNqaVN4M0c5cTQ3OXp4SWRaQWd2emFXYm5wVUNhUmp5a3dHOGI4aG5kTmcxRFZfcE5KT0Jjd0Ezc1RmWm92UTBkSDM1aWhIY2FRb1piQVU0ZUZFSk54TnUtNA?oc=5",
         "date": "Wed, 04 Nov 2026"
       },
       {
-        "title": "Amazon.com Inc (AMZN) 주식 움직였습니다 상승 4.50%에 7월30일: 핵심 원인 공개 - TradingKey",
+        "title": "Amazon.com Inc (AMZN) 주식 시작했습니다 하락 3.81%에 10월29일: 변동 원인 - TradingKey",
         "publisher": "TradingKey",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObm51NGJydG0xZE1VNXJRZjZBdndad1lqR1dnek9fSUZLcTVBb1E0b2p4Q01YMXpaZllIenBtWXAyMkcxaHkwN0JiRXhWLUNidklnV0Z6V3JWTGd1bFExeTc4YmVlazNiV0Vnc25vcXhfZUp0TEtUY0RTRHhMRV9Sai1SZ01tYzVfeXhzRFJWQQ?oc=5",
-        "date": "Thu, 30 Jul 2026"
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTlZbnVoNW9tOFNWYXIxUFlrV3A3MHlkdm1pZXhGb0lJSHplZkR1VmpfSXI1bldvZ2VhRVh3WU84OXhPNlpFQWVpNEhGWmNQc0xKSFFzam5OTDFaUk5nVDBMQzZxb3ppN1Q5bXZBMVZXNkcyQ2R5YmdWcVVsZHVsNTdnVml0cVFUSjNhRFprMA?oc=5",
+        "date": "Thu, 29 Oct 2026"
       }
     ]
   },
   "notion_published": false,
   "notion_url": null,
   "review": {
-    "status": "pass",
-    "reviewed_at": "2026-12-08 01:12 KST",
-    "reviewer": "Gemini API (gemini-flash-lite-latest) + Rule Engine",
-    "summary": "제시된 AMZN 리포트는 정량 지표와 정성적 분석 내용이 일치하며, 밸류에이션 및 재무 비율 계산에 중대한 오류나 모순이 없어 배포 가능한 상태입니다.",
-    "source_verification": "수집된 SEC 공시, 주가 및 펀더멘털 지표(PER, ROE, PEG 등)가 리포트 내 항목들과 정확히 부합하며, TD Cowen 및 Wedbush 등의 시장 뉴스와 전망이 타당하게 반영되었습니다.",
+    "status": "warn",
+    "reviewed_at": "2026-12-12 20:40 KST",
+    "reviewer": "Gemini API (gemini-4-hydrogen) + Rule Engine",
+    "summary": "주요 밸류에이션 및 재무 지표와 스코어카드 수치는 전반적으로 일관되게 반영되었으나, 일부 정성 서술에서 출처 근거가 불명확한 기관명 인용과 수익성 관련 표현의 모순이 확인되었습니다. 배포 전 해당 문구의 수정 및 보완을 권장합니다.",
+    "source_verification": "원자력(X-energy) 관련 이슈와 핵심 정량 지표는 수집된 뉴스 및 금융 데이터 출처와 일치하나, 2027년 탑픽 선정과 관련해 수집된 뉴스(Dan Ives)와 다른 투자은행(J.P. Morgan, TD Cowen)이 인용되어 근거 확인이 필요합니다.",
     "issues": [
       {
-        "severity": "low",
-        "section": "step3_analyst_estimates",
-        "detail": "향후 EPS 흑자 전환 또는 수익성 추정치 변동 폭에 대한 주의사항이 언급되어 있으나, 전반적인 밸류에이션 및 성장성 지표는 안정적입니다."
+        "severity": "medium",
+        "section": "qualitative.recent_issues",
+        "detail": "수집된 뉴스 목록에는 Dan Ives의 2027년 추천 종목 언급만 존재하나, 리포트 본문에는 근거 출처에 없는 'J.P. Morgan, TD Cowen'의 2027년 탑픽 선정 및 목표주가 상향 내용이 서술되어 환각(근거 부족) 소지가 있습니다."
+      },
+      {
+        "severity": "medium",
+        "section": "step_summaries.step3_analyst_estimates",
+        "detail": "아마존은 이미 현재 PER 20.4배, ROE 27.42%를 기록 중인 흑자 기업임에도 'EPS 흑자 전환'을 확인할 필요가 있다고 서술되어 정량 지표와 모순됩니다."
       },
       {
         "severity": "low",
-        "section": "step9_roic",
-        "detail": "ROIC(13.06%)가 경쟁력 있는 기업 구간에 위치한다는 점이 명시되어 있으며, 투자 시 참고할 만한 수준의 경미한 주의 포인트입니다."
+        "section": "qualitative.multiple_expansion",
+        "detail": "향후 1년(FY Next +1Y) EPS 예상 성장률이 -16.44%로 역성장이 예상되며 Forward PER(23.5배)이 현재 PER(20.4배)보다 높게 형성되어 있으나, 정성 평가에서는 단기 이익 감소 전망에 대한 언급이 누락되어 있습니다."
       }
     ]
   }

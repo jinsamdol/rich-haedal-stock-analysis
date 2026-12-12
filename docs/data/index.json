@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-12 20:26 KST",
+  "updated_at": "2026-12-12 20:38 KST",
   "reports": [
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "name_ko": "아마존",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "currency": "USD",
+      "current_price": 252.39,
+      "market_cap_usd_b": 2729.13,
+      "generated_at": "2026-12-12 20:38 KST",
+      "scorecard": {
+        "pass": 7,
+        "warn": 2,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 20.4,
+      "forward_pe": 23.5,
+      "peg": 0.88,
+      "roe_pct": 27.42,
+      "roic_pct": 13.06,
+      "target_price": 326.65,
+      "target_upside_pct": 29.42,
+      "graham_price": 723.77,
+      "one_liner": "압도적인 클라우드(AWS)와 이커머스 생태계를 바탕으로 AI 인프라 수혜를 극대화하는 글로벌 플랫폼 지배자",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "GEV",
       "name": "GE Vernova Inc.",
@@ -694,35 +723,6 @@
       "target_upside_pct": 45.79,
       "graham_price": 1362129.74,
       "one_liner": "글로벌 AI 전력망 호황과 변압기 증설 효과로 ROIC 60%대의 독보적 경제적 해자를 입증하는 전력기기 선도기업",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "name_ko": "아마존",
-      "sector": "Consumer Cyclical",
-      "industry": "Internet Retail",
-      "currency": "USD",
-      "current_price": 255.53,
-      "market_cap_usd_b": 2763.19,
-      "generated_at": "2026-12-08 01:11 KST",
-      "scorecard": {
-        "pass": 7,
-        "warn": 2,
-        "fail": 0,
-        "neutral": 0,
-        "total": 9
-      },
-      "pe": 20.66,
-      "forward_pe": 23.77,
-      "peg": 0.89,
-      "roe_pct": 27.42,
-      "roic_pct": 13.06,
-      "target_price": 326.67,
-      "target_upside_pct": 27.84,
-      "graham_price": 723.55,
-      "one_liner": "클라우드(AWS)와 압도적인 이커머스 인프라를 바탕으로 AI 생태계 확장을 주도하는 글로벌 빅테크 혁신 기업",
       "notion_published": false,
       "notion_url": null
     },
