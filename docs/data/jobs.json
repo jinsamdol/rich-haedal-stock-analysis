@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-12 20:11 KST",
+  "updated_at": "2026-12-12 20:27 KST",
   "jobs": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "status": "success",
+      "reason": "정량 지표(USD 통화, 상승·하락 여력 계산, 스코어카드 집계)와 정성 서술 간 중대한 수치 모순은 발견되지 않았으나, 익년 EPS 역성장 전망에 따른 Forward PER 상승 해석과 일부 뉴스·시점 근거 검증이 필요해 'warn'으로 판정합니다.",
+      "updated_at": "2026-12-12 20:27 KST"
+    },
     {
       "ticker": "NVDA",
       "name": "엔비디아",
@@ -14,13 +21,6 @@
       "status": "success",
       "reason": "정량 지표와 정성 서술이 전반적으로 긴밀하게 일치하며 출처 뉴스 기반의 신뢰도가 높으나, 실적 발표 회계연도 표기 및 선행 지표 산출 기준에 대한 확인이 필요합니다.",
       "updated_at": "2026-12-12 20:08 KST"
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "status": "error",
-      "reason": "배포 전 자동 검토(Gemini/규칙)에서 오류가 발견되어 차단됨: [qualitative.recent_issues / key_risks / investment_thesis] 제공된 뉴스 목록(news_titles) 및 정량 지표에 없는 '2026년 12월 초', JP모건(중립 하향·수주 정점), 로스차일드($590), 에버코어 ISI($1,350), 번스타인($1,298), BMO 캐피털($1,200→$1,075), 단기 18% 하락, 7월 2분기 실적 하회 및 6% 이상 하락 등의 구체적 사실이 단정적으로 서술되어 환각 또는 출",
-      "updated_at": "2026-12-12 20:05 KST"
     },
     {
       "ticker": "WDC",

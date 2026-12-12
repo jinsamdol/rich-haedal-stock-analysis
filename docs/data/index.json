@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-12 20:10 KST",
+  "updated_at": "2026-12-12 20:26 KST",
   "reports": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "name_ko": null,
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "currency": "USD",
+      "current_price": 684.93,
+      "market_cap_usd_b": 181.29,
+      "generated_at": "2026-12-12 20:26 KST",
+      "scorecard": {
+        "pass": 7,
+        "warn": 2,
+        "fail": 0,
+        "neutral": 0,
+        "total": 9
+      },
+      "pe": 17.97,
+      "forward_pe": 26.31,
+      "peg": 0.98,
+      "roe_pct": 103.54,
+      "roic_pct": 26.79,
+      "target_price": 1121.0,
+      "target_upside_pct": 63.67,
+      "graham_price": 2229.74,
+      "one_liner": "발전·송배전·재생에너지를 아우르는 글로벌 전력 인프라 핵심 기업이자, 높은 ROE·ROIC 해자를 바탕으로 에너지 전환 수요를 흡수하는 우량 산업주.",
+      "notion_published": false,
+      "notion_url": null
+    },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
@@ -143,35 +172,6 @@
       "target_upside_pct": 85.37,
       "graham_price": 406.66,
       "one_liner": "AI 메모리 및 초고단 3D NAND 공정의 핵심인 식각·증착 장비 시장을 지배하는 초우량 장비주",
-      "notion_published": false,
-      "notion_url": null
-    },
-    {
-      "ticker": "GEV",
-      "name": "GEV",
-      "name_ko": null,
-      "sector": "N/A",
-      "industry": "N/A",
-      "currency": "USD",
-      "current_price": 731.42,
-      "market_cap_usd_b": null,
-      "generated_at": "2026-12-08 15:52 KST",
-      "scorecard": {
-        "pass": 6,
-        "warn": 2,
-        "fail": 0,
-        "neutral": 1,
-        "total": 9
-      },
-      "pe": 19.19,
-      "forward_pe": 28.21,
-      "peg": 1.06,
-      "roe_pct": 103.54,
-      "roic_pct": 26.79,
-      "target_price": 1125.0,
-      "target_upside_pct": 53.81,
-      "graham_price": 2229.71,
-      "one_liner": "글로벌 전력망 및 가스터빈 시장을 지배하는 에너진 전환의 핵심 주역",
       "notion_published": false,
       "notion_url": null
     },
