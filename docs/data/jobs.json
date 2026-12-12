@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-11 00:57 KST",
+  "updated_at": "2026-12-12 20:05 KST",
   "jobs": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "status": "error",
+      "reason": "배포 전 자동 검토(Gemini/규칙)에서 오류가 발견되어 차단됨: [qualitative.recent_issues / key_risks / investment_thesis] 제공된 뉴스 목록(news_titles) 및 정량 지표에 없는 '2026년 12월 초', JP모건(중립 하향·수주 정점), 로스차일드($590), 에버코어 ISI($1,350), 번스타인($1,298), BMO 캐피털($1,200→$1,075), 단기 18% 하락, 7월 2분기 실적 하회 및 6% 이상 하락 등의 구체적 사실이 단정적으로 서술되어 환각 또는 출",
+      "updated_at": "2026-12-12 20:05 KST"
+    },
     {
       "ticker": "WDC",
       "name": "Western Digital Corporation",
@@ -21,13 +28,6 @@
       "status": "success",
       "reason": "전반적인 재무 데이터와 정성 분석 간 모순이 없으며, 제시된 밸류에이션 및 수익성 지표가 출처와 정확히 일치하여 배포하기에 적합합니다.",
       "updated_at": "2026-12-10 23:27 KST"
-    },
-    {
-      "ticker": "GEV",
-      "name": "GEV",
-      "status": "success",
-      "reason": "제공된 GEV 리포트는 정량적 지표와 정성적 분석 간의 모순이 없으며, 수집된 뉴스 및 공시 데이터와 잘 부합하여 배포 가능한 상태입니다.",
-      "updated_at": "2026-12-08 15:55 KST"
     },
     {
       "ticker": "329180.KS",
