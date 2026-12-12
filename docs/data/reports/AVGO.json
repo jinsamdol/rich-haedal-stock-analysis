@@ -1,6 +1,6 @@
 {
   "ticker": "AVGO",
-  "generated_at": "2026-12-08 01:10 KST",
+  "generated_at": "2026-12-12 20:05 KST",
   "profile": {
     "short_name": "Broadcom Inc.",
     "long_name": "Broadcom Inc.",
@@ -9,11 +9,11 @@
     "industry": "Semiconductors",
     "website": "https://www.broadcom.com",
     "currency": "USD",
-    "current_price": 309.43,
-    "market_cap_usd_b": 1477.1,
+    "current_price": 350.8,
+    "market_cap_usd_b": 1674.59,
     "week52_high": 495.0,
     "week52_low": 278.0,
-    "beta": 1.47,
+    "beta": 1.46,
     "summary_en": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. The company operates in two segments: Semiconductor Solutions and Infrastructure Software. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, SAS & raid products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. The company also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, private AI, live recovery, application networking and security, application development and data services; mainframe software, such as AIOPS & automation, database & data management, DEVX & DEVOPS, cybersecurity & compliance management, beyond code programs, foundational & open mainframe solutions; cybersecurity, such as endpoint, network, information, application security, and identity & access management; enterprise software; and fc san management. Its products are used in various applications in enterprise and data center networking, including artificial intelligence networking and connectivity, home connectivity, set-top boxes, broadband access, telecommunication equipment, wireless device and base stations, data center servers and storage systems, factory automation, power generation and alternative energy systems, and electronic displays. Broadcom Inc. was founded in 1961 and is headquartered in Palo Alto, California."
   },
   "scorecard": {
@@ -27,16 +27,9 @@
     "step1_revenue": {
       "title": "1. 매출 성장·안정성",
       "status": "pass",
-      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 23.51%로 안정적인 성장 흐름을 유지하고 있습니다.",
-      "cagr_pct": 23.51,
+      "summary": "최근 5개년 연평균 매출 성장률(CAGR) 33.84%로 안정적인 성장 흐름을 유지하고 있습니다.",
+      "cagr_pct": 33.84,
       "history": [
-        {
-          "period": "FY 2021",
-          "revenue_usd_m": 27450.0,
-          "revenue_growth_pct": 14.91,
-          "net_income_usd_m": 6437.0,
-          "eps": 1.5
-        },
         {
           "period": "FY 2022",
           "revenue_usd_m": 33203.0,
@@ -66,11 +59,18 @@
           "eps": 4.77
         },
         {
+          "period": "FY 2026",
+          "revenue_usd_m": 106531.0,
+          "revenue_growth_pct": 66.75,
+          "net_income_usd_m": 45466.0,
+          "eps": 9.31
+        },
+        {
           "period": "TTM",
-          "revenue_usd_m": 89104.0,
-          "revenue_growth_pct": 48.69,
-          "net_income_usd_m": 38265.0,
-          "eps": 7.83
+          "revenue_usd_m": 106531.0,
+          "revenue_growth_pct": 66.75,
+          "net_income_usd_m": 45466.0,
+          "eps": 9.31
         }
       ]
     },
@@ -138,44 +138,44 @@
       ],
       "recent_actions": [
         {
-          "firm": "J.P. Morgan",
+          "firm": "Freedom Capital Markets",
           "rating": "Buy",
-          "action": "Reiterates",
-          "price_target": "$580",
-          "upside": "+87.31%",
-          "date": "Dec 7, 2026"
+          "action": "Maintains",
+          "price_target": "$510 → $465",
+          "upside": "+32.55%",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "firm": "Raymond James",
+          "rating": "Buy",
+          "action": "Maintains",
+          "price_target": "$475 → $453",
+          "upside": "+29.13%",
+          "date": "Dec 10, 2026"
         },
         {
           "firm": "Cantor Fitzgerald",
           "rating": "Buy",
           "action": "Reiterates",
-          "price_target": "$525",
-          "upside": "+69.55%",
-          "date": "Dec 5, 2026"
+          "price_target": "$525 → $600",
+          "upside": "+71.04%",
+          "date": "Dec 10, 2026"
         },
         {
           "firm": "Goldman Sachs",
           "rating": "Buy",
           "action": "Maintains",
-          "price_target": "$540 → $460",
-          "upside": "+48.56%",
-          "date": "Dec 4, 2026"
+          "price_target": "$460",
+          "upside": "+31.13%",
+          "date": "Dec 10, 2026"
         },
         {
-          "firm": "Bank of America Securities",
+          "firm": "Truist Financial",
           "rating": "Buy",
           "action": "Maintains",
-          "price_target": "$460",
-          "upside": "+48.56%",
-          "date": "Dec 4, 2026"
-        },
-        {
-          "firm": "Susquehanna",
-          "rating": "Buy",
-          "action": "Reiterates",
-          "price_target": "$490",
-          "upside": "+58.25%",
-          "date": "Dec 3, 2026"
+          "price_target": "$520 → $490",
+          "upside": "+39.68%",
+          "date": "Dec 10, 2026"
         }
       ]
     },
@@ -183,57 +183,52 @@
       "title": "3. 애널리스트 예상 실적",
       "status": "pass",
       "summary": "향후 매출과 EPS 모두 뚜렷한 성장이 예상됩니다.",
-      "eps_spread_pct": 25.8,
+      "eps_spread_pct": 30.7,
       "revenue_estimates": [
         {
           "period": "FY Current (0Y)",
-          "low_usd_m": 105543.0,
-          "avg_usd_m": 105966.18,
-          "high_usd_m": 106680.5,
-          "growth_pct": 65.87,
-          "num_analysts": 44
+          "low_usd_m": 171296.71,
+          "avg_usd_m": 179152.66,
+          "high_usd_m": 197214.0,
+          "growth_pct": 68.17,
+          "num_analysts": 36
         },
         {
           "period": "FY Next (+1Y)",
-          "low_usd_m": 161893.0,
-          "avg_usd_m": 174358.39,
-          "high_usd_m": 194141.0,
-          "growth_pct": 64.54,
-          "num_analysts": 49
+          "low_usd_m": 222362.45,
+          "avg_usd_m": 280089.42,
+          "high_usd_m": 309335.0,
+          "growth_pct": 56.34,
+          "num_analysts": 47
         }
       ],
       "eps_estimates": [
         {
           "period": "FY Current (0Y)",
           "low": 11.35,
-          "avg": 11.65,
+          "avg": 19.76,
           "high": 12.38,
-          "growth_pct": 70.86,
-          "num_analysts": 50
+          "growth_pct": 68.58,
+          "num_analysts": 0
         },
         {
           "period": "FY Next (+1Y)",
-          "low": 17.47,
-          "avg": 19.27,
-          "high": 22.44,
-          "growth_pct": 65.41,
-          "num_analysts": 50
+          "low": 24.71,
+          "avg": 30.69,
+          "high": 34.12,
+          "growth_pct": 55.32,
+          "num_analysts": 49
         }
       ]
     },
     "step4_per": {
       "title": "4. PER 수준 확인",
       "status": "pass",
-      "summary": "현재 PER 39.53배(Forward 16.06배)로 과거 평균(56.99배) 대비 합리적이거나 할인된 구간입니다.",
-      "current_pe": 39.53,
-      "forward_pe": 16.06,
-      "historical_avg_pe": 56.99,
+      "summary": "현재 PER 37.68배(Forward 11.29배)로 과거 평균(57.04배) 대비 합리적이거나 할인된 구간입니다.",
+      "current_pe": 37.68,
+      "forward_pe": 11.29,
+      "historical_avg_pe": 57.04,
       "history": [
-        {
-          "period": "FY 2021",
-          "pe": 34.0,
-          "forward_pe": 17.43
-        },
         {
           "period": "FY 2022",
           "pe": 17.07,
@@ -255,25 +250,25 @@
           "forward_pe": 44.02
         },
         {
+          "period": "FY 2026",
+          "pe": 34.24,
+          "forward_pe": 18.77
+        },
+        {
           "period": "Current",
-          "pe": 39.52,
-          "forward_pe": 17.86
+          "pe": 37.68,
+          "forward_pe": 17.76
         }
       ]
     },
     "step5_peg_dividend": {
       "title": "5. PEG (성장주) / 배당수익률 확인",
       "status": "pass",
-      "summary": "현재 PEG 0.25로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
-      "current_peg": 0.25,
-      "dividend_yield_pct": 0.84,
-      "dividend_ttm_raw": "2.60 (0.84%)",
+      "summary": "현재 PEG 0.22로 합리적 기준(PEG ≤ 1.0)을 충족하며 성장성 대비 매력적인 밸류에이션입니다.",
+      "current_peg": 0.22,
+      "dividend_yield_pct": 0.82,
+      "dividend_ttm_raw": "2.60 (0.74%)",
       "history": [
-        {
-          "period": "FY 2021",
-          "peg": 1.23,
-          "dividend_yield": 2.81
-        },
         {
           "period": "FY 2022",
           "peg": 0.69,
@@ -295,96 +290,96 @@
           "dividend_yield": 0.66
         },
         {
-          "period": "Current",
+          "period": "FY 2026",
           "peg": 0.31,
-          "dividend_yield": 0.84
+          "dividend_yield": 0.82
+        },
+        {
+          "period": "Current",
+          "peg": 0.37,
+          "dividend_yield": 0.82
         }
       ]
     },
     "step6_fair_value": {
       "title": "6. 적정 주가 자료 확인",
       "status": "pass",
-      "summary": "애널리스트 평균 목표주가 $516.62 (현재가 대비 +67.0%)로 상승 여력이 확인됩니다.",
+      "summary": "애널리스트 평균 목표주가 $503.98 (현재가 대비 +43.7%)로 상승 여력이 확인됩니다.",
       "analyst_target": {
-        "low": 398.47,
-        "average": 516.62,
-        "median": 515.0,
-        "high": 660.0,
-        "upside_pct": 66.96,
+        "low": 350.0,
+        "average": 503.98,
+        "median": 500.0,
+        "high": 690.0,
+        "upside_pct": 43.67,
         "num_analysts": 47
       },
       "dcf": {
         "available": true,
-        "fair_value": 237.98,
+        "fair_value": 253.78,
         "assumptions": {
-          "fcf_ttm_usd_b": 30.6,
+          "fcf_ttm_usd_b": 32.39,
           "growth_rate_used_pct": 25.0,
           "wacc_pct": 9.5,
           "terminal_growth_pct": 3.0
         },
         "note": "5년 FCF 성장률 25.0% (보수적 상한 25%), 할인율(WACC) 9.5%, 영구성장률 3.0% 가정",
-        "upside_pct": -23.09
+        "upside_pct": -27.66
       },
       "financial_health": {
         "grade": "강함",
-        "debt_to_equity": 0.6,
-        "current_ratio": 2.5,
-        "fcf_margin_pct": 34.3
+        "debt_to_equity": 0.51,
+        "current_ratio": 2.94,
+        "fcf_margin_pct": 30.4
       }
     },
     "step7_graham": {
       "title": "7. 벤저민 그레이엄 적정 주가 공식",
       "status": "pass",
-      "summary": "그레이엄 적정 주가($457.92) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($309.43) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
+      "summary": "그레이엄 적정 주가($544.63) (장기 성장률 보수적 상한 25% 적용)가 현재 주가($350.80) 이상으로 가치투자 공식 기준 저평가 구간입니다.",
       "pe_basis_label": "현재 PER(TTM)",
-      "pe_used": 39.53,
-      "current_price": 309.43,
+      "pe_used": 37.68,
+      "current_price": 350.8,
       "method1_geom_avg": {
         "available": true,
-        "growth_pct": 68.11,
+        "growth_pct": 61.81,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 457.92,
-        "upside_pct": 47.99,
+        "fair_price": 544.63,
+        "upside_pct": 55.25,
         "inputs": [
           {
             "period": "FY Current (0Y)",
-            "growth_pct": 70.86
+            "growth_pct": 68.58
           },
           {
             "period": "FY Next (+1Y)",
-            "growth_pct": 65.41
+            "growth_pct": 55.32
           }
         ],
         "source": "StockAnalysis / Yahoo Finance 향후 EPS 성장률 기하평균"
       },
       "method2_finviz_5y": {
         "available": true,
-        "growth_pct": 64.48,
+        "growth_pct": 51.12,
         "growth_used_pct": 25.0,
         "capped": true,
         "fair_per": 58.5,
-        "fair_price": 457.92,
-        "upside_pct": 47.99,
+        "fair_price": 544.63,
+        "upside_pct": 55.25,
         "source": "Finviz 향후 5년 EPS 예상 성장률 (EPS next 5Y)"
       }
     },
     "step8_roe": {
       "title": "8. ROE (자기자본이익률)",
       "status": "pass",
-      "summary": "현재 ROE 44.25% (기간 평균 37.47%), 부채비율 0.6로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
-      "current_roe_pct": 44.25,
-      "avg_roe_pct": 37.47,
-      "std_roe_pct": 15.27,
-      "debt_to_equity": 0.6,
+      "summary": "현재 ROE 46.93% (기간 평균 41.14%), 부채비율 0.51로 워런 버핏 기준(ROE ≥ 15%, 안정적 재무)을 충족합니다.",
+      "current_roe_pct": 46.93,
+      "avg_roe_pct": 41.14,
+      "std_roe_pct": 15.01,
+      "debt_to_equity": 0.51,
       "distorted": false,
       "history": [
-        {
-          "period": "FY 2021",
-          "roe": 27.56,
-          "debt_to_equity": 1.61
-        },
         {
           "period": "FY 2022",
           "roe": 48.2,
@@ -406,24 +401,25 @@
           "debt_to_equity": 0.82
         },
         {
+          "period": "FY 2026",
+          "roe": 46.92,
+          "debt_to_equity": 0.51
+        },
+        {
           "period": "Current",
-          "roe": 44.25,
-          "debt_to_equity": 0.6
+          "roe": 46.92,
+          "debt_to_equity": 0.51
         }
       ]
     },
     "step9_roic": {
       "title": "9. ROIC (투하자본이익률)",
       "status": "pass",
-      "summary": "현재 ROIC 31.4% (기간 평균 22.55%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
-      "current_roic_pct": 31.4,
-      "avg_roic_pct": 22.55,
+      "summary": "현재 ROIC 35.18% (기간 평균 26.44%) → [경제적 해자 가능성이 높은 초우량 기업 (>20%)]",
+      "current_roic_pct": 35.18,
+      "avg_roic_pct": 26.44,
       "grade": "경제적 해자 가능성이 높은 초우량 기업 (>20%)",
       "history": [
-        {
-          "period": "FY 2021",
-          "roic": 15.57
-        },
         {
           "period": "FY 2022",
           "roic": 25.55
@@ -441,8 +437,12 @@
           "roic": 20.38
         },
         {
+          "period": "FY 2026",
+          "roic": 35.18
+        },
+        {
           "period": "Current",
-          "roic": 31.4
+          "roic": 35.18
         }
       ]
     }
@@ -459,56 +459,66 @@
   },
   "name_ko": "브로드컴",
   "qualitative": {
-    "one_liner": "AI 커스텀 칩(ASIC) 독점력과 VMware 소프트웨어 시너지를 바탕으로 압도적 캐시카우를 창출하는 핵심 반도체 거인",
-    "business_overview": "브로드컴은 고성능 AI 네트워킹, 맞춤형 반도체(ASIC) 솔루션 및 VMware 중심의 인프라 소프트웨어를 제공하는 글로벌 초우량 기술 기업입니다. 구글 등 글로벌 빅테크와의 협력을 통한 맞춤형 AI 칩 설계와 독보적인 이더넷 네트워킹 기술을 바탕으로 높은 이익률을 달성하고 있으며, 안정적인 고정 매출 구조를 확립하고 있습니다.",
+    "one_liner": "커스텀 AI 반도체(ASIC)와 데이터센터 네트워킹의 압도적 지배력에 VMware 소프트웨어 캐시카우를 더한 독점적 인프라 제국",
+    "business_overview": "브로드컴은 구글, 메타 등 빅테크의 맞춤형 AI 가속기(XPU/ASIC)와 고성능 이더넷 스위치·라우팅 칩을 설계·공급하는 하드웨어 솔루션과 VMware 인수 기반의 프라이빗 클라우드 인프라 소프트웨어를 영위합니다. 데이터센터 네트워킹과 무선 통신 반도체에서 독점적 지위를 확보하고 있으며, 반복 구독 매출 중심의 소프트웨어 비즈니스를 통해 높은 수익성과 현금 창출력을 입증하고 있습니다.",
     "recent_issues": [
       {
-        "title": "빅테크 AI 맞춤형 칩(ASIC) 및 네트워킹 실적 폭발적 성장",
-        "detail": "엔비디아 의존도를 낮추려는 빅테크 기업들의 탈(脫)엔비디아 동맹 기조 속에서 브로드컴의 맞춤형 AI 반도체 수주와 AI 네트워킹 장비 매출이 전년 대비 200% 이상 급증하며 강력한 실적 성장을 견인하고 있습니다."
+        "title": "FY2026 4분기 어닝 서프라이즈 및 AI 가이던스 상향",
+        "detail": "예상을 상회하는 회계연도 4분기 실적 발표와 함께 AI 네트워킹 및 커스텀 실리콘 수요 폭증에 따른 장기 가이던스를 대폭 상향하며 주가가 8~9% 이상 급등했습니다. 구글, 앤트로픽, 오픈AI 등 주요 빅테크의 맞춤형 실리콘 수요가 2028년까지 견고하게 확보되면서 월가의 목표주가 상향이 잇따르고 있습니다."
       },
       {
-        "title": "반도체 섹터 단기 변동성 및 매크로 우려에 따른 주가 조정",
-        "detail": "미 연준 금리 결정을 앞둔 경계감과 경쟁사 주가 변동성 확대 등 거시적 기술주 조정 여파로 단기 주가 변동성이 커졌으나, 증권사 애널리스트들은 매수 의견과 높은 목표주가를 유지하고 있습니다."
+        "title": "개방형 이더넷 생태계 강조와 엔비디아 NVLink 견제",
+        "detail": "브로드컴 경영진은 엔비디아의 폐쇄형 NVLink 생태계를 '고비용 락인 구조'로 지적하며 오픈 아키텍처 기반의 고성능 울트라 이더넷 콘소시엄(UEC) 전환을 강력히 주도하고 있습니다. 이는 하이퍼스케일러들이 단일 벤더 종속에서 벗어나 브로드컴의 개방형 네트워킹 칩을 대안으로 채택하도록 유도하는 핵심 전략입니다."
       }
     ],
     "key_risks": [
       {
-        "title": "빅테크 기업의 AI 캡엑스(CapEx) 투자 속도 조절",
-        "detail": "주요 빅테크 고객사들의 AI 인프라 투자 집행이 지연되거나 투자 규모가 축소될 경우, 맞춤형 칩 및 네트워킹 매출 성장세가 단기적으로 둔화될 수 있습니다."
+        "title": "빅테크 AI Capex 둔화 및 데이터센터 전력·금융 병목",
+        "detail": "짐 크레이머 등 시장 일각에서 제기하듯 AI 인프라 확장이 전력 수급 한계와 자금 조달 장벽에 부딪혀 빅테크의 설비투자(Capex)가 일시 조정될 경우 수주 모멘텀이 둔화될 수 있습니다."
       },
       {
-        "title": "VMware 인수 후 고마진 구독 모델 전환 리스크 및 부채 관리",
-        "detail": "VMware 라이선스의 영구 방식에서 구독형 모델로의 전환 과정에서 고객 이탈이 발생하거나, M&A 과정에서 발생한 부채 부담이 효율적으로 관리되지 못할 경우 재무적 부담으로 작용할 수 있습니다."
+        "title": "특정 고객사(구글·애플 등) 편중 및 VMware 가격 인상 저항",
+        "detail": "커스텀 ASIC 매출의 상당 부분이 소수 하이퍼스케일러에 집중되어 있어 고객사의 아키텍처 내재화 전환 위험이 존재하며, VMware 라이선스 정책 개편에 따른 일부 기업 고객의 이탈 가능성이 상존합니다."
       }
     ],
     "growth_drivers": [
       {
-        "title": "빅테크 맞춤형 AI ASIC 반도체 및 이더넷 네트워킹 지배력",
-        "detail": "비용 효율성이 뛰어난 빅테크 전용 커스텀 AI 칩 시장에서 독점적 지위를 확보하고 있으며, 초고속 이더넷 스위칭 칩 수요 증가에 따른 지속적인 수혜가 기대됩니다."
+        "title": "빅테크 맞춤형 AI ASIC(커스텀 실리콘) 수요 폭발",
+        "detail": "엔비디아의 범용 GPU 대비 가성비와 전력 효율이 뛰어난 빅테크 맞춤형 가속기 수요가 급증함에 따라, 구글의 TPU 및 차세대 AI 기업들의 커스텀 칩 파트너로서 장기 수주 파이프라인을 독식하고 있습니다."
       },
       {
-        "title": "VMware 인수 시너지 본격화 및 소프트웨어 매출 고도화",
-        "detail": "VMware Cloud Foundation을 중심으로 한 인프라 소프트웨어 사업부의 고마진 구독형 매출 비중 확대를 통해 안정적인 현금흐름과 높은 영업이익률을 확보하고 있습니다."
+        "title": "800G/1.6T 차세대 AI 네트워킹 및 Tomahawk/Jericho 스위치 지배력",
+        "detail": "대규모 AI 클러스터 확장에 필수적인 초고속 데이터 전송 스위치 및 PCIe 브리지 시장에서 독보적인 기술 해자를 기반으로 네트워킹 부문 고마진 성장을 지속하고 있습니다."
+      },
+      {
+        "title": "VMware 구독 모델 전환 완료에 따른 소프트웨어 마진 극대화",
+        "detail": "VMware 인프라 소프트웨어의 클라우드 파운데이션 전환을 통해 장기 반복 매출(ARR)을 획기적으로 늘리고 전사 영업이익률을 60% 이상으로 끌어올리는 강력한 현금 엔진을 확보했습니다."
       }
     ],
     "multiple_expansion": {
       "verdict": "상승 (높은 멀티플 정당화 가능)",
       "score": "높음",
-      "summary": "Forward PER 16.06배 및 PEG 0.25 수준으로 실적 성장세 대비 매우 합리적인 밸류에이션 구간에 위치해 있습니다. ROIC 31.4%와 ROE 44.25%에 달하는 독보적인 경제적 해자를 감안할 때 프리미엄 멀티플 부과가 충분히 정당화됩니다.",
+      "summary": "현재 Trailing PER은 37.68배 수준이지만, 향후 폭발적인 이익 성장을 반영한 Forward PER은 11.29배, PEG는 0.22에 불과해 성장성 대비 극단적인 밸류에이션 매력을 보유하고 있습니다. ROIC 35% 이상의 압도적 경제적 해자와 30%가 넘는 5개년 매출 CAGR은 프리미엄 멀티플을 지속해서 정당화할 강력한 근거입니다.",
       "catalysts": [
-        "구글, 메타 등 빅테크와의 맞춤형 AI 반도체(ASIC) 장기 수주 계약 확대",
-        "VMware 고마진 구독형 매출 전환에 따른 이익률 대폭 개선",
-        "AI 네트워킹 스위칭 칩 시장에서의 독보적 점유율 유지"
+        "하이퍼스케일러들의 자체 AI 칩(ASIC) 개발 가속화에 따른 수주 잔고 급증",
+        "초고속 이더넷 스위치 시장 내 엔비디아 인피니밴드 점유율 대체 가속",
+        "VMware 통합 완료 후 발생하는 폭발적인 잉여현금흐름(FCF)과 배당 및 자사주 매입 확대"
       ],
-      "watch_out": "빅테크 핵심 고객의 자체 칩 내재화 가속에 따른 외부 수주 축소 또는 글로벌 AI 캡엑스 투자의 급격한 둔화"
+      "watch_out": "하이퍼스케일러의 AI 데이터센터 Capex 감축 발표나 브로드컴 ASIC 고객의 독자 파운드리 직거래로 인한 설계 마진 축소"
     },
     "investment_thesis": {
-      "short_term": "기술주 전반의 변동성으로 주가가 조정을 받고 있으나, Forward PER 및 PEG 기준 매력적인 구간으로 실적 발표 및 목표주가 상향이 단기 반등 모멘텀이 될 것입니다.",
-      "long_term": "AI 맞춤형 반도체 시장 확장과 고마진 인프라 소프트웨어의 시너지를 바탕으로 구조적 장기 성장이 확정적입니다.",
-      "strategy": "목표주가 대비 60% 이상의 높은 상승 여력(평균 목표가 $516.62)을 보유하고 있으므로, 단기 조정 시 분할 매수 접근이 유효하며 AI 칩 매출 비중 및 고객사 CapEx 추이를 지속 모니터링해야 합니다."
+      "short_term": "호실적 발표 및 가이던스 상향으로 형성된 단기 모멘텀이 유효하며, 애널리스트 평균 목표가($503.98) 대비 40% 이상의 높은 상승 여력을 노려볼 만한 구간입니다.",
+      "long_term": "AI 하드웨어 인프라와 엔터프라이즈 프라이빗 클라우드를 모두 장악한 독보적 복합 기업으로, 높은 자본수익률(ROE 46.9%)을 바탕으로 장기 우상향 복리 효과를 온전히 누릴 수 있습니다.",
+      "strategy": "Forward PER 11배대의 저평가 매력을 감안하여 단기 변동성에 흔들리지 않는 분할 매수 전략을 권장하며, 주요 빅테크의 분기별 AI Capex 추이와 네트워킹 부문 분기 매출 성장을 핵심 지표로 모니터링해야 합니다."
     },
-    "generated_by": "Gemini API (gemini-3.6-flash)",
+    "generated_by": "Gemini API (gemini-flash-latest)",
     "sec_filings": [
+      {
+        "form": "8-K",
+        "date": "2026-12-09",
+        "description": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+      },
       {
         "form": "8-K",
         "date": "2026-10-27",
@@ -538,62 +548,56 @@
         "date": "2026-06-18",
         "description": "8-K",
         "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526275077/d149683d8k.htm"
-      },
-      {
-        "form": "8-K",
-        "date": "2026-06-11",
-        "description": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526266777/d152717d8k.htm"
       }
     ],
     "news_en": [
       {
-        "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-        "publisher": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-        "date": "2026-12-06"
-      },
-      {
-        "title": "Stock market today: Nasdaq and S&P 500 slide, Dow wavers as chip stocks fall, bitcoin stabilizes",
-        "publisher": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Citi slashes Nvidia price target by 20%: What to know",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/citi-slashes-nvidia-price-target-by-20-what-to-know-151105661.html",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Anthropic Sinks 6% as CEO Dario Amodei Backs a “Truly Global, Verifiable Pause”",
+        "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
         "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/anthropic-sinks-6-as-ceo-dario-amodei-backs-a-truly-global-verifiable-pause?ref=yahoofinance&tlnk=yf-261207-mcw6j9j7",
-        "date": "2026-12-07"
+        "url": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+        "date": "2026-12-12"
       },
       {
-        "title": "A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-nvidia-shares-at-47-just-watched-it-sink-8-in-what-dan-ives-calls-a-category-five-storm-heres-whats-left-of-his-92000-gain/",
-        "date": "2026-12-07"
+        "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
+        "publisher": "Insider Monkey",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
+        "date": "2026-12-12"
       },
       {
-        "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market - Yahoo Finance",
-        "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRlY4WHdqWmVWU1JDeUhrWWJ6b0o4YWg3dW9GVmk0OHNzckJQVU1yOUlNVUZ0OG5UQ2I4RVczSGg5RmpXd3RSQ2wwQlBubHhJZnBTb3FDcmE4Tjl3X3JzN3FNeEJRVjF5cFFPbDlmc1hxdWxkUWNKbVNRYmNEM2swTG9acm9rdmxEbVpXbVUyaHFIOGU0Y1Rz?oc=5",
-        "date": "Fri, 04 Dec 2026"
+        "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5",
+        "date": "2026-12-11"
       },
       {
-        "title": "Broadcom Stock Outlook Ahead of Earnings: Will it Rebound or Fall Further? - Benzinga",
+        "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
         "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV3N0LVZKRkNLUWRMS1NqdjRsZkJPc2w2WUhOZmRKWkRBZFVRRTU4emw5RmlFdy12Wk9USjZHUkxVTnZwdk9uMDlydUJwMEQ4OGpHMGJxQmlLdllKVGZtb09fVTQwZjVHcnliSFpRaklCc2RIMTd4OVN2RnJjcXVTT2pzUkkyMGpqVkNxLVIzanJuTnMtUjFRS0cyd3ktaHE1QkZzT0FOcWdtdGVOcVFEY2J3WTNlYjBLV2RnTHBSVkM2RXgwTnhodg?oc=5",
-        "date": "Sun, 06 Dec 2026"
+        "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast - Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1E1ZzNfZ3BiaWtlX2tUeXF5VkRjQnY0OHc2VDdYLVlJcDZLZ3YxekpfTHcxdlFfT1BzUDVTNzZqUlQ0cmdtY2t6SE94dnlwQXljZXBBLWRCdTZoQi14cVhLSWh2TmhuTW82VmRFbFFYQmpkZmdORzgySEVnWUtTZDhrQWZkckpPUmR4SmJYMllXV2Z4RXgyRndn?oc=5",
+        "date": "Wed, 09 Dec 2026"
+      },
+      {
+        "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
+        "publisher": "Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9SVTJaclBySUo2bnhIRlNoX1hlYkFPV2ZMTDZpY014RmVqVXVnNDlyR2xlNklULXBzdmp1QXNWWmFXZTJxR0lmNUFwc05ic2d1OGdnZVUweUoyaGo1VEEwTlFoRWp6Z2JxRzB4NnhvanVLTEFyNXc2XzdESTBqSzNJZ2V0MkptaXdLX2s4VlZTeUZMeFN1alprdFFtbkZ0?oc=5",
+        "date": "Mon, 07 Dec 2026"
       }
     ],
     "news_ko": [
@@ -610,39 +614,50 @@
         "date": "Thu, 04 Jun 2026"
       },
       {
-        "title": "'탈(脫)엔비디아' 동맹 브로드컴, 시총 2조 달러 돌파 이유 - CNews",
-        "publisher": "CNews",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84bnZWbVJnMkxYNnNad3JVM1NPUmZPNGF3XzNJcG1TeWdXLWU3eGFMQWFScDBoVDdVbTdRYWFWX1ltVXJzX1ZscGNVRUVNZ3I2S0Mzek5lVkJfa0ZTajZZTVIzeS15TU5ld2U3Q1JhaFQyek1nVEZ3?oc=5",
-        "date": "Thu, 04 Jun 2026"
-      },
-      {
-        "title": "브로드컴 AI 칩 매출 167억 달러로 3배 증가, CEO “엔비디아보다 저렴” - Martin Cid Magazine",
-        "publisher": "Martin Cid Magazine",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd1E0MVhYenJ5TmVoTmZvWlVLX1hpd01sQWtBQlZ3QnBOUzB5YUtnbWxpeFRFT3Q1U0FhQ0pEdmEzRjBYR3JuSlR3RnNnWDhoNk85UWwycXBvejlWSWg1TlJuMzJvU3IzcUw0ZHdPeHdBUHlfWDhsQ1JxVFF4UkVEYkF4TVJPOWo0VzctSnotRXZsSTB6RWhwbm9iVzYxWG1ibThaVVdyeFMzYnk2bXY4ZTdudE05T0piVU4tNk40UHlVTXBvcjhoM240MmxFWjJ4S2paV3RGYTQxWUg2cUlzRlRZUDI1WktlZk5nMzlNZ3pMbk50Z3NIRG9yUHJCaW1ubUo3WktsU3VWeU5rM3c?oc=5",
-        "date": "Fri, 04 Sep 2026"
-      },
-      {
-        "title": "브로드컴, 3분기 AI 반도체 매출 221% 폭증…4분기 전망도 '맑음' - 데이터투자",
-        "publisher": "데이터투자",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZThTcXljVkNiQi1INTJWT0VxZW1wSm9faFFveVktUlBORnRuWGJSWkZyd1RUZXZxRVVGQUwtVFVSMW5rbk5lWkRpdnZ0aFRVQ1VtdkJ5NGpYSnRmVmN3YzBucVl2UnJKWnRad19rUUtzSzA?oc=5",
-        "date": "Thu, 03 Sep 2026"
+        "title": "Broadcom Inc (AVGO) 주식 시작했습니다 상승 7.75%에 12월10일: 투자자가 알아야 할 정보 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlRYRlpBWDFEOElvUFJzNjVLMHc2RVVrX09hdnpWR29WVDFNNDE5V2RJUGh0a2xYNjdLemtiUVVwT1hpTnJ0dXp5T1dkVHF2b3l2dTVZaXRHS3RzNnZqQlZIVXFUc1VoM1BIMkFRWFVrZnFlTEliQ1haazdjYjNxOElORG1uWW1lVHplSU9GWQ?oc=5",
+        "date": "Thu, 10 Dec 2026"
       },
       {
         "title": "Google, Anthropic and OpenAI Just Locked In Broadcom’s Q3 Earnings Through 2028. - TIKR.com",
         "publisher": "TIKR.com",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXlBRU03a2pBdzdmUWZpZ2ZrTjBDY2RYNkJaTnJaLVU2ekRDMW96SkdDQTBDdlI1dk5jYWt0VEZabnJqbXZNbTYwWVFOWnJGNFBhV1V4QTRvMTk3YU5udnh6c1dibFV6enZtN0NCT0hkNHE0T2JtMHc3X2lCNGVKR1M3dWZ2TnA1aVRFQzQyTzh5VHBWblFQMGIxQnA4TEVIYXNoSmg4Rjd2Zw?oc=5",
         "date": "Thu, 03 Sep 2026"
+      },
+      {
+        "title": "Broadcom Inc(AVGO) 실적 발표일 & 보고서 및 실적 뉴스 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBX1VBbTlIclp0eGJHN2tjTGFfemJkR3NidEMwMVlJUXJPT2R1cC1uY01sMnFOeUVlbkt0ZmVqRHlqNlJRdjlvQnlFN1U2RU9IRTQxWk5idXZseU1IVGtpWXZoZ0w4SFQzenc?oc=5",
+        "date": "Fri, 24 Jul 2026"
+      },
+      {
+        "title": "AVGO|Broadcom Inc|가격:322.660|Chg%:+6.290 - TradingKey",
+        "publisher": "TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiM3Y5MTlDZmptb2Y4SllMSVJTeHNkRDY0d0xTZjI1VC1OM3hiUmo4R2s4RHpHZndpdThiQWJ3Vm01ZWJIMnFacWdDeEZmMUdFblFtR19yblZuSXhLRmc?oc=5",
+        "date": "Sat, 25 Jul 2026"
       }
     ]
   },
   "notion_published": false,
   "notion_url": null,
   "review": {
-    "status": "pass",
-    "reviewed_at": "2026-12-08 01:11 KST",
-    "reviewer": "Gemini API (gemini-3.6-flash) + Rule Engine",
-    "summary": "리포트 내 정량 지표와 정성적 분석 서술 간 모순이 없으며, 주요 목표주가, 상승여력 및 밸류에이션 수치 계산이 정확하게 검증되어 배포에 적합합니다.",
-    "source_verification": "수집된 주요 뉴스 및 SEC 공시 데이터가 브로드컴의 AI ASIC 반도체 수주 및 VMware 관련 정성적 수혜 주장을 충실히 뒷받침합니다.",
-    "issues": []
+    "status": "warn",
+    "reviewed_at": "2026-12-12 20:06 KST",
+    "reviewer": "Gemini API (gemini-flash-latest) + Rule Engine",
+    "summary": "정량 지표와 정성 서술이 전반적으로 긴밀하게 일치하며 출처 뉴스 기반의 신뢰도가 높으나, 실적 발표 회계연도 표기 및 선행 지표 산출 기준에 대한 확인이 필요합니다.",
+    "source_verification": "구글·앤트로픽 장기 계약, NVLink 견제 및 이더넷 생태계, 4분기 실적 서프라이즈 등 주요 서술이 수집된 외신 뉴스 및 지표와 정확히 일치하여 사실 근거가 확실합니다.",
+    "issues": [
+      {
+        "severity": "medium",
+        "section": "recent_issues",
+        "detail": "최근 실적 서프라이즈 이슈에 'FY2026 4분기'로 기재되어 있으나, 실제 시점상 FY2024 4분기 실적 발표에 해당할 가능성이 높아 회계연도 표기 정정이 권장됩니다."
+      },
+      {
+        "severity": "low",
+        "section": "key_metrics",
+        "detail": "Forward PER(11.29배)이 Trailing PER(37.68배) 대비 큰 폭으로 낮게 산출되었으므로, 비GAAP(Non-GAAP) EPS 적용 여부 등 산정 기준에 대한 보완 설명이 유용할 수 있습니다."
+      }
+    ]
   }
 }

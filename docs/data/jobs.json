@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-12 20:05 KST",
+  "updated_at": "2026-12-12 20:08 KST",
   "jobs": [
+    {
+      "ticker": "AVGO",
+      "name": "브로드컴",
+      "status": "success",
+      "reason": "정량 지표와 정성 서술이 전반적으로 긴밀하게 일치하며 출처 뉴스 기반의 신뢰도가 높으나, 실적 발표 회계연도 표기 및 선행 지표 산출 기준에 대한 확인이 필요합니다.",
+      "updated_at": "2026-12-12 20:08 KST"
+    },
     {
       "ticker": "GEV",
       "name": "GE Vernova Inc.",
@@ -97,13 +104,6 @@
       "name": "Recursion Pharmaceuticals, Inc.",
       "status": "success",
       "reason": "전반적인 정량 데이터와 스코어카드는 일관되게 반영되어 있으나, 일부 정성 분석 항목에서 API 혼잡으로 인한 임시 문구가 그대로 노출되어 있어 배포 전 보완이 필요합니다.",
-      "updated_at": "2026-12-08 01:23 KST"
-    },
-    {
-      "ticker": "CVX",
-      "name": "셰브론",
-      "status": "success",
-      "reason": "전반적인 정량 수치와 출처 뉴스는 정성 분석 내용과 대체로 일치하지만, Step 3(실적 추정)의 'fail' 판정과 일방적으로 긍정적인 투자 서술 간의 간극에 대해 보완이 필요합니다.",
       "updated_at": "2026-12-08 01:23 KST"
     }
   ]
